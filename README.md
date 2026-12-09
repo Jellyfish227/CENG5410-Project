@@ -9,6 +9,8 @@ This repository delivers both project options for **FlashGPU-Sim (`SM7_QV100`)**
 
 ## Option 1: Interactive Web UI Quick Start
 
+- **Live Site (GitHub Pages)**: [https://www.chyu.dev/CENG5410-Project/](https://www.chyu.dev/CENG5410-Project/) (`https://jellyfish227.github.io/CENG5410-Project/` redirects automatically with query parameters preserved). Pushes touching `web/**` or [`.github/workflows/deploy-pages.yml`](.github/workflows/deploy-pages.yml) rebuild and deploy `web/dist/` automatically via GitHub Actions.
+
 ```bash
 cd web
 npm install
@@ -33,11 +35,11 @@ node scripts/verify_parsers.mjs
   - **pprof Profiler** (`tab=pprof`): Interactive `pprof`-style hotspot attribution tables (stalls and SIMT slot consumption by PC and warp) linking back to timeline instructions/warps.
   - **Compare** (`tab=compare`): Side-by-side metric, stall, SIMT, and memory deltas across any two bundled or uploaded traces.
 - **Local File Drop / Load**: Drag-and-drop or browse local `.viz.json` bundles, raw `trace.tsv` / `trace.tsv.gz` files (optionally paired with `summary.json` and `manifest.json`), or Konata `.kanata` / `.log` files directly in the browser.
-- **Light / Dark Themes & URL Deep-Linking**: Supports `?trace=`, `?tab=`, `?a=`, and `?b=` parameters:
-  - `?trace=micro_skewed&tab=warp`
-  - `?trace=tc_smem_bank_barrier&tab=timeline`
-  - `?tab=compare&a=skewed_512_orig&b=skewed_512_grouped`
-  - `?tab=compare&a=tc_mem_coalesced&b=tc_mem_strided_gather`
+- **Light / Dark Themes & URL Deep-Linking**: Supports `?trace=`, `?tab=`, `?a=`, and `?b=` parameters (works both on the live GitHub Pages deployment and locally):
+  - [Warp Divergence (`micro_skewed` · Warp & SIMT)](https://www.chyu.dev/CENG5410-Project/?trace=micro_skewed&tab=warp) (`?trace=micro_skewed&tab=warp`)
+  - [Barrier & SMEM Bank Conflicts (`tc_smem_bank_barrier` · Pipeline Timeline)](https://www.chyu.dev/CENG5410-Project/?trace=tc_smem_bank_barrier&tab=timeline) (`?trace=tc_smem_bank_barrier&tab=timeline`)
+  - [DREAMPlace Optimization (`skewed_512_orig` vs. `skewed_512_grouped`)](https://www.chyu.dev/CENG5410-Project/?tab=compare&a=skewed_512_orig&b=skewed_512_grouped) (`?tab=compare&a=skewed_512_orig&b=skewed_512_grouped`)
+  - [Coalesced vs. Strided Gather (`tc_mem_coalesced` vs. `tc_mem_strided_gather`)](https://www.chyu.dev/CENG5410-Project/?tab=compare&a=tc_mem_coalesced&b=tc_mem_strided_gather) (`?tab=compare&a=tc_mem_coalesced&b=tc_mem_strided_gather`)
 
 See [`docs/TEST_CASES.md`](docs/TEST_CASES.md) for the complete catalog, exact verified metrics across all 9 test cases, spotlight windows, and regeneration instructions.
 

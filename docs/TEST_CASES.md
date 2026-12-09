@@ -142,16 +142,16 @@ The **Spotlight Bar** at the top of the **Pipeline Timeline** view jumps straigh
 
 ## 5. URL Deep-Linking Examples (Web UI)
 
-The Web UI in `web/` reads `?trace=`, `?tab=` (`timeline` | `warp` | `memory` | `pprof` | `compare`), `?a=`, and `?b=` on load:
+The Web UI in `web/` reads `?trace=`, `?tab=` (`timeline` | `warp` | `memory` | `pprof` | `compare`), `?a=`, and `?b=` on load. The same query parameters work on the live GitHub Pages site ([https://www.chyu.dev/CENG5410-Project/](https://www.chyu.dev/CENG5410-Project/), to which `https://jellyfish227.github.io/CENG5410-Project/` redirects) and on local `npm run dev` (`http://localhost:5173/`):
 
 - **Warp Divergence & 32-Lane Net-Degree Matrix (`micro_skewed`)**:
-  `http://localhost:5173/?trace=micro_skewed&tab=warp`
+  [https://www.chyu.dev/CENG5410-Project/?trace=micro_skewed&tab=warp](https://www.chyu.dev/CENG5410-Project/?trace=micro_skewed&tab=warp)
 - **Asymmetric Barrier & Shared-Memory Bank-Conflict Timeline (`tc_smem_bank_barrier`)**:
-  `http://localhost:5173/?trace=tc_smem_bank_barrier&tab=timeline`
+  [https://www.chyu.dev/CENG5410-Project/?trace=tc_smem_bank_barrier&tab=timeline](https://www.chyu.dev/CENG5410-Project/?trace=tc_smem_bank_barrier&tab=timeline)
 - **DREAMPlace Degree-Grouping Optimization Comparison (`skewed_512_orig` vs. `skewed_512_grouped`)**:
-  `http://localhost:5173/?tab=compare&a=skewed_512_orig&b=skewed_512_grouped`
+  [https://www.chyu.dev/CENG5410-Project/?tab=compare&a=skewed_512_orig&b=skewed_512_grouped](https://www.chyu.dev/CENG5410-Project/?tab=compare&a=skewed_512_orig&b=skewed_512_grouped)
 - **Coalesced vs. Strided Global Gather Memory Comparison (`tc_mem_coalesced` vs. `tc_mem_strided_gather`)**:
-  `http://localhost:5173/?tab=compare&a=tc_mem_coalesced&b=tc_mem_strided_gather`
+  [https://www.chyu.dev/CENG5410-Project/?tab=compare&a=tc_mem_coalesced&b=tc_mem_strided_gather](https://www.chyu.dev/CENG5410-Project/?tab=compare&a=tc_mem_coalesced&b=tc_mem_strided_gather)
 
 ---
 

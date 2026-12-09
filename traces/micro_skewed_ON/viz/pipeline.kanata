@@ -1,0 +1,7237 @@
+Kanata	0004
+C=	5001
+I	0	1	0
+L	0	0	[W00 32/32 d[2..18]] 0x0 ld.param.u64 %rd11, [_Z11computeH...
+L	0	1	pc=0x0 op=LD space=PARAM sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r115 in=-\nsrc=hpwl_harness.sm_70.ptx:32\nptx=ld.param.u64 %rd11, [_Z11computeHPWLIfEvPKT_PKiS4_PKhiPS0__param_0]\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	1	2	0
+L	1	0	[W00 32/32 d[2..18]] 0x8 ld.param.u64 %rd12, [_Z11computeH...
+L	1	1	pc=0x8 op=LD space=PARAM sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r116 in=-\nsrc=hpwl_harness.sm_70.ptx:33\nptx=ld.param.u64 %rd12, [_Z11computeHPWLIfEvPKT_PKiS4_PKhiPS0__param_1]\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+S	0	0	D
+S	1	0	D
+C	1
+E	0	0	D
+E	1	0	D
+S	0	0	IS
+L	0	2	Issued to MEM
+S	0	3	LANES_32
+L	0	2	active=32/32 live=32/32 mask=0xffffffff deg[2..18]
+S	1	0	SCH
+L	1	2	In ibuffer / scheduler wait
+C	1
+I	2	3	0
+L	2	0	[W00 32/32 d[2..18]] 0x10 ld.param.u64 %rd13, [_Z11computeH...
+L	2	1	pc=0x10 op=LD space=PARAM sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r117 in=-\nsrc=hpwl_harness.sm_70.ptx:34\nptx=ld.param.u64 %rd13, [_Z11computeHPWLIfEvPKT_PKiS4_PKhiPS0__param_2]\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	3	4	0
+L	3	0	[W00 32/32 d[2..18]] 0x18 ld.param.u64 %rd14, [_Z11computeH...
+L	3	1	pc=0x18 op=LD space=PARAM sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r118 in=-\nsrc=hpwl_harness.sm_70.ptx:35\nptx=ld.param.u64 %rd14, [_Z11computeHPWLIfEvPKT_PKiS4_PKhiPS0__param_3]\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	0	0	IS
+E	1	0	SCH
+S	0	0	OC
+L	0	2	Operand Collector ready
+S	1	0	IS
+L	1	2	Issued to MEM
+S	1	3	LANES_32
+L	1	2	active=32/32 live=32/32 mask=0xffffffff deg[2..18]
+S	2	0	D
+S	3	0	D
+C	1
+E	0	0	OC
+E	1	0	IS
+E	2	0	D
+E	3	0	D
+S	0	0	X_MEM
+L	0	2	unit=X_MEM acc=1
+S	1	0	OC
+L	1	2	Operand Collector ready
+S	2	0	IS
+L	2	2	Issued to MEM
+S	2	3	LANES_32
+L	2	2	active=32/32 live=32/32 mask=0xffffffff deg[2..18]
+S	3	0	SCH
+L	3	2	In ibuffer / scheduler wait
+C	1
+I	4	5	0
+L	4	0	[W00 32/32 d[2..18]] 0x20 ld.param.u32 %r13, [_Z11computeHP...
+L	4	1	pc=0x20 op=LD space=PARAM sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r78 in=-\nsrc=hpwl_harness.sm_70.ptx:36\nptx=ld.param.u32 %r13, [_Z11computeHPWLIfEvPKT_PKiS4_PKhiPS0__param_4]\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	5	6	0
+L	5	0	[W00 32/32 d[2..18]] 0x28 ld.param.u64 %rd15, [_Z11computeH...
+L	5	1	pc=0x28 op=LD space=PARAM sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r119 in=-\nsrc=hpwl_harness.sm_70.ptx:37\nptx=ld.param.u64 %rd15, [_Z11computeHPWLIfEvPKT_PKiS4_PKhiPS0__param_5]\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	0	0	X_MEM
+E	0	3	LANES_32
+E	1	0	OC
+E	2	0	IS
+E	3	0	SCH
+S	0	0	WB
+L	0	2	Completed / Writeback
+S	1	0	X_MEM
+L	1	2	unit=X_MEM acc=1
+S	2	0	OC
+L	2	2	Operand Collector ready
+S	3	0	IS
+L	3	2	Issued to MEM
+S	3	3	LANES_32
+L	3	2	active=32/32 live=32/32 mask=0xffffffff deg[2..18]
+S	4	0	D
+S	5	0	D
+C	1
+E	0	0	WB
+E	1	0	X_MEM
+E	1	3	LANES_32
+E	2	0	OC
+E	3	0	IS
+E	4	0	D
+E	5	0	D
+S	1	0	WB
+L	1	2	Completed / Writeback
+S	2	0	X_MEM
+L	2	2	unit=X_MEM acc=1
+S	3	0	OC
+L	3	2	Operand Collector ready
+S	4	0	IS
+L	4	2	Issued to MEM
+S	4	3	LANES_32
+L	4	2	active=32/32 live=32/32 mask=0xffffffff deg[2..18]
+S	5	0	SCH
+L	5	2	In ibuffer / scheduler wait
+R	0	0	0
+C	1
+I	6	7	0
+L	6	0	[W00 32/32 d[2..18]] 0x30 mov.u32 %r14, %ntid.x
+L	6	1	pc=0x30 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r79 in=-\nsrc=hpwl_harness.sm_70.ptx:39\nptx=mov.u32 %r14, %ntid.x\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	7	8	0
+L	7	0	[W00 32/32 d[2..18]] 0x38 mov.u32 %r15, %ctaid.x
+L	7	1	pc=0x38 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r80 in=-\nsrc=hpwl_harness.sm_70.ptx:40\nptx=mov.u32 %r15, %ctaid.x\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	1	0	WB
+E	2	0	X_MEM
+E	2	3	LANES_32
+E	3	0	OC
+E	4	0	IS
+E	5	0	SCH
+S	2	0	WB
+L	2	2	Completed / Writeback
+S	3	0	X_MEM
+L	3	2	unit=X_MEM acc=1
+S	4	0	OC
+L	4	2	Operand Collector ready
+S	5	0	IS
+L	5	2	Issued to MEM
+S	5	3	LANES_32
+L	5	2	active=32/32 live=32/32 mask=0xffffffff deg[2..18]
+S	6	0	D
+S	7	0	D
+R	1	1	0
+C	1
+E	2	0	WB
+E	3	0	X_MEM
+E	3	3	LANES_32
+E	4	0	OC
+E	5	0	IS
+E	6	0	D
+E	7	0	D
+S	3	0	WB
+L	3	2	Completed / Writeback
+S	4	0	X_MEM
+L	4	2	unit=X_MEM acc=1
+S	5	0	OC
+L	5	2	Operand Collector ready
+S	6	0	IS
+L	6	2	Issued to INT
+S	6	3	LANES_32
+L	6	2	active=32/32 live=32/32 mask=0xffffffff deg[2..18]
+S	7	0	SCH
+L	7	2	In ibuffer / scheduler wait
+R	2	2	0
+C	1
+I	8	9	0
+L	8	0	[W00 32/32 d[2..18]] 0x40 mov.u32 %r16, %tid.x
+L	8	1	pc=0x40 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r81 in=-\nsrc=hpwl_harness.sm_70.ptx:41\nptx=mov.u32 %r16, %tid.x\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	9	10	0
+L	9	0	[W00 32/32 d[2..18]] 0x48 mad.lo.s32 %r1, %r15, %r14, %r16
+L	9	1	pc=0x48 op=INT space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r66 in=r80,r79,r81\nsrc=hpwl_harness.sm_70.ptx:42\nptx=mad.lo.s32 %r1, %r15, %r14, %r16\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	3	0	WB
+E	4	0	X_MEM
+E	4	3	LANES_32
+E	5	0	OC
+E	6	0	IS
+E	7	0	SCH
+S	4	0	WB
+L	4	2	Completed / Writeback
+S	5	0	X_MEM
+L	5	2	unit=X_MEM acc=1
+S	6	0	OC
+L	6	2	Operand Collector ready
+S	7	0	IS
+L	7	2	Issued to INT
+S	7	3	LANES_32
+L	7	2	active=32/32 live=32/32 mask=0xffffffff deg[2..18]
+S	8	0	D
+S	9	0	D
+R	3	3	0
+C	1
+E	4	0	WB
+E	5	0	X_MEM
+E	5	3	LANES_32
+E	6	0	OC
+E	7	0	IS
+E	8	0	D
+E	9	0	D
+S	5	0	WB
+L	5	2	Completed / Writeback
+S	6	0	X_ALU
+L	6	2	unit=X_ALU acc=0
+S	7	0	OC
+L	7	2	Operand Collector ready
+S	8	0	IS
+L	8	2	Issued to INT
+S	8	3	LANES_32
+L	8	2	active=32/32 live=32/32 mask=0xffffffff deg[2..18]
+S	9	0	SCH
+L	9	2	In ibuffer / scheduler wait
+R	4	4	0
+C	1
+E	5	0	WB
+E	7	0	OC
+E	8	0	IS
+S	7	0	X_ALU
+L	7	2	unit=X_ALU acc=0
+S	8	0	OC
+L	8	2	Operand Collector ready
+S	9	1	STL_ALU
+L	9	2	DEP_SCOREBOARD:SP_INT (r79:uid7:seq7:SP_INT,r80:uid8:seq8:SP_INT,r81:uid9:seq9:SP_INT)
+R	5	5	0
+C	1
+E	8	0	OC
+S	8	0	X_ALU
+L	8	2	unit=X_ALU acc=0
+C	1
+E	6	0	X_ALU
+E	6	3	LANES_32
+S	6	0	WB
+L	6	2	Completed / Writeback
+C	1
+E	6	0	WB
+E	7	0	X_ALU
+E	7	3	LANES_32
+S	7	0	WB
+L	7	2	Completed / Writeback
+R	6	6	0
+C	1
+I	10	11	0
+L	10	0	[W00 32/32 d[2..18]] 0x50 setp.ge.s32 %p1, %r1, %r13
+L	10	1	pc=0x50 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r2 in=r66,r78\nsrc=hpwl_harness.sm_70.ptx:44\nptx=setp.ge.s32 %p1, %r1, %r13\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	11	12	0
+L	11	0	[W00 32/32 d[2..18]] 0x58 @%p1 bra $L__BB0_11
+L	11	1	pc=0x58 op=BRANCH space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=- in=r2\nsrc=hpwl_harness.sm_70.ptx:45\nptx=@%p1 bra $L__BB0_11\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	7	0	WB
+E	8	0	X_ALU
+E	8	3	LANES_32
+E	9	0	SCH
+E	9	1	STL_ALU
+S	8	0	WB
+L	8	2	Completed / Writeback
+S	9	0	IS
+L	9	2	Issued to INT
+S	9	3	LANES_32
+L	9	2	active=32/32 live=32/32 mask=0xffffffff deg[2..18]
+S	10	0	D
+S	11	0	D
+R	7	7	0
+C	1
+E	8	0	WB
+E	10	0	D
+E	11	0	D
+S	10	0	SCH
+L	10	2	In ibuffer / scheduler wait
+S	10	1	STL_ALU
+L	10	2	DEP_SCOREBOARD:SP_INT (r66:uid10:seq10:SP_INT)
+S	11	0	SCH
+L	11	2	In ibuffer / scheduler wait
+R	8	8	0
+C	1
+E	9	0	IS
+S	9	0	OC
+L	9	2	Operand Collector ready
+C	1
+E	9	0	OC
+S	9	0	X_ALU
+L	9	2	unit=X_ALU acc=0
+W	9	6	0
+W	9	7	0
+W	9	8	0
+C	7
+E	9	0	X_ALU
+E	9	3	LANES_32
+E	10	0	SCH
+E	10	1	STL_ALU
+S	9	0	WB
+L	9	2	Completed / Writeback
+S	10	0	IS
+L	10	2	Issued to INT
+S	10	3	LANES_32
+L	10	2	active=32/32 live=32/32 mask=0xffffffff deg[2..18]
+C	1
+E	9	0	WB
+S	11	1	STL_ALU
+L	11	2	DEP_SCOREBOARD:SP_INT (r2:uid11:seq11:SP_INT)
+R	9	9	0
+C	1
+E	10	0	IS
+S	10	0	OC
+L	10	2	Operand Collector ready
+C	1
+E	10	0	OC
+S	10	0	X_ALU
+L	10	2	unit=X_ALU acc=0
+W	10	4	0
+W	10	9	0
+C	3
+I	12	13	0
+L	12	0	[W00 32/32 d[2..18]] 0x60 cvta.to.global.u64 %rd16, %rd14
+L	12	1	pc=0x60 op=ALU space=GLOBAL sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r120 in=r118\nsrc=hpwl_harness.sm_70.ptx:48\nptx=cvta.to.global.u64 %rd16, %rd14\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	13	14	0
+L	13	0	[W00 32/32 d[2..18]] 0x68 cvt.s64.s32 %rd1, %r1
+L	13	1	pc=0x68 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r105 in=r66\nsrc=hpwl_harness.sm_70.ptx:50\nptx=cvt.s64.s32 %rd1, %r1\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	10	0	X_ALU
+E	10	3	LANES_32
+E	11	0	SCH
+E	11	1	STL_ALU
+S	10	0	WB
+L	10	2	Completed / Writeback
+S	11	0	IS
+L	11	2	Issued to INT
+S	11	3	LANES_32
+L	11	2	active=32/32 live=32/32 mask=0xffffffff deg[2..18]
+S	12	0	D
+S	13	0	D
+C	1
+E	10	0	WB
+E	11	0	IS
+E	12	0	D
+E	13	0	D
+S	11	0	OC
+L	11	2	Operand Collector ready
+S	12	0	IS
+L	12	2	Issued to INT
+S	12	3	LANES_32
+L	12	2	active=32/32 live=32/32 mask=0xffffffff deg[2..18]
+S	13	0	SCH
+L	13	2	In ibuffer / scheduler wait
+R	10	10	0
+C	1
+I	14	15	0
+L	14	0	[W00 32/32 d[2..18]] 0x70 add.s64 %rd17, %rd16, %rd1
+L	14	1	pc=0x70 op=INT space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r121 in=r120,r105\nsrc=hpwl_harness.sm_70.ptx:51\nptx=add.s64 %rd17, %rd16, %rd1\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	15	16	0
+L	15	0	[W00 32/32 d[2..18]] 0x78 ld.global.u8 %rs1, [%rd17]
+L	15	1	pc=0x78 op=LD space=GLOBAL sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r20 in=r121\nsrc=hpwl_harness.sm_70.ptx:52\nptx=ld.global.u8 %rs1, [%rd17]\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	11	0	OC
+E	13	0	SCH
+S	11	0	X_ALU
+L	11	2	unit=X_ALU acc=0
+S	13	0	IS
+L	13	2	Issued to INT
+S	13	3	LANES_32
+L	13	2	active=32/32 live=32/32 mask=0xffffffff deg[2..18]
+S	14	0	D
+S	15	0	D
+W	11	10	0
+C	1
+E	12	0	IS
+E	14	0	D
+E	15	0	D
+S	12	0	OC
+L	12	2	Operand Collector ready
+S	14	0	SCH
+L	14	2	In ibuffer / scheduler wait
+S	14	1	STL_ALU
+L	14	2	DEP_SCOREBOARD:SP_INT (r105:uid14:seq14:SP_INT,r120:uid13:seq13:SP_INT), DEP_SCOREBOARD:SP_INT (r105:uid14:seq14:SP_INT)
+S	15	0	SCH
+L	15	2	In ibuffer / scheduler wait
+C	1
+E	12	0	OC
+E	13	0	IS
+S	12	0	X_ALU
+L	12	2	unit=X_ALU acc=0
+S	13	0	OC
+L	13	2	Operand Collector ready
+W	12	3	0
+C	1
+E	11	0	X_ALU
+E	11	3	LANES_32
+E	13	0	OC
+S	11	0	WB
+L	11	2	Completed / Writeback
+S	13	0	X_ALU
+L	13	2	unit=X_ALU acc=0
+W	13	9	0
+C	1
+E	11	0	WB
+R	11	11	0
+C	1
+E	12	0	X_ALU
+E	12	3	LANES_32
+S	12	0	WB
+L	12	2	Completed / Writeback
+C	1
+E	12	0	WB
+E	13	0	X_ALU
+E	13	3	LANES_32
+E	14	0	SCH
+E	14	1	STL_ALU
+S	13	0	WB
+L	13	2	Completed / Writeback
+S	14	0	IS
+L	14	2	Issued to INT
+S	14	3	LANES_32
+L	14	2	active=32/32 live=32/32 mask=0xffffffff deg[2..18]
+R	12	12	0
+C	1
+E	13	0	WB
+S	15	1	STL_ALU
+L	15	2	DEP_SCOREBOARD:SP_INT (r121:uid15:seq15:SP_INT)
+R	13	13	0
+C	1
+E	14	0	IS
+S	14	0	OC
+L	14	2	Operand Collector ready
+C	1
+E	14	0	OC
+S	14	0	X_ALU
+L	14	2	unit=X_ALU acc=0
+W	14	12	0
+W	14	13	0
+C	6
+I	16	17	0
+L	16	0	[W00 32/32 d[2..18]] 0x80 setp.eq.s16 %p2, %rs1, 0
+L	16	1	pc=0x80 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r3 in=r20\nsrc=hpwl_harness.sm_70.ptx:53\nptx=setp.eq.s16 %p2, %rs1, 0\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	17	18	0
+L	17	0	[W00 32/32 d[2..18]] 0x88 cvta.to.global.u64 %rd18, %rd15
+L	17	1	pc=0x88 op=ALU space=GLOBAL sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r122 in=r119\nsrc=hpwl_harness.sm_70.ptx:55\nptx=cvta.to.global.u64 %rd18, %rd15\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	14	0	X_ALU
+E	14	3	LANES_32
+E	15	0	SCH
+E	15	1	STL_ALU
+S	14	0	WB
+L	14	2	Completed / Writeback
+S	15	0	IS
+L	15	2	Issued to MEM
+S	15	3	LANES_32
+L	15	2	active=32/32 live=32/32 mask=0xffffffff deg[2..18]
+S	16	0	D
+S	17	0	D
+C	1
+E	14	0	WB
+E	16	0	D
+E	17	0	D
+S	16	0	SCH
+L	16	2	In ibuffer / scheduler wait
+S	16	1	STL_GMEM
+L	16	2	DEP_SCOREBOARD:MEM_GLOBAL (r20:uid16:seq16:MEM_GLOBAL)
+S	17	0	SCH
+L	17	2	In ibuffer / scheduler wait
+R	14	14	0
+C	1
+E	15	0	IS
+S	15	0	OC
+L	15	2	Operand Collector ready
+C	1
+E	15	0	OC
+S	15	0	X_MEM
+L	15	2	unit=X_MEM acc=1
+W	15	14	0
+C	1
+S	15	2	L1_LATQ
+L	15	2	reqs=1 hit=0 miss=1 hres=0 byp=0 addrs=0xc00000500
+C	20
+E	15	2	L1_LATQ
+S	15	2	DRAM_MISS
+L	15	2	reqs=1 hit=0 miss=1 hres=0 byp=0 addrs=0xc00000500
+C	169
+E	15	0	X_MEM
+E	15	3	LANES_32
+E	16	0	SCH
+E	16	1	STL_GMEM
+S	15	0	WB
+L	15	2	Completed / Writeback
+S	16	0	IS
+L	16	2	Issued to INT
+S	16	3	LANES_32
+L	16	2	active=32/32 live=32/32 mask=0xffffffff deg[2..18]
+C	1
+I	18	19	0
+L	18	0	[W00 32/32 d[2..18]] 0x90 mul.wide.s32 %rd19, %r1, 4
+L	18	1	pc=0x90 op=INT space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r123 in=r66\nsrc=hpwl_harness.sm_70.ptx:57\nptx=mul.wide.s32 %rd19, %r1, 4\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	19	20	0
+L	19	0	[W00 32/32 d[2..18]] 0x98 add.s64 %rd2, %rd18, %rd19
+L	19	1	pc=0x98 op=INT space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r106 in=r122,r123\nsrc=hpwl_harness.sm_70.ptx:58\nptx=add.s64 %rd2, %rd18, %rd19\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	15	0	WB
+E	15	2	DRAM_MISS
+E	17	0	SCH
+S	17	0	IS
+L	17	2	Issued to INT
+S	17	3	LANES_32
+L	17	2	active=32/32 live=32/32 mask=0xffffffff deg[2..18]
+S	18	0	D
+S	19	0	D
+R	15	15	0
+C	1
+E	16	0	IS
+E	18	0	D
+E	19	0	D
+S	16	0	OC
+L	16	2	Operand Collector ready
+S	18	0	IS
+L	18	2	Issued to INT
+S	18	3	LANES_32
+L	18	2	active=32/32 live=32/32 mask=0xffffffff deg[2..18]
+S	19	0	SCH
+L	19	2	In ibuffer / scheduler wait
+C	1
+E	16	0	OC
+E	17	0	IS
+S	16	0	X_ALU
+L	16	2	unit=X_ALU acc=0
+S	17	0	OC
+L	17	2	Operand Collector ready
+S	19	1	STL_ALU
+L	19	2	DEP_SCOREBOARD:SP_INT (r122:uid18:seq18:SP_INT,r123:uid19:seq19:SP_INT), DEP_SCOREBOARD:SP_INT (r123:uid19:seq19:SP_INT)
+W	16	15	0
+C	1
+E	17	0	OC
+E	18	0	IS
+S	17	0	X_ALU
+L	17	2	unit=X_ALU acc=0
+S	18	0	OC
+L	18	2	Operand Collector ready
+W	17	5	0
+C	1
+E	18	0	OC
+S	18	0	X_ALU
+L	18	2	unit=X_ALU acc=0
+W	18	9	0
+C	1
+E	16	0	X_ALU
+E	16	3	LANES_32
+S	16	0	WB
+L	16	2	Completed / Writeback
+C	1
+E	16	0	WB
+E	17	0	X_ALU
+E	17	3	LANES_32
+S	17	0	WB
+L	17	2	Completed / Writeback
+R	16	16	0
+C	1
+E	17	0	WB
+R	17	17	0
+C	3
+I	20	21	0
+L	20	0	[W00 32/32 d[2..18]] 0xa0 @%p2 bra $L__BB0_10
+L	20	1	pc=0xa0 op=BRANCH space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=- in=r3\nsrc=hpwl_harness.sm_70.ptx:60\nptx=@%p2 bra $L__BB0_10\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	21	22	0
+L	21	0	[W00 32/32 d[2..18]] 0xa8 cvta.to.global.u64 %rd20, %rd13
+L	21	1	pc=0xa8 op=ALU space=GLOBAL sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r124 in=r117\nsrc=hpwl_harness.sm_70.ptx:63\nptx=cvta.to.global.u64 %rd20, %rd13\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	18	0	X_ALU
+E	18	3	LANES_32
+E	19	0	SCH
+E	19	1	STL_ALU
+S	18	0	WB
+L	18	2	Completed / Writeback
+S	19	0	IS
+L	19	2	Issued to INT
+S	19	3	LANES_32
+L	19	2	active=32/32 live=32/32 mask=0xffffffff deg[2..18]
+S	20	0	D
+S	21	0	D
+C	1
+E	18	0	WB
+E	20	0	D
+E	21	0	D
+S	20	0	IS
+L	20	2	Issued to INT
+S	20	3	LANES_32
+L	20	2	active=32/32 live=32/32 mask=0xffffffff deg[2..18]
+S	21	0	SCH
+L	21	2	In ibuffer / scheduler wait
+R	18	18	0
+C	1
+I	22	23	0
+L	22	0	[W00 32/32 d[2..18]] 0xb0 shl.b64 %rd21, %rd1, 2
+L	22	1	pc=0xb0 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r125 in=r105\nsrc=hpwl_harness.sm_70.ptx:65\nptx=shl.b64 %rd21, %rd1, 2\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	23	24	0
+L	23	0	[W00 32/32 d[2..18]] 0xb8 add.s64 %rd22, %rd20, %rd21
+L	23	1	pc=0xb8 op=INT space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r126 in=r124,r125\nsrc=hpwl_harness.sm_70.ptx:66\nptx=add.s64 %rd22, %rd20, %rd21\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	19	0	IS
+E	21	0	SCH
+S	19	0	OC
+L	19	2	Operand Collector ready
+S	21	0	IS
+L	21	2	Issued to INT
+S	21	3	LANES_32
+L	21	2	active=32/32 live=32/32 mask=0xffffffff deg[2..18]
+S	22	0	D
+S	23	0	D
+C	1
+E	19	0	OC
+E	20	0	IS
+E	22	0	D
+E	23	0	D
+S	19	0	X_ALU
+L	19	2	unit=X_ALU acc=0
+S	20	0	OC
+L	20	2	Operand Collector ready
+S	22	0	IS
+L	22	2	Issued to INT
+S	22	3	LANES_32
+L	22	2	active=32/32 live=32/32 mask=0xffffffff deg[2..18]
+S	23	0	SCH
+L	23	2	In ibuffer / scheduler wait
+W	19	17	0
+W	19	18	0
+C	1
+S	23	1	STL_ALU
+L	23	2	DEP_SCOREBOARD:SP_INT (r124:uid22:seq22:SP_INT,r125:uid23:seq23:SP_INT), DEP_SCOREBOARD:SP_INT (r124:uid22:seq22:SP_INT)
+C	1
+E	20	0	OC
+E	22	0	IS
+S	20	0	X_ALU
+L	20	2	unit=X_ALU acc=0
+S	22	0	OC
+L	22	2	Operand Collector ready
+W	20	16	0
+C	2
+E	21	0	IS
+E	22	0	OC
+S	21	0	OC
+L	21	2	Operand Collector ready
+S	22	0	X_ALU
+L	22	2	unit=X_ALU acc=0
+W	22	13	0
+C	1
+E	20	0	X_ALU
+E	20	3	LANES_32
+E	21	0	OC
+S	20	0	WB
+L	20	2	Completed / Writeback
+S	21	0	X_ALU
+L	21	2	unit=X_ALU acc=0
+W	21	2	0
+C	1
+E	19	0	X_ALU
+E	19	3	LANES_32
+E	20	0	WB
+S	19	0	WB
+L	19	2	Completed / Writeback
+R	20	19	0
+C	1
+E	19	0	WB
+E	22	0	X_ALU
+E	22	3	LANES_32
+S	22	0	WB
+L	22	2	Completed / Writeback
+R	19	20	0
+C	1
+I	24	25	0
+L	24	0	[W00 32/32 d[2..18]] 0xc0 ld.global.u32 %r2, [%rd22+4]
+L	24	1	pc=0xc0 op=LD space=GLOBAL sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r67 in=r126\nsrc=hpwl_harness.sm_70.ptx:67\nptx=ld.global.u32 %r2, [%rd22+4]\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	25	26	0
+L	25	0	[W00 32/32 d[2..18]] 0xc8 ld.global.u32 %r3, [%rd22]
+L	25	1	pc=0xc8 op=LD space=GLOBAL sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r68 in=r126\nsrc=hpwl_harness.sm_70.ptx:68\nptx=ld.global.u32 %r3, [%rd22]\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	21	0	X_ALU
+E	21	3	LANES_32
+E	22	0	WB
+E	23	0	SCH
+E	23	1	STL_ALU
+S	21	0	WB
+L	21	2	Completed / Writeback
+S	23	0	IS
+L	23	2	Issued to INT
+S	23	3	LANES_32
+L	23	2	active=32/32 live=32/32 mask=0xffffffff deg[2..18]
+S	24	0	D
+S	25	0	D
+R	22	21	0
+C	1
+E	21	0	WB
+E	24	0	D
+E	25	0	D
+S	24	0	SCH
+L	24	2	In ibuffer / scheduler wait
+S	24	1	STL_ALU
+L	24	2	DEP_SCOREBOARD:SP_INT (r126:uid24:seq24:SP_INT)
+S	25	0	SCH
+L	25	2	In ibuffer / scheduler wait
+R	21	22	0
+C	1
+E	23	0	IS
+S	23	0	OC
+L	23	2	Operand Collector ready
+C	1
+E	23	0	OC
+S	23	0	X_ALU
+L	23	2	unit=X_ALU acc=0
+W	23	21	0
+W	23	22	0
+C	6
+E	23	0	X_ALU
+E	23	3	LANES_32
+E	24	0	SCH
+E	24	1	STL_ALU
+S	23	0	WB
+L	23	2	Completed / Writeback
+S	24	0	IS
+L	24	2	Issued to MEM
+S	24	3	LANES_32
+L	24	2	active=32/32 live=32/32 mask=0xffffffff deg[2..18]
+C	1
+I	26	27	0
+L	26	0	[W00 32/32 d[2..18]] 0xd0 setp.ge.s32 %p3, %r3, %r2
+L	26	1	pc=0xd0 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r4 in=r68,r67\nsrc=hpwl_harness.sm_70.ptx:69\nptx=setp.ge.s32 %p3, %r3, %r2\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	27	28	0
+L	27	0	[W00 32/32 d[2..18]] 0xd8 mov.f32 %f43, 0f7F7FFFFF
+L	27	1	pc=0xd8 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r64 in=-\nsrc=hpwl_harness.sm_70.ptx:70\nptx=mov.f32 %f43, 0f7F7FFFFF\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	23	0	WB
+E	25	0	SCH
+S	25	0	IS
+L	25	2	Issued to MEM
+S	25	3	LANES_32
+L	25	2	active=32/32 live=32/32 mask=0xffffffff deg[2..18]
+S	26	0	D
+S	27	0	D
+R	23	23	0
+C	1
+E	24	0	IS
+E	26	0	D
+E	27	0	D
+S	24	0	OC
+L	24	2	Operand Collector ready
+S	26	0	SCH
+L	26	2	In ibuffer / scheduler wait
+S	26	1	STL_GMEM
+L	26	2	DEP_SCOREBOARD:MEM_GLOBAL (r67:uid25:seq25:MEM_GLOBAL,r68:uid26:seq26:MEM_GLOBAL)
+S	27	0	SCH
+L	27	2	In ibuffer / scheduler wait
+C	1
+E	24	0	OC
+E	25	0	IS
+S	24	0	X_MEM
+L	24	2	unit=X_MEM acc=5
+S	25	0	OC
+L	25	2	Operand Collector ready
+W	24	23	0
+C	1
+S	24	1	MEM_COAL
+L	24	2	COAL_STALL (rem=1)
+S	24	2	L1_LATQ
+L	24	2	reqs=5 hit=0 miss=5 hres=0 byp=0 addrs=0xc00000480,0xc00000460,0xc00000440,0xc00000420
+C	1
+E	24	1	MEM_COAL
+E	25	0	OC
+S	25	0	X_MEM
+L	25	2	unit=X_MEM acc=4
+W	25	23	0
+C	1
+S	25	2	L1_LATQ
+L	25	2	reqs=4 hit=0 miss=4 hres=0 byp=0 addrs=0xc00000460,0xc00000440,0xc00000420,0xc00000400
+C	18
+E	24	2	L1_LATQ
+S	24	2	DRAM_MISS
+L	24	2	reqs=5 hit=0 miss=5 hres=0 byp=0 addrs=0xc00000480,0xc00000460,0xc00000440,0xc00000420
+C	2
+E	25	2	L1_LATQ
+S	25	2	DRAM_MISS
+L	25	2	reqs=4 hit=0 miss=4 hres=0 byp=0 addrs=0xc00000460,0xc00000440,0xc00000420,0xc00000400
+C	174
+E	24	0	X_MEM
+E	24	3	LANES_32
+S	24	0	WB
+L	24	2	Completed / Writeback
+C	1
+E	24	0	WB
+E	24	2	DRAM_MISS
+E	25	0	X_MEM
+E	25	3	LANES_32
+E	26	0	SCH
+E	26	1	STL_GMEM
+S	25	0	WB
+L	25	2	Completed / Writeback
+S	26	0	IS
+L	26	2	Issued to INT
+S	26	3	LANES_32
+L	26	2	active=32/32 live=32/32 mask=0xffffffff deg[2..18]
+R	24	24	0
+C	1
+I	28	29	0
+L	28	0	[W00 32/32 d[2..18]] 0xe0 mov.f32 %f42, 0fFF7FFFFF
+L	28	1	pc=0xe0 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r63 in=-\nsrc=hpwl_harness.sm_70.ptx:71\nptx=mov.f32 %f42, 0fFF7FFFFF\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	29	30	0
+L	29	0	[W00 32/32 d[2..18]] 0xe8 @%p3 bra $L__BB0_9
+L	29	1	pc=0xe8 op=BRANCH space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=- in=r4\nsrc=hpwl_harness.sm_70.ptx:72\nptx=@%p3 bra $L__BB0_9\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	25	0	WB
+E	25	2	DRAM_MISS
+E	27	0	SCH
+S	27	0	IS
+L	27	2	Issued to INT
+S	27	3	LANES_32
+L	27	2	active=32/32 live=32/32 mask=0xffffffff deg[2..18]
+S	28	0	D
+S	29	0	D
+R	25	25	0
+C	1
+E	26	0	IS
+E	28	0	D
+E	29	0	D
+S	26	0	OC
+L	26	2	Operand Collector ready
+S	28	0	IS
+L	28	2	Issued to INT
+S	28	3	LANES_32
+L	28	2	active=32/32 live=32/32 mask=0xffffffff deg[2..18]
+S	29	0	SCH
+L	29	2	In ibuffer / scheduler wait
+C	1
+E	26	0	OC
+E	27	0	IS
+S	26	0	X_ALU
+L	26	2	unit=X_ALU acc=0
+S	27	0	OC
+L	27	2	Operand Collector ready
+S	29	1	STL_ALU
+L	29	2	DEP_SCOREBOARD:SP_INT (r4:uid27:seq27:SP_INT)
+W	26	24	0
+W	26	25	0
+C	1
+E	27	0	OC
+E	28	0	IS
+S	27	0	X_ALU
+L	27	2	unit=X_ALU acc=0
+S	28	0	OC
+L	28	2	Operand Collector ready
+C	1
+E	28	0	OC
+S	28	0	X_ALU
+L	28	2	unit=X_ALU acc=0
+C	1
+I	30	31	0
+L	30	0	[W00 32/32 d[2..18]] 0xf0 add.s32 %r17, %r3, 1
+L	30	1	pc=0xf0 op=INT space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r82 in=r68\nsrc=hpwl_harness.sm_70.ptx:74\nptx=add.s32 %r17, %r3, 1\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	31	32	0
+L	31	0	[W00 32/32 d[2..18]] 0xf8 max.s32 %r4, %r2, %r17
+L	31	1	pc=0xf8 op=INT space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r69 in=r67,r82\nsrc=hpwl_harness.sm_70.ptx:75\nptx=max.s32 %r4, %r2, %r17\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	26	0	X_ALU
+E	26	3	LANES_32
+E	29	0	SCH
+E	29	1	STL_ALU
+S	26	0	WB
+L	26	2	Completed / Writeback
+S	29	0	IS
+L	29	2	Issued to INT
+S	29	3	LANES_32
+L	29	2	active=32/32 live=32/32 mask=0xffffffff deg[2..18]
+S	30	0	D
+S	31	0	D
+C	1
+E	26	0	WB
+E	27	0	X_ALU
+E	27	3	LANES_32
+E	29	0	IS
+E	30	0	D
+E	31	0	D
+S	27	0	WB
+L	27	2	Completed / Writeback
+S	29	0	OC
+L	29	2	Operand Collector ready
+S	30	0	IS
+L	30	2	Issued to INT
+S	30	3	LANES_32
+L	30	2	active=32/32 live=32/32 mask=0xffffffff deg[2..18]
+S	31	0	SCH
+L	31	2	In ibuffer / scheduler wait
+R	26	26	0
+C	1
+E	27	0	WB
+E	28	0	X_ALU
+E	28	3	LANES_32
+E	29	0	OC
+S	28	0	WB
+L	28	2	Completed / Writeback
+S	29	0	X_ALU
+L	29	2	unit=X_ALU acc=0
+S	31	1	STL_ALU
+L	31	2	DEP_SCOREBOARD:SP_INT (r82:uid31:seq31:SP_INT)
+W	29	26	0
+R	27	27	0
+C	1
+E	28	0	WB
+E	30	0	IS
+S	30	0	OC
+L	30	2	Operand Collector ready
+R	28	28	0
+C	1
+E	30	0	OC
+S	30	0	X_ALU
+L	30	2	unit=X_ALU acc=0
+W	30	25	0
+C	1
+E	29	0	X_ALU
+E	29	3	LANES_32
+S	29	0	WB
+L	29	2	Completed / Writeback
+C	1
+E	29	0	WB
+R	29	29	0
+C	4
+I	32	33	0
+L	32	0	[W00 32/32 d[2..18]] 0x100 sub.s32 %r18, %r4, %r3
+L	32	1	pc=0x100 op=INT space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r83 in=r69,r68\nsrc=hpwl_harness.sm_70.ptx:76\nptx=sub.s32 %r18, %r4, %r3\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	33	34	0
+L	33	0	[W00 32/32 d[2..18]] 0x108 and.b32 %r36, %r18, 3
+L	33	1	pc=0x108 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r101 in=r83\nsrc=hpwl_harness.sm_70.ptx:77\nptx=and.b32 %r36, %r18, 3\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	30	0	X_ALU
+E	30	3	LANES_32
+E	31	0	SCH
+E	31	1	STL_ALU
+S	30	0	WB
+L	30	2	Completed / Writeback
+S	31	0	IS
+L	31	2	Issued to INT
+S	31	3	LANES_32
+L	31	2	active=32/32 live=32/32 mask=0xffffffff deg[2..18]
+S	32	0	D
+S	33	0	D
+C	1
+E	30	0	WB
+E	32	0	D
+E	33	0	D
+S	32	0	SCH
+L	32	2	In ibuffer / scheduler wait
+S	32	1	STL_ALU
+L	32	2	DEP_SCOREBOARD:SP_INT (r69:uid32:seq32:SP_INT)
+S	33	0	SCH
+L	33	2	In ibuffer / scheduler wait
+R	30	30	0
+C	1
+E	31	0	IS
+S	31	0	OC
+L	31	2	Operand Collector ready
+C	1
+E	31	0	OC
+S	31	0	X_ALU
+L	31	2	unit=X_ALU acc=0
+W	31	24	0
+W	31	30	0
+C	15
+E	31	0	X_ALU
+E	31	3	LANES_32
+E	32	0	SCH
+E	32	1	STL_ALU
+S	31	0	WB
+L	31	2	Completed / Writeback
+S	32	0	IS
+L	32	2	Issued to INT
+S	32	3	LANES_32
+L	32	2	active=32/32 live=32/32 mask=0xffffffff deg[2..18]
+C	1
+E	31	0	WB
+S	33	1	STL_ALU
+L	33	2	DEP_SCOREBOARD:SP_INT (r83:uid33:seq33:SP_INT)
+R	31	31	0
+C	1
+E	32	0	IS
+S	32	0	OC
+L	32	2	Operand Collector ready
+C	1
+E	32	0	OC
+S	32	0	X_ALU
+L	32	2	unit=X_ALU acc=0
+W	32	25	0
+W	32	31	0
+C	6
+I	34	35	0
+L	34	0	[W00 32/32 d[2..18]] 0x110 setp.eq.s32 %p4, %r36, 0
+L	34	1	pc=0x110 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r5 in=r101\nsrc=hpwl_harness.sm_70.ptx:78\nptx=setp.eq.s32 %p4, %r36, 0\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	35	36	0
+L	35	0	[W00 32/32 d[2..18]] 0x118 mov.f32 %f42, 0fFF7FFFFF
+L	35	1	pc=0x118 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r63 in=-\nsrc=hpwl_harness.sm_70.ptx:79\nptx=mov.f32 %f42, 0fFF7FFFFF\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	32	0	X_ALU
+E	32	3	LANES_32
+E	33	0	SCH
+E	33	1	STL_ALU
+S	32	0	WB
+L	32	2	Completed / Writeback
+S	33	0	IS
+L	33	2	Issued to INT
+S	33	3	LANES_32
+L	33	2	active=32/32 live=32/32 mask=0xffffffff deg[2..18]
+S	34	0	D
+S	35	0	D
+C	1
+E	32	0	WB
+E	34	0	D
+E	35	0	D
+S	34	0	SCH
+L	34	2	In ibuffer / scheduler wait
+S	34	1	STL_ALU
+L	34	2	DEP_SCOREBOARD:SP_INT (r101:uid34:seq34:SP_INT)
+S	35	0	SCH
+L	35	2	In ibuffer / scheduler wait
+R	32	32	0
+C	1
+E	33	0	IS
+S	33	0	OC
+L	33	2	Operand Collector ready
+C	1
+E	33	0	OC
+S	33	0	X_ALU
+L	33	2	unit=X_ALU acc=0
+W	33	32	0
+C	3
+E	33	0	X_ALU
+E	33	3	LANES_32
+E	34	0	SCH
+E	34	1	STL_ALU
+S	33	0	WB
+L	33	2	Completed / Writeback
+S	34	0	IS
+L	34	2	Issued to INT
+S	34	3	LANES_32
+L	34	2	active=32/32 live=32/32 mask=0xffffffff deg[2..18]
+C	1
+I	36	37	0
+L	36	0	[W00 32/32 d[2..18]] 0x120 mov.f32 %f43, 0f7F7FFFFF
+L	36	1	pc=0x120 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r64 in=-\nsrc=hpwl_harness.sm_70.ptx:80\nptx=mov.f32 %f43, 0f7F7FFFFF\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	37	38	0
+L	37	0	[W00 32/32 d[2..18]] 0x128 mov.u32 %r37, %r3
+L	37	1	pc=0x128 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r102 in=r68\nsrc=hpwl_harness.sm_70.ptx:81\nptx=mov.u32 %r37, %r3\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	33	0	WB
+E	35	0	SCH
+S	35	0	IS
+L	35	2	Issued to INT
+S	35	3	LANES_32
+L	35	2	active=32/32 live=32/32 mask=0xffffffff deg[2..18]
+S	36	0	D
+S	37	0	D
+R	33	33	0
+C	1
+E	34	0	IS
+E	36	0	D
+E	37	0	D
+S	34	0	OC
+L	34	2	Operand Collector ready
+S	36	0	IS
+L	36	2	Issued to INT
+S	36	3	LANES_32
+L	36	2	active=32/32 live=32/32 mask=0xffffffff deg[2..18]
+S	37	0	SCH
+L	37	2	In ibuffer / scheduler wait
+C	1
+I	38	39	0
+L	38	0	[W00 32/32 d[2..18]] 0x130 @%p4 bra $L__BB0_6
+L	38	1	pc=0x130 op=BRANCH space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=- in=r5\nsrc=hpwl_harness.sm_70.ptx:82\nptx=@%p4 bra $L__BB0_6\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	39	40	0
+L	39	0	[W00 32/32 d[2..18]] 0x138 cvta.to.global.u64 %rd23, %rd12
+L	39	1	pc=0x138 op=ALU space=GLOBAL sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r127 in=r116\nsrc=hpwl_harness.sm_70.ptx:85\nptx=cvta.to.global.u64 %rd23, %rd12\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	34	0	OC
+E	35	0	IS
+E	37	0	SCH
+S	34	0	X_ALU
+L	34	2	unit=X_ALU acc=0
+S	35	0	OC
+L	35	2	Operand Collector ready
+S	37	0	IS
+L	37	2	Issued to INT
+S	37	3	LANES_32
+L	37	2	active=32/32 live=32/32 mask=0xffffffff deg[2..18]
+S	38	0	D
+S	39	0	D
+W	34	33	0
+C	1
+E	35	0	OC
+E	36	0	IS
+E	38	0	D
+E	39	0	D
+S	35	0	X_ALU
+L	35	2	unit=X_ALU acc=0
+S	36	0	OC
+L	36	2	Operand Collector ready
+S	38	0	SCH
+L	38	2	In ibuffer / scheduler wait
+S	38	1	STL_ALU
+L	38	2	DEP_SCOREBOARD:SP_INT (r5:uid35:seq35:SP_INT)
+S	39	0	SCH
+L	39	2	In ibuffer / scheduler wait
+C	1
+E	36	0	OC
+E	37	0	IS
+S	36	0	X_ALU
+L	36	2	unit=X_ALU acc=0
+S	37	0	OC
+L	37	2	Operand Collector ready
+C	1
+E	34	0	X_ALU
+E	34	3	LANES_32
+E	37	0	OC
+E	38	0	SCH
+E	38	1	STL_ALU
+S	34	0	WB
+L	34	2	Completed / Writeback
+S	37	0	X_ALU
+L	37	2	unit=X_ALU acc=0
+S	38	0	IS
+L	38	2	Issued to INT
+S	38	3	LANES_32
+L	38	2	active=32/32 live=32/32 mask=0xffffffff deg[2..18]
+W	37	25	0
+C	1
+I	40	41	0
+L	40	0	[W00 32/32 d[2..18]] 0x140 mul.wide.s32 %rd24, %r3, 4
+L	40	1	pc=0x140 op=INT space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r128 in=r68\nsrc=hpwl_harness.sm_70.ptx:87\nptx=mul.wide.s32 %rd24, %r3, 4\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	41	42	0
+L	41	0	[W00 32/32 d[2..18]] 0x148 add.s64 %rd41, %rd23, %rd24
+L	41	1	pc=0x148 op=INT space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r145 in=r127,r128\nsrc=hpwl_harness.sm_70.ptx:88\nptx=add.s64 %rd41, %rd23, %rd24\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	34	0	WB
+E	35	0	X_ALU
+E	35	3	LANES_32
+E	38	0	IS
+E	39	0	SCH
+S	35	0	WB
+L	35	2	Completed / Writeback
+S	38	0	OC
+L	38	2	Operand Collector ready
+S	39	0	IS
+L	39	2	Issued to INT
+S	39	3	LANES_32
+L	39	2	active=32/32 live=32/32 mask=0xffffffff deg[2..18]
+S	40	0	D
+S	41	0	D
+R	34	34	0
+C	1
+E	35	0	WB
+E	36	0	X_ALU
+E	36	3	LANES_32
+E	38	0	OC
+E	40	0	D
+E	41	0	D
+S	36	0	WB
+L	36	2	Completed / Writeback
+S	38	0	X_ALU
+L	38	2	unit=X_ALU acc=0
+S	40	0	IS
+L	40	2	Issued to INT
+S	40	3	LANES_32
+L	40	2	active=32/32 live=32/32 mask=0xffffffff deg[2..18]
+S	41	0	SCH
+L	41	2	In ibuffer / scheduler wait
+W	38	34	0
+R	35	35	0
+C	1
+E	36	0	WB
+E	37	0	X_ALU
+E	37	3	LANES_32
+E	39	0	IS
+S	37	0	WB
+L	37	2	Completed / Writeback
+S	39	0	OC
+L	39	2	Operand Collector ready
+S	41	1	STL_ALU
+L	41	2	DEP_SCOREBOARD:SP_INT (r127:uid40:seq40:SP_INT,r128:uid41:seq41:SP_INT), DEP_SCOREBOARD:SP_INT (r128:uid41:seq41:SP_INT)
+R	36	36	0
+C	1
+E	37	0	WB
+E	39	0	OC
+E	40	0	IS
+S	39	0	X_ALU
+L	39	2	unit=X_ALU acc=0
+S	40	0	OC
+L	40	2	Operand Collector ready
+W	39	1	0
+R	37	37	0
+C	1
+E	38	0	X_ALU
+E	38	3	LANES_32
+E	40	0	OC
+S	38	0	WB
+L	38	2	Completed / Writeback
+S	40	0	X_ALU
+L	40	2	unit=X_ALU acc=0
+W	40	25	0
+C	1
+E	38	0	WB
+R	38	38	0
+C	1
+E	39	0	X_ALU
+E	39	3	LANES_32
+S	39	0	WB
+L	39	2	Completed / Writeback
+C	1
+E	39	0	WB
+R	39	39	0
+C	3
+I	42	43	0
+L	42	0	[W00 32/32 d[2..18]] 0x150 cvta.to.global.u64 %rd4, %rd11
+L	42	1	pc=0x150 op=ALU space=GLOBAL sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r108 in=r115\nsrc=hpwl_harness.sm_70.ptx:90\nptx=cvta.to.global.u64 %rd4, %rd11\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	43	44	0
+L	43	0	[W00 32/32 d[2..18]] 0x158 mov.f32 %f42, 0fFF7FFFFF
+L	43	1	pc=0x158 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r63 in=-\nsrc=hpwl_harness.sm_70.ptx:91\nptx=mov.f32 %f42, 0fFF7FFFFF\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	40	0	X_ALU
+E	40	3	LANES_32
+E	41	0	SCH
+E	41	1	STL_ALU
+S	40	0	WB
+L	40	2	Completed / Writeback
+S	41	0	IS
+L	41	2	Issued to INT
+S	41	3	LANES_32
+L	41	2	active=32/32 live=32/32 mask=0xffffffff deg[2..18]
+S	42	0	D
+S	43	0	D
+C	1
+E	40	0	WB
+E	42	0	D
+E	43	0	D
+S	42	0	IS
+L	42	2	Issued to INT
+S	42	3	LANES_32
+L	42	2	active=32/32 live=32/32 mask=0xffffffff deg[2..18]
+S	43	0	SCH
+L	43	2	In ibuffer / scheduler wait
+R	40	40	0
+C	1
+I	44	45	0
+L	44	0	[W00 32/32 d[2..18]] 0x160 mov.f32 %f43, 0f7F7FFFFF
+L	44	1	pc=0x160 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r64 in=-\nsrc=hpwl_harness.sm_70.ptx:92\nptx=mov.f32 %f43, 0f7F7FFFFF\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	45	46	0
+L	45	0	[W00 32/32 d[2..18]] 0x168 mov.u32 %r37, %r3
+L	45	1	pc=0x168 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r102 in=r68\nsrc=hpwl_harness.sm_70.ptx:93\nptx=mov.u32 %r37, %r3\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	41	0	IS
+E	43	0	SCH
+S	41	0	OC
+L	41	2	Operand Collector ready
+S	43	0	IS
+L	43	2	Issued to INT
+S	43	3	LANES_32
+L	43	2	active=32/32 live=32/32 mask=0xffffffff deg[2..18]
+S	44	0	D
+S	45	0	D
+C	1
+E	41	0	OC
+E	42	0	IS
+E	44	0	D
+E	45	0	D
+S	41	0	X_ALU
+L	41	2	unit=X_ALU acc=0
+S	42	0	OC
+L	42	2	Operand Collector ready
+S	44	0	IS
+L	44	2	Issued to INT
+S	44	3	LANES_32
+L	44	2	active=32/32 live=32/32 mask=0xffffffff deg[2..18]
+S	45	0	SCH
+L	45	2	In ibuffer / scheduler wait
+W	41	39	0
+W	41	40	0
+C	1
+I	46	47	0
+L	46	0	[W00 32/32 d[2..18]] 0x170 ld.global.u32 %r23, [%rd41]
+L	46	1	pc=0x170 op=LD space=GLOBAL sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r88 in=r145\nsrc=hpwl_harness.sm_70.ptx:98\nptx=ld.global.u32 %r23, [%rd41]\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	47	48	0
+L	47	0	[W00 32/32 d[2..18]] 0x178 mul.wide.s32 %rd25, %r23, 4
+L	47	1	pc=0x178 op=INT space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r129 in=r88\nsrc=hpwl_harness.sm_70.ptx:99\nptx=mul.wide.s32 %rd25, %r23, 4\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	45	0	SCH
+S	45	0	IS
+L	45	2	Issued to INT
+S	45	3	LANES_32
+L	45	2	active=32/32 live=32/32 mask=0xffffffff deg[2..18]
+S	46	0	D
+S	47	0	D
+C	1
+E	42	0	OC
+E	44	0	IS
+E	46	0	D
+E	47	0	D
+S	42	0	X_ALU
+L	42	2	unit=X_ALU acc=0
+S	44	0	OC
+L	44	2	Operand Collector ready
+S	46	0	SCH
+L	46	2	In ibuffer / scheduler wait
+S	46	1	STL_ALU
+L	46	2	DEP_SCOREBOARD:SP_INT (r145:uid42:seq42:SP_INT)
+S	47	0	SCH
+L	47	2	In ibuffer / scheduler wait
+W	42	0	0
+C	2
+E	43	0	IS
+E	44	0	OC
+S	43	0	OC
+L	43	2	Operand Collector ready
+S	44	0	X_ALU
+L	44	2	unit=X_ALU acc=0
+C	1
+E	42	0	X_ALU
+E	42	3	LANES_32
+E	43	0	OC
+E	45	0	IS
+S	42	0	WB
+L	42	2	Completed / Writeback
+S	43	0	X_ALU
+L	43	2	unit=X_ALU acc=0
+S	45	0	OC
+L	45	2	Operand Collector ready
+C	1
+E	41	0	X_ALU
+E	41	3	LANES_32
+E	42	0	WB
+E	45	0	OC
+E	46	0	SCH
+E	46	1	STL_ALU
+S	41	0	WB
+L	41	2	Completed / Writeback
+S	45	0	X_ALU
+L	45	2	unit=X_ALU acc=0
+S	46	0	IS
+L	46	2	Issued to MEM
+S	46	3	LANES_32
+L	46	2	active=32/32 live=32/32 mask=0xffffffff deg[2..18]
+W	45	25	0
+R	42	41	0
+C	1
+E	41	0	WB
+E	44	0	X_ALU
+E	44	3	LANES_32
+S	44	0	WB
+L	44	2	Completed / Writeback
+S	47	1	STL_GMEM
+L	47	2	DEP_SCOREBOARD:MEM_GLOBAL (r88:uid47:seq47:MEM_GLOBAL)
+R	41	42	0
+C	1
+E	43	0	X_ALU
+E	43	3	LANES_32
+E	44	0	WB
+E	46	0	IS
+S	43	0	WB
+L	43	2	Completed / Writeback
+S	46	0	OC
+L	46	2	Operand Collector ready
+R	44	43	0
+C	1
+E	43	0	WB
+E	45	0	X_ALU
+E	45	3	LANES_32
+E	46	0	OC
+S	45	0	WB
+L	45	2	Completed / Writeback
+S	46	0	X_MEM
+L	46	2	unit=X_MEM acc=8
+W	46	41	0
+R	43	44	0
+C	1
+E	45	0	WB
+S	46	1	MEM_COAL
+L	46	2	COAL_STALL (rem=4)
+S	46	2	L1_LATQ
+L	46	2	reqs=8 hit=0 miss=8 hres=0 byp=0 addrs=0xc000002e0,0xc000002c0,0xc000002a0,0xc00000280
+R	45	45	0
+C	1
+E	46	1	MEM_COAL
+C	19
+E	46	2	L1_LATQ
+S	46	2	DRAM_MISS
+L	46	2	reqs=8 hit=0 miss=8 hres=0 byp=0 addrs=0xc000002e0,0xc000002c0,0xc000002a0,0xc00000280
+C	176
+I	48	49	0
+L	48	0	[W00 32/32 d[2..18]] 0x180 add.s64 %rd26, %rd4, %rd25
+L	48	1	pc=0x180 op=INT space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r130 in=r108,r129\nsrc=hpwl_harness.sm_70.ptx:100\nptx=add.s64 %rd26, %rd4, %rd25\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	49	50	0
+L	49	0	[W00 32/32 d[2..18]] 0x188 ld.global.f32 %f22, [%rd26]
+L	49	1	pc=0x188 op=LD space=GLOBAL sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r43 in=r130\nsrc=hpwl_harness.sm_70.ptx:101\nptx=ld.global.f32 %f22, [%rd26]\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	46	0	X_MEM
+E	46	3	LANES_32
+E	47	0	SCH
+E	47	1	STL_GMEM
+S	46	0	WB
+L	46	2	Completed / Writeback
+S	47	0	IS
+L	47	2	Issued to INT
+S	47	3	LANES_32
+L	47	2	active=32/32 live=32/32 mask=0xffffffff deg[2..18]
+S	48	0	D
+S	49	0	D
+C	1
+E	46	0	WB
+E	46	2	DRAM_MISS
+E	48	0	D
+E	49	0	D
+S	48	0	SCH
+L	48	2	In ibuffer / scheduler wait
+S	48	1	STL_ALU
+L	48	2	DEP_SCOREBOARD:SP_INT (r129:uid48:seq48:SP_INT)
+S	49	0	SCH
+L	49	2	In ibuffer / scheduler wait
+R	46	46	0
+C	1
+E	47	0	IS
+S	47	0	OC
+L	47	2	Operand Collector ready
+C	1
+E	47	0	OC
+S	47	0	X_ALU
+L	47	2	unit=X_ALU acc=0
+W	47	46	0
+C	6
+E	47	0	X_ALU
+E	47	3	LANES_32
+E	48	0	SCH
+E	48	1	STL_ALU
+S	47	0	WB
+L	47	2	Completed / Writeback
+S	48	0	IS
+L	48	2	Issued to INT
+S	48	3	LANES_32
+L	48	2	active=32/32 live=32/32 mask=0xffffffff deg[2..18]
+C	1
+E	47	0	WB
+S	49	1	STL_ALU
+L	49	2	DEP_SCOREBOARD:SP_INT (r130:uid49:seq49:SP_INT)
+R	47	47	0
+C	1
+E	48	0	IS
+S	48	0	OC
+L	48	2	Operand Collector ready
+C	1
+E	48	0	OC
+S	48	0	X_ALU
+L	48	2	unit=X_ALU acc=0
+W	48	42	0
+W	48	47	0
+C	6
+I	50	51	0
+L	50	0	[W00 32/32 d[2..18]] 0x190 setp.lt.f32 %p5, %f22, %f43
+L	50	1	pc=0x190 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r6 in=r43,r64\nsrc=hpwl_harness.sm_70.ptx:103\nptx=setp.lt.f32 %p5, %f22, %f43\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	51	52	0
+L	51	0	[W00 32/32 d[2..18]] 0x198 selp.f32 %f43, %f22, %f43, %p5
+L	51	1	pc=0x198 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r64 in=r43,r64,r6\nsrc=hpwl_harness.sm_70.ptx:104\nptx=selp.f32 %f43, %f22, %f43, %p5\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	48	0	X_ALU
+E	48	3	LANES_32
+E	49	0	SCH
+E	49	1	STL_ALU
+S	48	0	WB
+L	48	2	Completed / Writeback
+S	49	0	IS
+L	49	2	Issued to MEM
+S	49	3	LANES_32
+L	49	2	active=32/32 live=32/32 mask=0xffffffff deg[2..18]
+S	50	0	D
+S	51	0	D
+C	1
+E	48	0	WB
+E	50	0	D
+E	51	0	D
+S	50	0	SCH
+L	50	2	In ibuffer / scheduler wait
+S	50	1	STL_GMEM
+L	50	2	DEP_SCOREBOARD:MEM_GLOBAL (r43:uid50:seq50:MEM_GLOBAL)
+S	51	0	SCH
+L	51	2	In ibuffer / scheduler wait
+R	48	48	0
+C	1
+E	49	0	IS
+S	49	0	OC
+L	49	2	Operand Collector ready
+C	1
+E	49	0	OC
+S	49	0	X_MEM
+L	49	2	unit=X_MEM acc=8
+W	49	48	0
+C	1
+S	49	1	MEM_COAL
+L	49	2	COAL_STALL (rem=4)
+S	49	2	L1_LATQ
+L	49	2	reqs=8 hit=0 miss=8 hres=0 byp=0 addrs=0xc000000e0,0xc000000c0,0xc000000a0,0xc00000080
+C	1
+E	49	1	MEM_COAL
+C	19
+E	49	2	L1_LATQ
+S	49	2	DRAM_MISS
+L	49	2	reqs=8 hit=0 miss=8 hres=0 byp=0 addrs=0xc000000e0,0xc000000c0,0xc000000a0,0xc00000080
+C	176
+E	49	0	X_MEM
+E	49	3	LANES_32
+E	50	0	SCH
+E	50	1	STL_GMEM
+S	49	0	WB
+L	49	2	Completed / Writeback
+S	50	0	IS
+L	50	2	Issued to INT
+S	50	3	LANES_32
+L	50	2	active=32/32 live=32/32 mask=0xffffffff deg[2..18]
+C	1
+E	49	0	WB
+E	49	2	DRAM_MISS
+S	51	1	STL_ALU
+L	51	2	DEP_SCOREBOARD:SP_INT (r6:uid51:seq51:SP_INT)
+R	49	49	0
+C	1
+E	50	0	IS
+S	50	0	OC
+L	50	2	Operand Collector ready
+C	1
+E	50	0	OC
+S	50	0	X_ALU
+L	50	2	unit=X_ALU acc=0
+W	50	44	0
+W	50	49	0
+C	3
+I	52	53	0
+L	52	0	[W00 32/32 d[2..18]] 0x1a0 setp.gt.f32 %p6, %f22, %f42
+L	52	1	pc=0x1a0 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r7 in=r43,r63\nsrc=hpwl_harness.sm_70.ptx:106\nptx=setp.gt.f32 %p6, %f22, %f42\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	53	54	0
+L	53	0	[W00 32/32 d[2..18]] 0x1a8 selp.f32 %f42, %f22, %f42, %p6
+L	53	1	pc=0x1a8 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r63 in=r43,r63,r7\nsrc=hpwl_harness.sm_70.ptx:107\nptx=selp.f32 %f42, %f22, %f42, %p6\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	54	67	0
+L	54	0	[W00 32/32 d[2..18]] 0x1a0 setp.gt.f32 %p6, %f22, %f42
+L	54	1	pc=0x1a0 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r7 in=r43,r63\nsrc=hpwl_harness.sm_70.ptx:106\nptx=setp.gt.f32 %p6, %f22, %f42\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	50	0	X_ALU
+E	50	3	LANES_32
+E	51	0	SCH
+E	51	1	STL_ALU
+S	50	0	WB
+L	50	2	Completed / Writeback
+S	51	0	IS
+L	51	2	Issued to INT
+S	51	3	LANES_32
+L	51	2	active=32/32 live=32/32 mask=0xffffffff deg[2..18]
+S	52	0	D
+S	53	0	D
+S	54	0	F
+C	1
+E	50	0	WB
+E	52	0	D
+E	53	0	D
+S	52	0	IS
+L	52	2	Issued to INT
+S	52	3	LANES_32
+L	52	2	active=32/32 live=32/32 mask=0xffffffff deg[2..18]
+S	53	0	SCH
+L	53	2	In ibuffer / scheduler wait
+R	50	50	0
+C	1
+E	51	0	IS
+S	51	0	OC
+L	51	2	Operand Collector ready
+S	53	1	STL_ALU
+L	53	2	DEP_SCOREBOARD:SP_INT (r7:uid53:seq53:SP_INT)
+C	1
+E	51	0	OC
+E	52	0	IS
+S	51	0	X_ALU
+L	51	2	unit=X_ALU acc=0
+S	52	0	OC
+L	52	2	Operand Collector ready
+W	51	44	0
+W	51	49	0
+W	51	50	0
+C	1
+E	52	0	OC
+S	52	0	X_ALU
+L	52	2	unit=X_ALU acc=0
+W	52	43	0
+W	52	49	0
+C	2
+E	51	0	X_ALU
+E	51	3	LANES_32
+S	51	0	WB
+L	51	2	Completed / Writeback
+C	1
+I	55	55	0
+L	55	0	[W00 32/32 d[2..18]] 0x1b0 add.s32 %r37, %r37, 1
+L	55	1	pc=0x1b0 op=INT space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r102 in=r102\nsrc=hpwl_harness.sm_70.ptx:109\nptx=add.s32 %r37, %r37, 1\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	56	56	0
+L	56	0	[W00 32/32 d[2..18]] 0x1b8 add.s64 %rd41, %rd41, 4
+L	56	1	pc=0x1b8 op=INT space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r145 in=r145\nsrc=hpwl_harness.sm_70.ptx:111\nptx=add.s64 %rd41, %rd41, 4\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	57	69	0
+L	57	0	[W00 32/32 d[2..18]] 0x1b0 add.s32 %r37, %r37, 1
+L	57	1	pc=0x1b0 op=INT space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r102 in=r102\nsrc=hpwl_harness.sm_70.ptx:109\nptx=add.s32 %r37, %r37, 1\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	51	0	WB
+E	52	0	X_ALU
+E	52	3	LANES_32
+E	53	0	SCH
+E	53	1	STL_ALU
+S	52	0	WB
+L	52	2	Completed / Writeback
+S	53	0	IS
+L	53	2	Issued to INT
+S	53	3	LANES_32
+L	53	2	active=32/32 live=32/32 mask=0xffffffff deg[2..18]
+S	55	0	D
+S	56	0	D
+S	57	0	F
+R	51	51	0
+C	1
+E	52	0	WB
+E	55	0	D
+E	56	0	D
+S	55	0	IS
+L	55	2	Issued to INT
+S	55	3	LANES_32
+L	55	2	active=32/32 live=32/32 mask=0xffffffff deg[2..18]
+S	56	0	SCH
+L	56	2	In ibuffer / scheduler wait
+R	52	52	0
+C	1
+I	58	57	0
+L	58	0	[W00 32/32 d[2..18]] 0x1c0 add.s32 %r36, %r36, -1
+L	58	1	pc=0x1c0 op=INT space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r101 in=r101\nsrc=hpwl_harness.sm_70.ptx:112\nptx=add.s32 %r36, %r36, -1\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	59	58	0
+L	59	0	[W00 32/32 d[2..18]] 0x1c8 setp.ne.s32 %p7, %r36, 0
+L	59	1	pc=0x1c8 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r8 in=r101\nsrc=hpwl_harness.sm_70.ptx:113\nptx=setp.ne.s32 %p7, %r36, 0\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	60	71	0
+L	60	0	[W00 32/32 d[2..18]] 0x1c0 add.s32 %r36, %r36, -1
+L	60	1	pc=0x1c0 op=INT space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r101 in=r101\nsrc=hpwl_harness.sm_70.ptx:112\nptx=add.s32 %r36, %r36, -1\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	56	0	SCH
+S	56	0	IS
+L	56	2	Issued to INT
+S	56	3	LANES_32
+L	56	2	active=32/32 live=32/32 mask=0xffffffff deg[2..18]
+S	58	0	D
+S	59	0	D
+S	60	0	F
+C	1
+E	55	0	IS
+E	58	0	D
+E	59	0	D
+S	55	0	OC
+L	55	2	Operand Collector ready
+S	58	0	IS
+L	58	2	Issued to INT
+S	58	3	LANES_32
+L	58	2	active=32/32 live=32/32 mask=0xffffffff deg[2..18]
+S	59	0	SCH
+L	59	2	In ibuffer / scheduler wait
+C	1
+E	53	0	IS
+E	55	0	OC
+S	53	0	OC
+L	53	2	Operand Collector ready
+S	55	0	X_ALU
+L	55	2	unit=X_ALU acc=0
+S	59	1	STL_ALU
+L	59	2	DEP_SCOREBOARD:SP_INT (r101:uid57:seq57:SP_INT)
+W	55	45	0
+C	2
+E	53	0	OC
+E	56	0	IS
+S	53	0	X_ALU
+L	53	2	unit=X_ALU acc=0
+S	56	0	OC
+L	56	2	Operand Collector ready
+W	53	43	0
+W	53	49	0
+W	53	52	0
+C	1
+E	56	0	OC
+E	58	0	IS
+S	56	0	X_ALU
+L	56	2	unit=X_ALU acc=0
+S	58	0	OC
+L	58	2	Operand Collector ready
+W	56	41	0
+C	2
+E	53	0	X_ALU
+E	53	3	LANES_32
+E	58	0	OC
+S	53	0	WB
+L	53	2	Completed / Writeback
+S	58	0	X_ALU
+L	58	2	unit=X_ALU acc=0
+W	58	33	0
+C	1
+E	53	0	WB
+E	55	0	X_ALU
+E	55	3	LANES_32
+S	55	0	WB
+L	55	2	Completed / Writeback
+R	53	53	0
+C	1
+E	55	0	WB
+R	55	54	0
+C	2
+E	56	0	X_ALU
+E	56	3	LANES_32
+S	56	0	WB
+L	56	2	Completed / Writeback
+C	1
+E	56	0	WB
+R	56	55	0
+C	1
+I	61	59	0
+L	61	0	[W00 32/32 d[2..18]] 0x1d0 @%p7 bra $L__BB0_5
+L	61	1	pc=0x1d0 op=BRANCH space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=- in=r8\nsrc=hpwl_harness.sm_70.ptx:114\nptx=@%p7 bra $L__BB0_5\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	62	60	0
+L	62	0	[W00 32/32 d[2..18]] 0x1d8 not.b32 %r24, %r3
+L	62	1	pc=0x1d8 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r89 in=r68\nsrc=hpwl_harness.sm_70.ptx:117\nptx=not.b32 %r24, %r3\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	63	73	0
+L	63	0	[W00 32/32 d[2..18]] 0x1d0 @%p7 bra $L__BB0_5
+L	63	1	pc=0x1d0 op=BRANCH space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=- in=r8\nsrc=hpwl_harness.sm_70.ptx:114\nptx=@%p7 bra $L__BB0_5\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	58	0	X_ALU
+E	58	3	LANES_32
+E	59	0	SCH
+E	59	1	STL_ALU
+S	58	0	WB
+L	58	2	Completed / Writeback
+S	59	0	IS
+L	59	2	Issued to INT
+S	59	3	LANES_32
+L	59	2	active=32/32 live=32/32 mask=0xffffffff deg[2..18]
+S	61	0	D
+S	62	0	D
+L	62	2	Flushed: FLUSH
+S	63	0	F
+C	1
+E	58	0	WB
+E	61	0	D
+S	61	0	SCH
+L	61	2	In ibuffer / scheduler wait
+S	61	1	STL_ALU
+L	61	2	DEP_SCOREBOARD:SP_INT (r8:uid58:seq58:SP_INT)
+R	58	56	0
+C	1
+E	59	0	IS
+S	59	0	OC
+L	59	2	Operand Collector ready
+C	1
+E	59	0	OC
+S	59	0	X_ALU
+L	59	2	unit=X_ALU acc=0
+W	59	58	0
+C	3
+E	59	0	X_ALU
+E	59	3	LANES_32
+E	61	0	SCH
+E	61	1	STL_ALU
+S	59	0	WB
+L	59	2	Completed / Writeback
+S	61	0	IS
+L	61	2	Issued to INT
+S	61	3	LANES_32
+L	61	2	active=32/32 live=32/32 mask=0xffffffff deg[2..18]
+C	1
+I	64	61	0
+L	64	0	[W00 32/32 d[2..18]] 0x170 ld.global.u32 %r23, [%rd41]
+L	64	1	pc=0x170 op=LD space=GLOBAL sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r88 in=r145\nsrc=hpwl_harness.sm_70.ptx:98\nptx=ld.global.u32 %r23, [%rd41]\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	65	62	0
+L	65	0	[W00 32/32 d[2..18]] 0x178 mul.wide.s32 %rd25, %r23, 4
+L	65	1	pc=0x178 op=INT space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r129 in=r88\nsrc=hpwl_harness.sm_70.ptx:99\nptx=mul.wide.s32 %rd25, %r23, 4\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	59	0	WB
+E	61	0	IS
+E	62	0	D
+S	61	0	OC
+L	61	2	Operand Collector ready
+S	64	0	D
+S	65	0	D
+R	59	57	0
+R	62	0	1
+C	1
+E	61	0	OC
+E	64	0	D
+E	65	0	D
+S	61	0	X_ALU
+L	61	2	unit=X_ALU acc=0
+S	64	0	IS
+L	64	2	Issued to MEM
+S	64	3	LANES_32
+L	64	2	active=32/32 live=32/32 mask=0xffffffff deg[2..18]
+S	65	0	SCH
+L	65	2	In ibuffer / scheduler wait
+W	61	59	0
+C	1
+S	65	1	STL_GMEM
+L	65	2	DEP_SCOREBOARD:MEM_GLOBAL (r88:uid60:seq61:MEM_GLOBAL)
+C	1
+E	64	0	IS
+S	64	0	OC
+L	64	2	Operand Collector ready
+C	1
+E	61	0	X_ALU
+E	61	3	LANES_32
+E	64	0	OC
+S	61	0	WB
+L	61	2	Completed / Writeback
+S	64	0	X_MEM
+L	64	2	unit=X_MEM acc=8
+W	64	56	0
+C	1
+E	61	0	WB
+S	64	1	MEM_COAL
+L	64	2	COAL_STALL (rem=4)
+S	64	2	L1_LATQ
+L	64	2	reqs=8 hit=8 miss=0 hres=0 byp=0 addrs=0xc000002e0,0xc000002c0,0xc000002a0,0xc00000280
+R	61	58	0
+C	1
+E	64	1	MEM_COAL
+C	19
+E	64	2	L1_LATQ
+S	64	2	L1_HIT
+L	64	2	reqs=8 hit=8 miss=0 hres=0 byp=0 addrs=0xc000002e0,0xc000002c0,0xc000002a0,0xc00000280
+C	1
+I	66	63	0
+L	66	0	[W00 32/32 d[2..18]] 0x180 add.s64 %rd26, %rd4, %rd25
+L	66	1	pc=0x180 op=INT space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r130 in=r108,r129\nsrc=hpwl_harness.sm_70.ptx:100\nptx=add.s64 %rd26, %rd4, %rd25\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	67	64	0
+L	67	0	[W00 32/32 d[2..18]] 0x188 ld.global.f32 %f22, [%rd26]
+L	67	1	pc=0x188 op=LD space=GLOBAL sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r43 in=r130\nsrc=hpwl_harness.sm_70.ptx:101\nptx=ld.global.f32 %f22, [%rd26]\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	64	0	X_MEM
+E	64	3	LANES_32
+E	65	0	SCH
+E	65	1	STL_GMEM
+S	64	0	WB
+L	64	2	Completed / Writeback
+S	65	0	IS
+L	65	2	Issued to INT
+S	65	3	LANES_32
+L	65	2	active=32/32 live=32/32 mask=0xffffffff deg[2..18]
+S	66	0	D
+S	67	0	D
+C	1
+E	64	0	WB
+E	64	2	L1_HIT
+E	66	0	D
+E	67	0	D
+S	66	0	SCH
+L	66	2	In ibuffer / scheduler wait
+S	66	1	STL_ALU
+L	66	2	DEP_SCOREBOARD:SP_INT (r129:uid61:seq62:SP_INT)
+S	67	0	SCH
+L	67	2	In ibuffer / scheduler wait
+R	64	59	0
+C	1
+E	65	0	IS
+S	65	0	OC
+L	65	2	Operand Collector ready
+C	1
+E	65	0	OC
+S	65	0	X_ALU
+L	65	2	unit=X_ALU acc=0
+W	65	64	0
+C	6
+E	65	0	X_ALU
+E	65	3	LANES_32
+E	66	0	SCH
+E	66	1	STL_ALU
+S	65	0	WB
+L	65	2	Completed / Writeback
+S	66	0	IS
+L	66	2	Issued to INT
+S	66	3	LANES_32
+L	66	2	active=32/32 live=32/32 mask=0xffffffff deg[2..18]
+C	1
+E	65	0	WB
+S	67	1	STL_ALU
+L	67	2	DEP_SCOREBOARD:SP_INT (r130:uid62:seq63:SP_INT)
+R	65	60	0
+C	1
+E	66	0	IS
+S	66	0	OC
+L	66	2	Operand Collector ready
+C	1
+E	66	0	OC
+S	66	0	X_ALU
+L	66	2	unit=X_ALU acc=0
+W	66	42	0
+W	66	65	0
+C	6
+I	68	65	0
+L	68	0	[W00 32/32 d[2..18]] 0x190 setp.lt.f32 %p5, %f22, %f43
+L	68	1	pc=0x190 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r6 in=r43,r64\nsrc=hpwl_harness.sm_70.ptx:103\nptx=setp.lt.f32 %p5, %f22, %f43\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	69	66	0
+L	69	0	[W00 32/32 d[2..18]] 0x198 selp.f32 %f43, %f22, %f43, %p5
+L	69	1	pc=0x198 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r64 in=r43,r64,r6\nsrc=hpwl_harness.sm_70.ptx:104\nptx=selp.f32 %f43, %f22, %f43, %p5\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	66	0	X_ALU
+E	66	3	LANES_32
+E	67	0	SCH
+E	67	1	STL_ALU
+S	66	0	WB
+L	66	2	Completed / Writeback
+S	67	0	IS
+L	67	2	Issued to MEM
+S	67	3	LANES_32
+L	67	2	active=32/32 live=32/32 mask=0xffffffff deg[2..18]
+S	68	0	D
+S	69	0	D
+C	1
+E	66	0	WB
+E	68	0	D
+E	69	0	D
+S	68	0	SCH
+L	68	2	In ibuffer / scheduler wait
+S	68	1	STL_GMEM
+L	68	2	DEP_SCOREBOARD:MEM_GLOBAL (r43:uid63:seq64:MEM_GLOBAL)
+S	69	0	SCH
+L	69	2	In ibuffer / scheduler wait
+R	66	61	0
+C	1
+E	67	0	IS
+S	67	0	OC
+L	67	2	Operand Collector ready
+C	1
+E	67	0	OC
+S	67	0	X_MEM
+L	67	2	unit=X_MEM acc=8
+W	67	66	0
+C	1
+S	67	1	MEM_COAL
+L	67	2	COAL_STALL (rem=4)
+S	67	2	L1_LATQ
+L	67	2	reqs=8 hit=8 miss=0 hres=0 byp=0 addrs=0xc000000e0,0xc000000c0,0xc000000a0,0xc00000080
+C	1
+E	67	1	MEM_COAL
+C	19
+E	67	2	L1_LATQ
+S	67	2	L1_HIT
+L	67	2	reqs=8 hit=8 miss=0 hres=0 byp=0 addrs=0xc000000e0,0xc000000c0,0xc000000a0,0xc00000080
+C	1
+E	67	0	X_MEM
+E	67	3	LANES_32
+E	68	0	SCH
+E	68	1	STL_GMEM
+S	67	0	WB
+L	67	2	Completed / Writeback
+S	68	0	IS
+L	68	2	Issued to INT
+S	68	3	LANES_32
+L	68	2	active=32/32 live=32/32 mask=0xffffffff deg[2..18]
+C	1
+E	67	0	WB
+E	67	2	L1_HIT
+S	69	1	STL_ALU
+L	69	2	DEP_SCOREBOARD:SP_INT (r6:uid64:seq65:SP_INT)
+R	67	62	0
+C	1
+E	68	0	IS
+S	68	0	OC
+L	68	2	Operand Collector ready
+C	1
+E	68	0	OC
+S	68	0	X_ALU
+L	68	2	unit=X_ALU acc=0
+W	68	51	0
+W	68	67	0
+C	3
+I	70	68	0
+L	70	0	[W00 32/32 d[2..18]] 0x1a8 selp.f32 %f42, %f22, %f42, %p6
+L	70	1	pc=0x1a8 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r63 in=r43,r63,r7\nsrc=hpwl_harness.sm_70.ptx:107\nptx=selp.f32 %f42, %f22, %f42, %p6\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	54	0	F
+E	68	0	X_ALU
+E	68	3	LANES_32
+E	69	0	SCH
+E	69	1	STL_ALU
+S	54	0	D
+S	68	0	WB
+L	68	2	Completed / Writeback
+S	69	0	IS
+L	69	2	Issued to INT
+S	69	3	LANES_32
+L	69	2	active=32/32 live=32/32 mask=0xffffffff deg[2..18]
+S	70	0	D
+C	1
+E	54	0	D
+E	68	0	WB
+E	70	0	D
+S	54	0	IS
+L	54	2	Issued to INT
+S	54	3	LANES_32
+L	54	2	active=32/32 live=32/32 mask=0xffffffff deg[2..18]
+S	70	0	SCH
+L	70	2	In ibuffer / scheduler wait
+R	68	63	0
+C	1
+E	69	0	IS
+S	69	0	OC
+L	69	2	Operand Collector ready
+S	70	1	STL_ALU
+L	70	2	DEP_SCOREBOARD:SP_INT (r7:uid66:seq67:SP_INT)
+C	1
+E	54	0	IS
+E	69	0	OC
+S	54	0	OC
+L	54	2	Operand Collector ready
+S	69	0	X_ALU
+L	69	2	unit=X_ALU acc=0
+W	69	51	0
+W	69	67	0
+W	69	68	0
+C	1
+E	54	0	OC
+S	54	0	X_ALU
+L	54	2	unit=X_ALU acc=0
+W	54	49	0
+W	54	53	0
+C	2
+E	69	0	X_ALU
+E	69	3	LANES_32
+S	69	0	WB
+L	69	2	Completed / Writeback
+C	1
+I	71	70	0
+L	71	0	[W00 32/32 d[2..18]] 0x1b8 add.s64 %rd41, %rd41, 4
+L	71	1	pc=0x1b8 op=INT space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r145 in=r145\nsrc=hpwl_harness.sm_70.ptx:111\nptx=add.s64 %rd41, %rd41, 4\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	54	0	X_ALU
+E	54	3	LANES_32
+E	57	0	F
+E	69	0	WB
+E	70	0	SCH
+E	70	1	STL_ALU
+S	54	0	WB
+L	54	2	Completed / Writeback
+S	57	0	D
+S	70	0	IS
+L	70	2	Issued to INT
+S	70	3	LANES_32
+L	70	2	active=32/32 live=32/32 mask=0xffffffff deg[2..18]
+S	71	0	D
+R	69	64	0
+C	1
+E	54	0	WB
+E	57	0	D
+E	71	0	D
+S	57	0	IS
+L	57	2	Issued to INT
+S	57	3	LANES_32
+L	57	2	active=32/32 live=32/32 mask=0xffffffff deg[2..18]
+S	71	0	SCH
+L	71	2	In ibuffer / scheduler wait
+R	54	65	0
+C	1
+I	72	72	0
+L	72	0	[W00 32/32 d[2..18]] 0x1c8 setp.ne.s32 %p7, %r36, 0
+L	72	1	pc=0x1c8 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r8 in=r101\nsrc=hpwl_harness.sm_70.ptx:113\nptx=setp.ne.s32 %p7, %r36, 0\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	60	0	F
+E	71	0	SCH
+S	60	0	D
+S	71	0	IS
+L	71	2	Issued to INT
+S	71	3	LANES_32
+L	71	2	active=32/32 live=32/32 mask=0xffffffff deg[2..18]
+S	72	0	D
+C	1
+E	57	0	IS
+E	60	0	D
+E	72	0	D
+S	57	0	OC
+L	57	2	Operand Collector ready
+S	60	0	IS
+L	60	2	Issued to INT
+S	60	3	LANES_32
+L	60	2	active=32/32 live=32/32 mask=0xffffffff deg[2..18]
+S	72	0	SCH
+L	72	2	In ibuffer / scheduler wait
+C	1
+E	57	0	OC
+E	70	0	IS
+S	57	0	X_ALU
+L	57	2	unit=X_ALU acc=0
+S	70	0	OC
+L	70	2	Operand Collector ready
+S	72	1	STL_ALU
+L	72	2	DEP_SCOREBOARD:SP_INT (r101:uid70:seq71:SP_INT)
+W	57	55	0
+C	2
+E	70	0	OC
+E	71	0	IS
+S	70	0	X_ALU
+L	70	2	unit=X_ALU acc=0
+S	71	0	OC
+L	71	2	Operand Collector ready
+W	70	53	0
+W	70	67	0
+W	70	54	0
+C	1
+E	60	0	IS
+E	71	0	OC
+S	60	0	OC
+L	60	2	Operand Collector ready
+S	71	0	X_ALU
+L	71	2	unit=X_ALU acc=0
+W	71	56	0
+C	2
+E	60	0	OC
+E	70	0	X_ALU
+E	70	3	LANES_32
+S	60	0	X_ALU
+L	60	2	unit=X_ALU acc=0
+S	70	0	WB
+L	70	2	Completed / Writeback
+W	60	58	0
+C	1
+E	57	0	X_ALU
+E	57	3	LANES_32
+E	70	0	WB
+S	57	0	WB
+L	57	2	Completed / Writeback
+R	70	66	0
+C	1
+E	57	0	WB
+R	57	67	0
+C	2
+E	71	0	X_ALU
+E	71	3	LANES_32
+S	71	0	WB
+L	71	2	Completed / Writeback
+C	1
+E	71	0	WB
+R	71	68	0
+C	1
+I	73	74	0
+L	73	0	[W00 32/32 d[2..18]] 0x1d8 not.b32 %r24, %r3
+L	73	1	pc=0x1d8 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r89 in=r68\nsrc=hpwl_harness.sm_70.ptx:117\nptx=not.b32 %r24, %r3\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	60	0	X_ALU
+E	60	3	LANES_32
+E	63	0	F
+E	72	0	SCH
+E	72	1	STL_ALU
+S	60	0	WB
+L	60	2	Completed / Writeback
+S	63	0	D
+S	72	0	IS
+L	72	2	Issued to INT
+S	72	3	LANES_32
+L	72	2	active=32/32 live=32/32 mask=0xffffffff deg[2..18]
+S	73	0	D
+C	1
+E	60	0	WB
+E	63	0	D
+E	73	0	D
+S	63	0	SCH
+L	63	2	In ibuffer / scheduler wait
+S	63	1	STL_ALU
+L	63	2	DEP_SCOREBOARD:SP_INT (r8:uid71:seq72:SP_INT)
+S	73	0	SCH
+L	73	2	In ibuffer / scheduler wait
+R	60	69	0
+C	1
+E	72	0	IS
+S	72	0	OC
+L	72	2	Operand Collector ready
+C	1
+E	72	0	OC
+S	72	0	X_ALU
+L	72	2	unit=X_ALU acc=0
+W	72	60	0
+C	3
+E	63	0	SCH
+E	63	1	STL_ALU
+E	72	0	X_ALU
+E	72	3	LANES_32
+S	63	0	IS
+L	63	2	Issued to INT
+S	63	3	LANES_32
+L	63	2	active=32/32 live=32/32 mask=0xffffffff deg[2..18]
+S	72	0	WB
+L	72	2	Completed / Writeback
+C	1
+I	74	75	0
+L	74	0	[W00 32/32 d[2..18]] 0x1e0 add.s32 %r25, %r4, %r24
+L	74	1	pc=0x1e0 op=INT space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r90 in=r69,r89\nsrc=hpwl_harness.sm_70.ptx:118\nptx=add.s32 %r25, %r4, %r24\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	75	76	0
+L	75	0	[W00 32/32 d[2..18]] 0x1e8 setp.lt.u32 %p8, %r25, 3
+L	75	1	pc=0x1e8 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r9 in=r90\nsrc=hpwl_harness.sm_70.ptx:119\nptx=setp.lt.u32 %p8, %r25, 3\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	63	0	IS
+E	72	0	WB
+E	73	0	SCH
+S	63	0	OC
+L	63	2	Operand Collector ready
+S	73	0	IS
+L	73	2	Issued to INT
+S	73	3	LANES_32
+L	73	2	active=32/32 live=32/32 mask=0xffffffff deg[2..18]
+S	74	0	D
+S	75	0	D
+R	72	70	0
+C	1
+E	63	0	OC
+E	74	0	D
+E	75	0	D
+S	63	0	X_ALU
+L	63	2	unit=X_ALU acc=0
+S	74	0	SCH
+L	74	2	In ibuffer / scheduler wait
+S	74	1	STL_ALU
+L	74	2	DEP_SCOREBOARD:SP_INT (r89:uid73:seq74:SP_INT)
+S	75	0	SCH
+L	75	2	In ibuffer / scheduler wait
+W	63	59	0
+C	1
+E	73	0	IS
+S	73	0	OC
+L	73	2	Operand Collector ready
+C	1
+E	73	0	OC
+S	73	0	X_ALU
+L	73	2	unit=X_ALU acc=0
+W	73	25	0
+C	1
+E	63	0	X_ALU
+E	63	3	LANES_32
+S	63	0	WB
+L	63	2	Completed / Writeback
+C	1
+E	63	0	WB
+R	63	71	0
+C	1
+E	73	0	X_ALU
+E	73	3	LANES_32
+E	74	0	SCH
+E	74	1	STL_ALU
+S	73	0	WB
+L	73	2	Completed / Writeback
+S	74	0	IS
+L	74	2	Issued to INT
+S	74	3	LANES_32
+L	74	2	active=32/32 live=32/32 mask=0xffffffff deg[2..18]
+C	1
+E	73	0	WB
+S	75	1	STL_ALU
+L	75	2	DEP_SCOREBOARD:SP_INT (r90:uid74:seq75:SP_INT)
+R	73	72	0
+C	1
+E	74	0	IS
+S	74	0	OC
+L	74	2	Operand Collector ready
+C	1
+E	74	0	OC
+S	74	0	X_ALU
+L	74	2	unit=X_ALU acc=0
+W	74	31	0
+W	74	73	0
+C	6
+I	76	77	0
+L	76	0	[W00 32/32 d[2..18]] 0x1f0 @%p8 bra $L__BB0_9
+L	76	1	pc=0x1f0 op=BRANCH space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=- in=r9\nsrc=hpwl_harness.sm_70.ptx:120\nptx=@%p8 bra $L__BB0_9\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	77	78	0
+L	77	0	[W00 01/32 d[2..18]] 0x1f8 cvta.to.global.u64 %rd27, %rd12
+L	77	1	pc=0x1f8 op=ALU space=GLOBAL sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r131 in=r116\nsrc=hpwl_harness.sm_70.ptx:123\nptx=cvta.to.global.u64 %rd27, %rd12\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	74	0	X_ALU
+E	74	3	LANES_32
+E	75	0	SCH
+E	75	1	STL_ALU
+S	74	0	WB
+L	74	2	Completed / Writeback
+S	75	0	IS
+L	75	2	Issued to INT
+S	75	3	LANES_32
+L	75	2	active=32/32 live=32/32 mask=0xffffffff deg[2..18]
+S	76	0	D
+S	77	0	D
+C	1
+E	74	0	WB
+E	76	0	D
+E	77	0	D
+S	76	0	SCH
+L	76	2	In ibuffer / scheduler wait
+S	76	1	STL_ALU
+L	76	2	DEP_SCOREBOARD:SP_INT (r9:uid75:seq76:SP_INT)
+S	77	0	SCH
+L	77	2	In ibuffer / scheduler wait
+R	74	73	0
+C	1
+E	75	0	IS
+S	75	0	OC
+L	75	2	Operand Collector ready
+C	1
+E	75	0	OC
+S	75	0	X_ALU
+L	75	2	unit=X_ALU acc=0
+W	75	74	0
+C	3
+E	75	0	X_ALU
+E	75	3	LANES_32
+E	76	0	SCH
+E	76	1	STL_ALU
+S	75	0	WB
+L	75	2	Completed / Writeback
+S	76	0	IS
+L	76	2	Issued to INT
+S	76	3	LANES_32
+L	76	2	active=32/32 live=32/32 mask=0xffffffff deg[2..18]
+C	1
+I	78	79	0
+L	78	0	[W00 01/32 d[2..18]] 0x200 mul.wide.s32 %rd28, %r37, 4
+L	78	1	pc=0x200 op=INT space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r132 in=r102\nsrc=hpwl_harness.sm_70.ptx:125\nptx=mul.wide.s32 %rd28, %r37, 4\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	79	80	0
+L	79	0	[W00 01/32 d[2..18]] 0x208 add.s64 %rd29, %rd27, %rd28
+L	79	1	pc=0x208 op=INT space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r133 in=r131,r132\nsrc=hpwl_harness.sm_70.ptx:126\nptx=add.s64 %rd29, %rd27, %rd28\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	75	0	WB
+E	76	0	IS
+E	77	0	SCH
+S	76	0	OC
+L	76	2	Operand Collector ready
+S	77	0	IS
+L	77	2	Issued to INT
+S	77	3	LANES_1_TAIL
+L	77	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	78	0	D
+S	79	0	D
+R	75	74	0
+C	1
+E	76	0	OC
+E	78	0	D
+E	79	0	D
+S	76	0	X_ALU
+L	76	2	unit=X_ALU acc=0
+S	78	0	IS
+L	78	2	Issued to INT
+S	78	3	LANES_1_TAIL
+L	78	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	79	0	SCH
+L	79	2	In ibuffer / scheduler wait
+W	76	75	0
+C	1
+E	77	0	IS
+S	77	0	OC
+L	77	2	Operand Collector ready
+S	79	1	STL_ALU
+L	79	2	DEP_SCOREBOARD:SP_INT (r131:uid77:seq78:SP_INT,r132:uid78:seq79:SP_INT), DEP_SCOREBOARD:SP_INT (r132:uid78:seq79:SP_INT)
+C	1
+E	77	0	OC
+E	78	0	IS
+S	77	0	X_ALU
+L	77	2	unit=X_ALU acc=0
+S	78	0	OC
+L	78	2	Operand Collector ready
+W	77	1	0
+C	1
+E	76	0	X_ALU
+E	76	3	LANES_32
+E	78	0	OC
+S	76	0	WB
+L	76	2	Completed / Writeback
+S	78	0	X_ALU
+L	78	2	unit=X_ALU acc=0
+W	78	57	0
+C	1
+E	76	0	WB
+R	76	75	0
+C	1
+E	77	0	X_ALU
+E	77	3	LANES_1_TAIL
+S	77	0	WB
+L	77	2	Completed / Writeback
+C	1
+E	77	0	WB
+R	77	76	0
+C	3
+I	80	81	0
+L	80	0	[W00 01/32 d[2..18]] 0x210 add.s64 %rd42, %rd29, 8
+L	80	1	pc=0x210 op=INT space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r146 in=r133\nsrc=hpwl_harness.sm_70.ptx:127\nptx=add.s64 %rd42, %rd29, 8\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	81	82	0
+L	81	0	[W00 01/32 d[2..18]] 0x218 cvta.to.global.u64 %rd8, %rd11
+L	81	1	pc=0x218 op=ALU space=GLOBAL sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r112 in=r115\nsrc=hpwl_harness.sm_70.ptx:129\nptx=cvta.to.global.u64 %rd8, %rd11\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	78	0	X_ALU
+E	78	3	LANES_1_TAIL
+E	79	0	SCH
+E	79	1	STL_ALU
+S	78	0	WB
+L	78	2	Completed / Writeback
+S	79	0	IS
+L	79	2	Issued to INT
+S	79	3	LANES_1_TAIL
+L	79	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	80	0	D
+S	81	0	D
+C	1
+E	78	0	WB
+E	80	0	D
+E	81	0	D
+S	80	0	SCH
+L	80	2	In ibuffer / scheduler wait
+S	80	1	STL_ALU
+L	80	2	DEP_SCOREBOARD:SP_INT (r133:uid79:seq80:SP_INT)
+S	81	0	SCH
+L	81	2	In ibuffer / scheduler wait
+R	78	77	0
+C	1
+E	79	0	IS
+S	79	0	OC
+L	79	2	Operand Collector ready
+C	1
+E	79	0	OC
+S	79	0	X_ALU
+L	79	2	unit=X_ALU acc=0
+W	79	77	0
+W	79	78	0
+C	6
+E	79	0	X_ALU
+E	79	3	LANES_1_TAIL
+E	80	0	SCH
+E	80	1	STL_ALU
+S	79	0	WB
+L	79	2	Completed / Writeback
+S	80	0	IS
+L	80	2	Issued to INT
+S	80	3	LANES_1_TAIL
+L	80	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+C	1
+I	82	83	0
+L	82	0	[W00 01/32 d[2..18]] 0x220 ld.global.u32 %r26, [%rd42+-8]
+L	82	1	pc=0x220 op=LD space=GLOBAL sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r91 in=r146\nsrc=hpwl_harness.sm_70.ptx:133\nptx=ld.global.u32 %r26, [%rd42+-8]\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	83	84	0
+L	83	0	[W00 01/32 d[2..18]] 0x228 mul.wide.s32 %rd30, %r26, 4
+L	83	1	pc=0x228 op=INT space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r134 in=r91\nsrc=hpwl_harness.sm_70.ptx:134\nptx=mul.wide.s32 %rd30, %r26, 4\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	79	0	WB
+E	81	0	SCH
+S	81	0	IS
+L	81	2	Issued to INT
+S	81	3	LANES_1_TAIL
+L	81	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	82	0	D
+S	83	0	D
+R	79	78	0
+C	1
+E	80	0	IS
+E	82	0	D
+E	83	0	D
+S	80	0	OC
+L	80	2	Operand Collector ready
+S	82	0	SCH
+L	82	2	In ibuffer / scheduler wait
+S	82	1	STL_ALU
+L	82	2	DEP_SCOREBOARD:SP_INT (r146:uid80:seq81:SP_INT)
+S	83	0	SCH
+L	83	2	In ibuffer / scheduler wait
+C	1
+E	80	0	OC
+E	81	0	IS
+S	80	0	X_ALU
+L	80	2	unit=X_ALU acc=0
+S	81	0	OC
+L	81	2	Operand Collector ready
+W	80	79	0
+C	2
+E	81	0	OC
+S	81	0	X_ALU
+L	81	2	unit=X_ALU acc=0
+W	81	0	0
+C	3
+E	81	0	X_ALU
+E	81	3	LANES_1_TAIL
+S	81	0	WB
+L	81	2	Completed / Writeback
+C	1
+E	80	0	X_ALU
+E	80	3	LANES_1_TAIL
+E	81	0	WB
+E	82	0	SCH
+E	82	1	STL_ALU
+S	80	0	WB
+L	80	2	Completed / Writeback
+S	82	0	IS
+L	82	2	Issued to MEM
+S	82	3	LANES_1_TAIL
+L	82	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+R	81	79	0
+C	1
+E	80	0	WB
+S	83	1	STL_GMEM
+L	83	2	DEP_SCOREBOARD:MEM_GLOBAL (r91:uid82:seq83:MEM_GLOBAL)
+R	80	80	0
+C	1
+E	82	0	IS
+S	82	0	OC
+L	82	2	Operand Collector ready
+C	1
+E	82	0	OC
+S	82	0	X_MEM
+L	82	2	unit=X_MEM acc=1
+W	82	80	0
+C	1
+S	82	2	L1_LATQ
+L	82	2	reqs=1 hit=0 miss=1 hres=0 byp=0 addrs=0xc00000300
+C	20
+E	82	2	L1_LATQ
+S	82	2	DRAM_MISS
+L	82	2	reqs=1 hit=0 miss=1 hres=0 byp=0 addrs=0xc00000300
+C	169
+I	84	85	0
+L	84	0	[W00 01/32 d[2..18]] 0x230 add.s64 %rd31, %rd8, %rd30
+L	84	1	pc=0x230 op=INT space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r135 in=r112,r134\nsrc=hpwl_harness.sm_70.ptx:135\nptx=add.s64 %rd31, %rd8, %rd30\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	85	86	0
+L	85	0	[W00 01/32 d[2..18]] 0x238 ld.global.f32 %f23, [%rd31]
+L	85	1	pc=0x238 op=LD space=GLOBAL sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r44 in=r135\nsrc=hpwl_harness.sm_70.ptx:136\nptx=ld.global.f32 %f23, [%rd31]\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	82	0	X_MEM
+E	82	3	LANES_1_TAIL
+E	83	0	SCH
+E	83	1	STL_GMEM
+S	82	0	WB
+L	82	2	Completed / Writeback
+S	83	0	IS
+L	83	2	Issued to INT
+S	83	3	LANES_1_TAIL
+L	83	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	84	0	D
+S	85	0	D
+C	1
+E	82	0	WB
+E	82	2	DRAM_MISS
+E	84	0	D
+E	85	0	D
+S	84	0	SCH
+L	84	2	In ibuffer / scheduler wait
+S	84	1	STL_ALU
+L	84	2	DEP_SCOREBOARD:SP_INT (r134:uid83:seq84:SP_INT)
+S	85	0	SCH
+L	85	2	In ibuffer / scheduler wait
+R	82	81	0
+C	1
+E	83	0	IS
+S	83	0	OC
+L	83	2	Operand Collector ready
+C	1
+E	83	0	OC
+S	83	0	X_ALU
+L	83	2	unit=X_ALU acc=0
+W	83	82	0
+C	6
+E	83	0	X_ALU
+E	83	3	LANES_1_TAIL
+E	84	0	SCH
+E	84	1	STL_ALU
+S	83	0	WB
+L	83	2	Completed / Writeback
+S	84	0	IS
+L	84	2	Issued to INT
+S	84	3	LANES_1_TAIL
+L	84	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+C	1
+E	83	0	WB
+S	85	1	STL_ALU
+L	85	2	DEP_SCOREBOARD:SP_INT (r135:uid84:seq85:SP_INT)
+R	83	82	0
+C	1
+E	84	0	IS
+S	84	0	OC
+L	84	2	Operand Collector ready
+C	1
+E	84	0	OC
+S	84	0	X_ALU
+L	84	2	unit=X_ALU acc=0
+W	84	81	0
+W	84	83	0
+C	6
+I	86	87	0
+L	86	0	[W00 01/32 d[2..18]] 0x240 setp.lt.f32 %p9, %f23, %f43
+L	86	1	pc=0x240 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r10 in=r44,r64\nsrc=hpwl_harness.sm_70.ptx:138\nptx=setp.lt.f32 %p9, %f23, %f43\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	87	88	0
+L	87	0	[W00 01/32 d[2..18]] 0x248 selp.f32 %f24, %f23, %f43, %p9
+L	87	1	pc=0x248 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r45 in=r44,r64,r10\nsrc=hpwl_harness.sm_70.ptx:139\nptx=selp.f32 %f24, %f23, %f43, %p9\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	84	0	X_ALU
+E	84	3	LANES_1_TAIL
+E	85	0	SCH
+E	85	1	STL_ALU
+S	84	0	WB
+L	84	2	Completed / Writeback
+S	85	0	IS
+L	85	2	Issued to MEM
+S	85	3	LANES_1_TAIL
+L	85	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	86	0	D
+S	87	0	D
+C	1
+E	84	0	WB
+E	86	0	D
+E	87	0	D
+S	86	0	SCH
+L	86	2	In ibuffer / scheduler wait
+S	86	1	STL_GMEM
+L	86	2	DEP_SCOREBOARD:MEM_GLOBAL (r44:uid85:seq86:MEM_GLOBAL)
+S	87	0	SCH
+L	87	2	In ibuffer / scheduler wait
+R	84	83	0
+C	1
+E	85	0	IS
+S	85	0	OC
+L	85	2	Operand Collector ready
+C	1
+E	85	0	OC
+S	85	0	X_MEM
+L	85	2	unit=X_MEM acc=1
+W	85	84	0
+C	1
+S	85	2	L1_LATQ
+L	85	2	reqs=1 hit=0 miss=1 hres=0 byp=0 addrs=0xc00000100
+C	20
+E	85	2	L1_LATQ
+S	85	2	DRAM_MISS
+L	85	2	reqs=1 hit=0 miss=1 hres=0 byp=0 addrs=0xc00000100
+C	169
+E	85	0	X_MEM
+E	85	3	LANES_1_TAIL
+E	86	0	SCH
+E	86	1	STL_GMEM
+S	85	0	WB
+L	85	2	Completed / Writeback
+S	86	0	IS
+L	86	2	Issued to INT
+S	86	3	LANES_1_TAIL
+L	86	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+C	1
+E	85	0	WB
+E	85	2	DRAM_MISS
+S	87	1	STL_ALU
+L	87	2	DEP_SCOREBOARD:SP_INT (r10:uid86:seq87:SP_INT)
+R	85	84	0
+C	1
+E	86	0	IS
+S	86	0	OC
+L	86	2	Operand Collector ready
+C	1
+E	86	0	OC
+S	86	0	X_ALU
+L	86	2	unit=X_ALU acc=0
+W	86	69	0
+W	86	85	0
+C	3
+I	88	89	0
+L	88	0	[W00 01/32 d[2..18]] 0x250 setp.gt.f32 %p10, %f23, %f42
+L	88	1	pc=0x250 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r11 in=r44,r63\nsrc=hpwl_harness.sm_70.ptx:141\nptx=setp.gt.f32 %p10, %f23, %f42\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	89	90	0
+L	89	0	[W00 01/32 d[2..18]] 0x258 selp.f32 %f25, %f23, %f42, %p10
+L	89	1	pc=0x258 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r46 in=r44,r63,r11\nsrc=hpwl_harness.sm_70.ptx:142\nptx=selp.f32 %f25, %f23, %f42, %p10\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	86	0	X_ALU
+E	86	3	LANES_1_TAIL
+E	87	0	SCH
+E	87	1	STL_ALU
+S	86	0	WB
+L	86	2	Completed / Writeback
+S	87	0	IS
+L	87	2	Issued to INT
+S	87	3	LANES_1_TAIL
+L	87	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	88	0	D
+S	89	0	D
+C	1
+E	86	0	WB
+E	88	0	D
+E	89	0	D
+S	88	0	IS
+L	88	2	Issued to INT
+S	88	3	LANES_1_TAIL
+L	88	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	89	0	SCH
+L	89	2	In ibuffer / scheduler wait
+R	86	85	0
+C	1
+E	87	0	IS
+S	87	0	OC
+L	87	2	Operand Collector ready
+S	89	1	STL_ALU
+L	89	2	DEP_SCOREBOARD:SP_INT (r11:uid88:seq89:SP_INT)
+C	1
+E	87	0	OC
+E	88	0	IS
+S	87	0	X_ALU
+L	87	2	unit=X_ALU acc=0
+S	88	0	OC
+L	88	2	Operand Collector ready
+W	87	69	0
+W	87	85	0
+W	87	86	0
+C	1
+E	88	0	OC
+S	88	0	X_ALU
+L	88	2	unit=X_ALU acc=0
+W	88	70	0
+W	88	85	0
+C	2
+E	87	0	X_ALU
+E	87	3	LANES_1_TAIL
+S	87	0	WB
+L	87	2	Completed / Writeback
+C	1
+I	90	91	0
+L	90	0	[W00 01/32 d[2..18]] 0x260 ld.global.u32 %r27, [%rd42+-4]
+L	90	1	pc=0x260 op=LD space=GLOBAL sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r92 in=r146\nsrc=hpwl_harness.sm_70.ptx:144\nptx=ld.global.u32 %r27, [%rd42+-4]\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	91	92	0
+L	91	0	[W00 01/32 d[2..18]] 0x268 mul.wide.s32 %rd32, %r27, 4
+L	91	1	pc=0x268 op=INT space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r136 in=r92\nsrc=hpwl_harness.sm_70.ptx:145\nptx=mul.wide.s32 %rd32, %r27, 4\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	87	0	WB
+E	88	0	X_ALU
+E	88	3	LANES_1_TAIL
+E	89	0	SCH
+E	89	1	STL_ALU
+S	88	0	WB
+L	88	2	Completed / Writeback
+S	89	0	IS
+L	89	2	Issued to INT
+S	89	3	LANES_1_TAIL
+L	89	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	90	0	D
+S	91	0	D
+R	87	86	0
+C	1
+E	88	0	WB
+E	90	0	D
+E	91	0	D
+S	90	0	IS
+L	90	2	Issued to MEM
+S	90	3	LANES_1_TAIL
+L	90	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	91	0	SCH
+L	91	2	In ibuffer / scheduler wait
+R	88	87	0
+C	1
+E	89	0	IS
+S	89	0	OC
+L	89	2	Operand Collector ready
+S	91	1	STL_GMEM
+L	91	2	DEP_SCOREBOARD:MEM_GLOBAL (r92:uid90:seq91:MEM_GLOBAL)
+C	1
+E	89	0	OC
+E	90	0	IS
+S	89	0	X_ALU
+L	89	2	unit=X_ALU acc=0
+S	90	0	OC
+L	90	2	Operand Collector ready
+W	89	70	0
+W	89	85	0
+W	89	88	0
+C	1
+E	90	0	OC
+S	90	0	X_MEM
+L	90	2	unit=X_MEM acc=1
+W	90	80	0
+C	1
+S	90	2	L1_LATQ
+L	90	2	reqs=1 hit=1 miss=0 hres=0 byp=0 addrs=0xc00000300
+C	1
+E	89	0	X_ALU
+E	89	3	LANES_1_TAIL
+S	89	0	WB
+L	89	2	Completed / Writeback
+C	1
+E	89	0	WB
+R	89	88	0
+C	18
+I	92	93	0
+L	92	0	[W00 01/32 d[2..18]] 0x270 add.s64 %rd33, %rd8, %rd32
+L	92	1	pc=0x270 op=INT space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r137 in=r112,r136\nsrc=hpwl_harness.sm_70.ptx:146\nptx=add.s64 %rd33, %rd8, %rd32\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	93	94	0
+L	93	0	[W00 01/32 d[2..18]] 0x278 ld.global.f32 %f26, [%rd33]
+L	93	1	pc=0x278 op=LD space=GLOBAL sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r47 in=r137\nsrc=hpwl_harness.sm_70.ptx:147\nptx=ld.global.f32 %f26, [%rd33]\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	90	0	X_MEM
+E	90	2	L1_LATQ
+E	90	3	LANES_1_TAIL
+E	91	0	SCH
+E	91	1	STL_GMEM
+S	90	0	WB
+L	90	2	Completed / Writeback
+S	90	2	L1_HIT
+L	90	2	reqs=1 hit=1 miss=0 hres=0 byp=0 addrs=0xc00000300
+S	91	0	IS
+L	91	2	Issued to INT
+S	91	3	LANES_1_TAIL
+L	91	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	92	0	D
+S	93	0	D
+C	1
+E	90	0	WB
+E	90	2	L1_HIT
+E	92	0	D
+E	93	0	D
+S	92	0	SCH
+L	92	2	In ibuffer / scheduler wait
+S	92	1	STL_ALU
+L	92	2	DEP_SCOREBOARD:SP_INT (r136:uid91:seq92:SP_INT)
+S	93	0	SCH
+L	93	2	In ibuffer / scheduler wait
+R	90	89	0
+C	1
+E	91	0	IS
+S	91	0	OC
+L	91	2	Operand Collector ready
+C	1
+E	91	0	OC
+S	91	0	X_ALU
+L	91	2	unit=X_ALU acc=0
+W	91	90	0
+C	6
+E	91	0	X_ALU
+E	91	3	LANES_1_TAIL
+E	92	0	SCH
+E	92	1	STL_ALU
+S	91	0	WB
+L	91	2	Completed / Writeback
+S	92	0	IS
+L	92	2	Issued to INT
+S	92	3	LANES_1_TAIL
+L	92	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+C	1
+E	91	0	WB
+S	93	1	STL_ALU
+L	93	2	DEP_SCOREBOARD:SP_INT (r137:uid92:seq93:SP_INT)
+R	91	90	0
+C	1
+E	92	0	IS
+S	92	0	OC
+L	92	2	Operand Collector ready
+C	1
+E	92	0	OC
+S	92	0	X_ALU
+L	92	2	unit=X_ALU acc=0
+W	92	81	0
+W	92	91	0
+C	6
+I	94	95	0
+L	94	0	[W00 01/32 d[2..18]] 0x280 setp.lt.f32 %p11, %f26, %f24
+L	94	1	pc=0x280 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r12 in=r47,r45\nsrc=hpwl_harness.sm_70.ptx:149\nptx=setp.lt.f32 %p11, %f26, %f24\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	95	96	0
+L	95	0	[W00 01/32 d[2..18]] 0x288 selp.f32 %f27, %f26, %f24, %p11
+L	95	1	pc=0x288 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r48 in=r47,r45,r12\nsrc=hpwl_harness.sm_70.ptx:150\nptx=selp.f32 %f27, %f26, %f24, %p11\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	92	0	X_ALU
+E	92	3	LANES_1_TAIL
+E	93	0	SCH
+E	93	1	STL_ALU
+S	92	0	WB
+L	92	2	Completed / Writeback
+S	93	0	IS
+L	93	2	Issued to MEM
+S	93	3	LANES_1_TAIL
+L	93	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	94	0	D
+S	95	0	D
+C	1
+E	92	0	WB
+E	94	0	D
+E	95	0	D
+S	94	0	SCH
+L	94	2	In ibuffer / scheduler wait
+S	94	1	STL_GMEM
+L	94	2	DEP_SCOREBOARD:MEM_GLOBAL (r47:uid93:seq94:MEM_GLOBAL)
+S	95	0	SCH
+L	95	2	In ibuffer / scheduler wait
+R	92	91	0
+C	1
+E	93	0	IS
+S	93	0	OC
+L	93	2	Operand Collector ready
+C	1
+E	93	0	OC
+S	93	0	X_MEM
+L	93	2	unit=X_MEM acc=1
+W	93	92	0
+C	1
+S	93	2	L1_LATQ
+L	93	2	reqs=1 hit=1 miss=0 hres=0 byp=0 addrs=0xc00000100
+C	20
+E	93	0	X_MEM
+E	93	2	L1_LATQ
+E	93	3	LANES_1_TAIL
+E	94	0	SCH
+E	94	1	STL_GMEM
+S	93	0	WB
+L	93	2	Completed / Writeback
+S	93	2	L1_HIT
+L	93	2	reqs=1 hit=1 miss=0 hres=0 byp=0 addrs=0xc00000100
+S	94	0	IS
+L	94	2	Issued to INT
+S	94	3	LANES_1_TAIL
+L	94	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+C	1
+E	93	0	WB
+E	93	2	L1_HIT
+S	95	1	STL_ALU
+L	95	2	DEP_SCOREBOARD:SP_INT (r12:uid94:seq95:SP_INT)
+R	93	92	0
+C	1
+E	94	0	IS
+S	94	0	OC
+L	94	2	Operand Collector ready
+C	1
+E	94	0	OC
+S	94	0	X_ALU
+L	94	2	unit=X_ALU acc=0
+W	94	87	0
+W	94	93	0
+C	3
+I	96	97	0
+L	96	0	[W00 01/32 d[2..18]] 0x290 setp.gt.f32 %p12, %f26, %f25
+L	96	1	pc=0x290 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r13 in=r47,r46\nsrc=hpwl_harness.sm_70.ptx:152\nptx=setp.gt.f32 %p12, %f26, %f25\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	97	98	0
+L	97	0	[W00 01/32 d[2..18]] 0x298 selp.f32 %f28, %f26, %f25, %p12
+L	97	1	pc=0x298 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r49 in=r47,r46,r13\nsrc=hpwl_harness.sm_70.ptx:153\nptx=selp.f32 %f28, %f26, %f25, %p12\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	94	0	X_ALU
+E	94	3	LANES_1_TAIL
+E	95	0	SCH
+E	95	1	STL_ALU
+S	94	0	WB
+L	94	2	Completed / Writeback
+S	95	0	IS
+L	95	2	Issued to INT
+S	95	3	LANES_1_TAIL
+L	95	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	96	0	D
+S	97	0	D
+C	1
+E	94	0	WB
+E	96	0	D
+E	97	0	D
+S	96	0	IS
+L	96	2	Issued to INT
+S	96	3	LANES_1_TAIL
+L	96	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	97	0	SCH
+L	97	2	In ibuffer / scheduler wait
+R	94	93	0
+C	1
+E	95	0	IS
+S	95	0	OC
+L	95	2	Operand Collector ready
+S	97	1	STL_ALU
+L	97	2	DEP_SCOREBOARD:SP_INT (r13:uid96:seq97:SP_INT)
+C	1
+E	95	0	OC
+E	96	0	IS
+S	95	0	X_ALU
+L	95	2	unit=X_ALU acc=0
+S	96	0	OC
+L	96	2	Operand Collector ready
+W	95	87	0
+W	95	93	0
+W	95	94	0
+C	1
+E	96	0	OC
+S	96	0	X_ALU
+L	96	2	unit=X_ALU acc=0
+W	96	89	0
+W	96	93	0
+C	2
+E	95	0	X_ALU
+E	95	3	LANES_1_TAIL
+S	95	0	WB
+L	95	2	Completed / Writeback
+C	1
+I	98	99	0
+L	98	0	[W00 01/32 d[2..18]] 0x2a0 ld.global.u32 %r28, [%rd42]
+L	98	1	pc=0x2a0 op=LD space=GLOBAL sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r93 in=r146\nsrc=hpwl_harness.sm_70.ptx:155\nptx=ld.global.u32 %r28, [%rd42]\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	99	100	0
+L	99	0	[W00 01/32 d[2..18]] 0x2a8 mul.wide.s32 %rd34, %r28, 4
+L	99	1	pc=0x2a8 op=INT space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r138 in=r93\nsrc=hpwl_harness.sm_70.ptx:156\nptx=mul.wide.s32 %rd34, %r28, 4\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	95	0	WB
+E	96	0	X_ALU
+E	96	3	LANES_1_TAIL
+E	97	0	SCH
+E	97	1	STL_ALU
+S	96	0	WB
+L	96	2	Completed / Writeback
+S	97	0	IS
+L	97	2	Issued to INT
+S	97	3	LANES_1_TAIL
+L	97	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	98	0	D
+S	99	0	D
+R	95	94	0
+C	1
+E	96	0	WB
+E	98	0	D
+E	99	0	D
+S	98	0	IS
+L	98	2	Issued to MEM
+S	98	3	LANES_1_TAIL
+L	98	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	99	0	SCH
+L	99	2	In ibuffer / scheduler wait
+R	96	95	0
+C	1
+E	97	0	IS
+S	97	0	OC
+L	97	2	Operand Collector ready
+S	99	1	STL_GMEM
+L	99	2	DEP_SCOREBOARD:MEM_GLOBAL (r93:uid98:seq99:MEM_GLOBAL)
+C	1
+E	97	0	OC
+E	98	0	IS
+S	97	0	X_ALU
+L	97	2	unit=X_ALU acc=0
+S	98	0	OC
+L	98	2	Operand Collector ready
+W	97	89	0
+W	97	93	0
+W	97	96	0
+C	1
+E	98	0	OC
+S	98	0	X_MEM
+L	98	2	unit=X_MEM acc=1
+W	98	80	0
+C	1
+S	98	2	L1_LATQ
+L	98	2	reqs=1 hit=1 miss=0 hres=0 byp=0 addrs=0xc00000300
+C	1
+E	97	0	X_ALU
+E	97	3	LANES_1_TAIL
+S	97	0	WB
+L	97	2	Completed / Writeback
+C	1
+E	97	0	WB
+R	97	96	0
+C	18
+I	100	101	0
+L	100	0	[W00 01/32 d[2..18]] 0x2b0 add.s64 %rd35, %rd8, %rd34
+L	100	1	pc=0x2b0 op=INT space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r139 in=r112,r138\nsrc=hpwl_harness.sm_70.ptx:157\nptx=add.s64 %rd35, %rd8, %rd34\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	101	102	0
+L	101	0	[W00 01/32 d[2..18]] 0x2b8 ld.global.f32 %f29, [%rd35]
+L	101	1	pc=0x2b8 op=LD space=GLOBAL sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r50 in=r139\nsrc=hpwl_harness.sm_70.ptx:158\nptx=ld.global.f32 %f29, [%rd35]\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	98	0	X_MEM
+E	98	2	L1_LATQ
+E	98	3	LANES_1_TAIL
+E	99	0	SCH
+E	99	1	STL_GMEM
+S	98	0	WB
+L	98	2	Completed / Writeback
+S	98	2	L1_HIT
+L	98	2	reqs=1 hit=1 miss=0 hres=0 byp=0 addrs=0xc00000300
+S	99	0	IS
+L	99	2	Issued to INT
+S	99	3	LANES_1_TAIL
+L	99	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	100	0	D
+S	101	0	D
+C	1
+E	98	0	WB
+E	98	2	L1_HIT
+E	100	0	D
+E	101	0	D
+S	100	0	SCH
+L	100	2	In ibuffer / scheduler wait
+S	100	1	STL_ALU
+L	100	2	DEP_SCOREBOARD:SP_INT (r138:uid99:seq100:SP_INT)
+S	101	0	SCH
+L	101	2	In ibuffer / scheduler wait
+R	98	97	0
+C	1
+E	99	0	IS
+S	99	0	OC
+L	99	2	Operand Collector ready
+C	1
+E	99	0	OC
+S	99	0	X_ALU
+L	99	2	unit=X_ALU acc=0
+W	99	98	0
+C	6
+E	99	0	X_ALU
+E	99	3	LANES_1_TAIL
+E	100	0	SCH
+E	100	1	STL_ALU
+S	99	0	WB
+L	99	2	Completed / Writeback
+S	100	0	IS
+L	100	2	Issued to INT
+S	100	3	LANES_1_TAIL
+L	100	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+C	1
+E	99	0	WB
+S	101	1	STL_ALU
+L	101	2	DEP_SCOREBOARD:SP_INT (r139:uid100:seq101:SP_INT)
+R	99	98	0
+C	1
+E	100	0	IS
+S	100	0	OC
+L	100	2	Operand Collector ready
+C	1
+E	100	0	OC
+S	100	0	X_ALU
+L	100	2	unit=X_ALU acc=0
+W	100	81	0
+W	100	99	0
+C	6
+I	102	103	0
+L	102	0	[W00 01/32 d[2..18]] 0x2c0 setp.lt.f32 %p13, %f29, %f27
+L	102	1	pc=0x2c0 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r14 in=r50,r48\nsrc=hpwl_harness.sm_70.ptx:160\nptx=setp.lt.f32 %p13, %f29, %f27\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	103	104	0
+L	103	0	[W00 01/32 d[2..18]] 0x2c8 selp.f32 %f30, %f29, %f27, %p13
+L	103	1	pc=0x2c8 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r51 in=r50,r48,r14\nsrc=hpwl_harness.sm_70.ptx:161\nptx=selp.f32 %f30, %f29, %f27, %p13\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	100	0	X_ALU
+E	100	3	LANES_1_TAIL
+E	101	0	SCH
+E	101	1	STL_ALU
+S	100	0	WB
+L	100	2	Completed / Writeback
+S	101	0	IS
+L	101	2	Issued to MEM
+S	101	3	LANES_1_TAIL
+L	101	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	102	0	D
+S	103	0	D
+C	1
+E	100	0	WB
+E	102	0	D
+E	103	0	D
+S	102	0	SCH
+L	102	2	In ibuffer / scheduler wait
+S	102	1	STL_GMEM
+L	102	2	DEP_SCOREBOARD:MEM_GLOBAL (r50:uid101:seq102:MEM_GLOBAL)
+S	103	0	SCH
+L	103	2	In ibuffer / scheduler wait
+R	100	99	0
+C	1
+E	101	0	IS
+S	101	0	OC
+L	101	2	Operand Collector ready
+C	1
+E	101	0	OC
+S	101	0	X_MEM
+L	101	2	unit=X_MEM acc=1
+W	101	100	0
+C	1
+S	101	2	L1_LATQ
+L	101	2	reqs=1 hit=1 miss=0 hres=0 byp=0 addrs=0xc00000100
+C	20
+E	101	0	X_MEM
+E	101	2	L1_LATQ
+E	101	3	LANES_1_TAIL
+E	102	0	SCH
+E	102	1	STL_GMEM
+S	101	0	WB
+L	101	2	Completed / Writeback
+S	101	2	L1_HIT
+L	101	2	reqs=1 hit=1 miss=0 hres=0 byp=0 addrs=0xc00000100
+S	102	0	IS
+L	102	2	Issued to INT
+S	102	3	LANES_1_TAIL
+L	102	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+C	1
+E	101	0	WB
+E	101	2	L1_HIT
+S	103	1	STL_ALU
+L	103	2	DEP_SCOREBOARD:SP_INT (r14:uid102:seq103:SP_INT)
+R	101	100	0
+C	1
+E	102	0	IS
+S	102	0	OC
+L	102	2	Operand Collector ready
+C	1
+E	102	0	OC
+S	102	0	X_ALU
+L	102	2	unit=X_ALU acc=0
+W	102	95	0
+W	102	101	0
+C	3
+I	104	105	0
+L	104	0	[W00 01/32 d[2..18]] 0x2d0 setp.gt.f32 %p14, %f29, %f28
+L	104	1	pc=0x2d0 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r15 in=r50,r49\nsrc=hpwl_harness.sm_70.ptx:163\nptx=setp.gt.f32 %p14, %f29, %f28\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	105	106	0
+L	105	0	[W00 01/32 d[2..18]] 0x2d8 selp.f32 %f31, %f29, %f28, %p14
+L	105	1	pc=0x2d8 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r52 in=r50,r49,r15\nsrc=hpwl_harness.sm_70.ptx:164\nptx=selp.f32 %f31, %f29, %f28, %p14\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	102	0	X_ALU
+E	102	3	LANES_1_TAIL
+E	103	0	SCH
+E	103	1	STL_ALU
+S	102	0	WB
+L	102	2	Completed / Writeback
+S	103	0	IS
+L	103	2	Issued to INT
+S	103	3	LANES_1_TAIL
+L	103	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	104	0	D
+S	105	0	D
+C	1
+E	102	0	WB
+E	104	0	D
+E	105	0	D
+S	104	0	IS
+L	104	2	Issued to INT
+S	104	3	LANES_1_TAIL
+L	104	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	105	0	SCH
+L	105	2	In ibuffer / scheduler wait
+R	102	101	0
+C	1
+E	103	0	IS
+S	103	0	OC
+L	103	2	Operand Collector ready
+S	105	1	STL_ALU
+L	105	2	DEP_SCOREBOARD:SP_INT (r15:uid104:seq105:SP_INT)
+C	1
+E	103	0	OC
+E	104	0	IS
+S	103	0	X_ALU
+L	103	2	unit=X_ALU acc=0
+S	104	0	OC
+L	104	2	Operand Collector ready
+W	103	95	0
+W	103	101	0
+W	103	102	0
+C	1
+E	104	0	OC
+S	104	0	X_ALU
+L	104	2	unit=X_ALU acc=0
+W	104	97	0
+W	104	101	0
+C	2
+E	103	0	X_ALU
+E	103	3	LANES_1_TAIL
+S	103	0	WB
+L	103	2	Completed / Writeback
+C	1
+I	106	107	0
+L	106	0	[W00 01/32 d[2..18]] 0x2e0 ld.global.u32 %r29, [%rd42+4]
+L	106	1	pc=0x2e0 op=LD space=GLOBAL sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r94 in=r146\nsrc=hpwl_harness.sm_70.ptx:166\nptx=ld.global.u32 %r29, [%rd42+4]\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	107	108	0
+L	107	0	[W00 01/32 d[2..18]] 0x2e8 mul.wide.s32 %rd36, %r29, 4
+L	107	1	pc=0x2e8 op=INT space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r140 in=r94\nsrc=hpwl_harness.sm_70.ptx:167\nptx=mul.wide.s32 %rd36, %r29, 4\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	103	0	WB
+E	104	0	X_ALU
+E	104	3	LANES_1_TAIL
+E	105	0	SCH
+E	105	1	STL_ALU
+S	104	0	WB
+L	104	2	Completed / Writeback
+S	105	0	IS
+L	105	2	Issued to INT
+S	105	3	LANES_1_TAIL
+L	105	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	106	0	D
+S	107	0	D
+R	103	102	0
+C	1
+E	104	0	WB
+E	106	0	D
+E	107	0	D
+S	106	0	IS
+L	106	2	Issued to MEM
+S	106	3	LANES_1_TAIL
+L	106	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	107	0	SCH
+L	107	2	In ibuffer / scheduler wait
+R	104	103	0
+C	1
+E	105	0	IS
+S	105	0	OC
+L	105	2	Operand Collector ready
+S	107	1	STL_GMEM
+L	107	2	DEP_SCOREBOARD:MEM_GLOBAL (r94:uid106:seq107:MEM_GLOBAL)
+C	1
+E	105	0	OC
+E	106	0	IS
+S	105	0	X_ALU
+L	105	2	unit=X_ALU acc=0
+S	106	0	OC
+L	106	2	Operand Collector ready
+W	105	97	0
+W	105	101	0
+W	105	104	0
+C	1
+E	106	0	OC
+S	106	0	X_MEM
+L	106	2	unit=X_MEM acc=1
+W	106	80	0
+C	1
+S	106	2	L1_LATQ
+L	106	2	reqs=1 hit=1 miss=0 hres=0 byp=0 addrs=0xc00000300
+C	1
+E	105	0	X_ALU
+E	105	3	LANES_1_TAIL
+S	105	0	WB
+L	105	2	Completed / Writeback
+C	1
+E	105	0	WB
+R	105	104	0
+C	18
+I	108	109	0
+L	108	0	[W00 01/32 d[2..18]] 0x2f0 add.s64 %rd37, %rd8, %rd36
+L	108	1	pc=0x2f0 op=INT space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r141 in=r112,r140\nsrc=hpwl_harness.sm_70.ptx:168\nptx=add.s64 %rd37, %rd8, %rd36\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	109	110	0
+L	109	0	[W00 01/32 d[2..18]] 0x2f8 ld.global.f32 %f32, [%rd37]
+L	109	1	pc=0x2f8 op=LD space=GLOBAL sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r53 in=r141\nsrc=hpwl_harness.sm_70.ptx:169\nptx=ld.global.f32 %f32, [%rd37]\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	106	0	X_MEM
+E	106	2	L1_LATQ
+E	106	3	LANES_1_TAIL
+E	107	0	SCH
+E	107	1	STL_GMEM
+S	106	0	WB
+L	106	2	Completed / Writeback
+S	106	2	L1_HIT
+L	106	2	reqs=1 hit=1 miss=0 hres=0 byp=0 addrs=0xc00000300
+S	107	0	IS
+L	107	2	Issued to INT
+S	107	3	LANES_1_TAIL
+L	107	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	108	0	D
+S	109	0	D
+C	1
+E	106	0	WB
+E	106	2	L1_HIT
+E	108	0	D
+E	109	0	D
+S	108	0	SCH
+L	108	2	In ibuffer / scheduler wait
+S	108	1	STL_ALU
+L	108	2	DEP_SCOREBOARD:SP_INT (r140:uid107:seq108:SP_INT)
+S	109	0	SCH
+L	109	2	In ibuffer / scheduler wait
+R	106	105	0
+C	1
+E	107	0	IS
+S	107	0	OC
+L	107	2	Operand Collector ready
+C	1
+E	107	0	OC
+S	107	0	X_ALU
+L	107	2	unit=X_ALU acc=0
+W	107	106	0
+C	6
+E	107	0	X_ALU
+E	107	3	LANES_1_TAIL
+E	108	0	SCH
+E	108	1	STL_ALU
+S	107	0	WB
+L	107	2	Completed / Writeback
+S	108	0	IS
+L	108	2	Issued to INT
+S	108	3	LANES_1_TAIL
+L	108	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+C	1
+E	107	0	WB
+S	109	1	STL_ALU
+L	109	2	DEP_SCOREBOARD:SP_INT (r141:uid108:seq109:SP_INT)
+R	107	106	0
+C	1
+E	108	0	IS
+S	108	0	OC
+L	108	2	Operand Collector ready
+C	1
+E	108	0	OC
+S	108	0	X_ALU
+L	108	2	unit=X_ALU acc=0
+W	108	81	0
+W	108	107	0
+C	6
+I	110	111	0
+L	110	0	[W00 01/32 d[2..18]] 0x300 setp.lt.f32 %p15, %f32, %f30
+L	110	1	pc=0x300 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r16 in=r53,r51\nsrc=hpwl_harness.sm_70.ptx:171\nptx=setp.lt.f32 %p15, %f32, %f30\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	111	112	0
+L	111	0	[W00 01/32 d[2..18]] 0x308 selp.f32 %f43, %f32, %f30, %p15
+L	111	1	pc=0x308 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r64 in=r53,r51,r16\nsrc=hpwl_harness.sm_70.ptx:172\nptx=selp.f32 %f43, %f32, %f30, %p15\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	108	0	X_ALU
+E	108	3	LANES_1_TAIL
+E	109	0	SCH
+E	109	1	STL_ALU
+S	108	0	WB
+L	108	2	Completed / Writeback
+S	109	0	IS
+L	109	2	Issued to MEM
+S	109	3	LANES_1_TAIL
+L	109	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	110	0	D
+S	111	0	D
+C	1
+E	108	0	WB
+E	110	0	D
+E	111	0	D
+S	110	0	SCH
+L	110	2	In ibuffer / scheduler wait
+S	110	1	STL_GMEM
+L	110	2	DEP_SCOREBOARD:MEM_GLOBAL (r53:uid109:seq110:MEM_GLOBAL)
+S	111	0	SCH
+L	111	2	In ibuffer / scheduler wait
+R	108	107	0
+C	1
+E	109	0	IS
+S	109	0	OC
+L	109	2	Operand Collector ready
+C	1
+E	109	0	OC
+S	109	0	X_MEM
+L	109	2	unit=X_MEM acc=1
+W	109	108	0
+C	1
+S	109	2	L1_LATQ
+L	109	2	reqs=1 hit=1 miss=0 hres=0 byp=0 addrs=0xc00000100
+C	20
+E	109	0	X_MEM
+E	109	2	L1_LATQ
+E	109	3	LANES_1_TAIL
+E	110	0	SCH
+E	110	1	STL_GMEM
+S	109	0	WB
+L	109	2	Completed / Writeback
+S	109	2	L1_HIT
+L	109	2	reqs=1 hit=1 miss=0 hres=0 byp=0 addrs=0xc00000100
+S	110	0	IS
+L	110	2	Issued to INT
+S	110	3	LANES_1_TAIL
+L	110	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+C	1
+E	109	0	WB
+E	109	2	L1_HIT
+S	111	1	STL_ALU
+L	111	2	DEP_SCOREBOARD:SP_INT (r16:uid110:seq111:SP_INT)
+R	109	108	0
+C	1
+E	110	0	IS
+S	110	0	OC
+L	110	2	Operand Collector ready
+C	1
+E	110	0	OC
+S	110	0	X_ALU
+L	110	2	unit=X_ALU acc=0
+W	110	103	0
+W	110	109	0
+C	3
+I	112	113	0
+L	112	0	[W00 01/32 d[2..18]] 0x310 setp.gt.f32 %p16, %f32, %f31
+L	112	1	pc=0x310 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r17 in=r53,r52\nsrc=hpwl_harness.sm_70.ptx:174\nptx=setp.gt.f32 %p16, %f32, %f31\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	113	114	0
+L	113	0	[W00 01/32 d[2..18]] 0x318 selp.f32 %f42, %f32, %f31, %p16
+L	113	1	pc=0x318 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r63 in=r53,r52,r17\nsrc=hpwl_harness.sm_70.ptx:175\nptx=selp.f32 %f42, %f32, %f31, %p16\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	110	0	X_ALU
+E	110	3	LANES_1_TAIL
+E	111	0	SCH
+E	111	1	STL_ALU
+S	110	0	WB
+L	110	2	Completed / Writeback
+S	111	0	IS
+L	111	2	Issued to INT
+S	111	3	LANES_1_TAIL
+L	111	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	112	0	D
+S	113	0	D
+C	1
+E	110	0	WB
+E	112	0	D
+E	113	0	D
+S	112	0	IS
+L	112	2	Issued to INT
+S	112	3	LANES_1_TAIL
+L	112	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	113	0	SCH
+L	113	2	In ibuffer / scheduler wait
+R	110	109	0
+C	1
+E	111	0	IS
+S	111	0	OC
+L	111	2	Operand Collector ready
+S	113	1	STL_ALU
+L	113	2	DEP_SCOREBOARD:SP_INT (r17:uid112:seq113:SP_INT)
+C	1
+E	111	0	OC
+E	112	0	IS
+S	111	0	X_ALU
+L	111	2	unit=X_ALU acc=0
+S	112	0	OC
+L	112	2	Operand Collector ready
+W	111	103	0
+W	111	109	0
+W	111	110	0
+C	1
+E	112	0	OC
+S	112	0	X_ALU
+L	112	2	unit=X_ALU acc=0
+W	112	105	0
+W	112	109	0
+C	2
+E	111	0	X_ALU
+E	111	3	LANES_1_TAIL
+S	111	0	WB
+L	111	2	Completed / Writeback
+C	1
+I	114	115	0
+L	114	0	[W00 01/32 d[2..18]] 0x320 add.s64 %rd42, %rd42, 16
+L	114	1	pc=0x320 op=INT space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r146 in=r146\nsrc=hpwl_harness.sm_70.ptx:177\nptx=add.s64 %rd42, %rd42, 16\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	115	116	0
+L	115	0	[W00 01/32 d[2..18]] 0x328 add.s32 %r37, %r37, 4
+L	115	1	pc=0x328 op=INT space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r102 in=r102\nsrc=hpwl_harness.sm_70.ptx:179\nptx=add.s32 %r37, %r37, 4\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	111	0	WB
+E	112	0	X_ALU
+E	112	3	LANES_1_TAIL
+E	113	0	SCH
+E	113	1	STL_ALU
+S	112	0	WB
+L	112	2	Completed / Writeback
+S	113	0	IS
+L	113	2	Issued to INT
+S	113	3	LANES_1_TAIL
+L	113	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	114	0	D
+S	115	0	D
+R	111	110	0
+C	1
+E	112	0	WB
+E	114	0	D
+E	115	0	D
+S	114	0	IS
+L	114	2	Issued to INT
+S	114	3	LANES_1_TAIL
+L	114	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	115	0	SCH
+L	115	2	In ibuffer / scheduler wait
+R	112	111	0
+C	1
+I	116	117	0
+L	116	0	[W00 01/32 d[2..18]] 0x330 setp.lt.s32 %p17, %r37, %r2
+L	116	1	pc=0x330 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r18 in=r102,r67\nsrc=hpwl_harness.sm_70.ptx:181\nptx=setp.lt.s32 %p17, %r37, %r2\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	117	118	0
+L	117	0	[W00 01/32 d[2..18]] 0x338 @%p17 bra $L__BB0_8
+L	117	1	pc=0x338 op=BRANCH space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=- in=r18\nsrc=hpwl_harness.sm_70.ptx:182\nptx=@%p17 bra $L__BB0_8\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	113	0	IS
+E	115	0	SCH
+S	113	0	OC
+L	113	2	Operand Collector ready
+S	115	0	IS
+L	115	2	Issued to INT
+S	115	3	LANES_1_TAIL
+L	115	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	116	0	D
+S	117	0	D
+C	1
+E	113	0	OC
+E	114	0	IS
+E	116	0	D
+E	117	0	D
+S	113	0	X_ALU
+L	113	2	unit=X_ALU acc=0
+S	114	0	OC
+L	114	2	Operand Collector ready
+S	116	0	SCH
+L	116	2	In ibuffer / scheduler wait
+S	116	1	STL_ALU
+L	116	2	DEP_SCOREBOARD:SP_INT (r102:uid115:seq116:SP_INT)
+S	117	0	SCH
+L	117	2	In ibuffer / scheduler wait
+W	113	105	0
+W	113	109	0
+W	113	112	0
+C	1
+E	114	0	OC
+E	115	0	IS
+S	114	0	X_ALU
+L	114	2	unit=X_ALU acc=0
+S	115	0	OC
+L	115	2	Operand Collector ready
+W	114	80	0
+C	2
+E	113	0	X_ALU
+E	113	3	LANES_1_TAIL
+E	115	0	OC
+S	113	0	WB
+L	113	2	Completed / Writeback
+S	115	0	X_ALU
+L	115	2	unit=X_ALU acc=0
+W	115	57	0
+C	1
+E	113	0	WB
+R	113	112	0
+C	3
+E	114	0	X_ALU
+E	114	3	LANES_1_TAIL
+S	114	0	WB
+L	114	2	Completed / Writeback
+C	1
+E	114	0	WB
+R	114	113	0
+C	1
+E	115	0	X_ALU
+E	115	3	LANES_1_TAIL
+E	116	0	SCH
+E	116	1	STL_ALU
+S	115	0	WB
+L	115	2	Completed / Writeback
+S	116	0	IS
+L	116	2	Issued to INT
+S	116	3	LANES_1_TAIL
+L	116	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+C	1
+E	115	0	WB
+S	117	1	STL_ALU
+L	117	2	DEP_SCOREBOARD:SP_INT (r18:uid116:seq117:SP_INT)
+R	115	114	0
+C	1
+E	116	0	IS
+S	116	0	OC
+L	116	2	Operand Collector ready
+C	1
+E	116	0	OC
+S	116	0	X_ALU
+L	116	2	unit=X_ALU acc=0
+W	116	24	0
+W	116	115	0
+C	3
+I	118	119	0
+L	118	0	[W00 32/32 d[2..18]] 0x340 sub.f32 %f33, %f42, %f43
+L	118	1	pc=0x340 op=SP space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r54 in=r63,r64\nsrc=hpwl_harness.sm_70.ptx:186\nptx=sub.f32 %f33, %f42, %f43\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	119	120	0
+L	119	0	[W00 32/32 d[2..18]] 0x348 st.global.f32 [%rd2], %f33
+L	119	1	pc=0x348 op=ST space=GLOBAL sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=- in=r54,r106\nsrc=hpwl_harness.sm_70.ptx:187\nptx=st.global.f32 [%rd2], %f33\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	116	0	X_ALU
+E	116	3	LANES_1_TAIL
+E	117	0	SCH
+E	117	1	STL_ALU
+S	116	0	WB
+L	116	2	Completed / Writeback
+S	117	0	IS
+L	117	2	Issued to INT
+S	117	3	LANES_1_TAIL
+L	117	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	118	0	D
+L	118	2	Flushed: FLUSH
+S	119	0	D
+L	119	2	Flushed: FLUSH
+C	1
+I	120	121	0
+L	120	0	[W00 01/32 d[2..18]] 0x220 ld.global.u32 %r26, [%rd42+-8]
+L	120	1	pc=0x220 op=LD space=GLOBAL sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r91 in=r146\nsrc=hpwl_harness.sm_70.ptx:133\nptx=ld.global.u32 %r26, [%rd42+-8]\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	121	122	0
+L	121	0	[W00 01/32 d[2..18]] 0x228 mul.wide.s32 %rd30, %r26, 4
+L	121	1	pc=0x228 op=INT space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r134 in=r91\nsrc=hpwl_harness.sm_70.ptx:134\nptx=mul.wide.s32 %rd30, %r26, 4\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	116	0	WB
+E	117	0	IS
+E	118	0	D
+E	119	0	D
+S	117	0	OC
+L	117	2	Operand Collector ready
+S	120	0	D
+S	121	0	D
+R	116	115	0
+R	118	0	1
+R	119	0	1
+C	1
+E	117	0	OC
+E	120	0	D
+E	121	0	D
+S	117	0	X_ALU
+L	117	2	unit=X_ALU acc=0
+S	120	0	IS
+L	120	2	Issued to MEM
+S	120	3	LANES_1_TAIL
+L	120	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	121	0	SCH
+L	121	2	In ibuffer / scheduler wait
+W	117	116	0
+C	1
+S	121	1	STL_GMEM
+L	121	2	DEP_SCOREBOARD:MEM_GLOBAL (r91:uid118:seq121:MEM_GLOBAL)
+C	1
+E	120	0	IS
+S	120	0	OC
+L	120	2	Operand Collector ready
+C	1
+E	117	0	X_ALU
+E	117	3	LANES_1_TAIL
+E	120	0	OC
+S	117	0	WB
+L	117	2	Completed / Writeback
+S	120	0	X_MEM
+L	120	2	unit=X_MEM acc=1
+W	120	114	0
+C	1
+E	117	0	WB
+S	120	2	L1_LATQ
+L	120	2	reqs=1 hit=1 miss=0 hres=0 byp=0 addrs=0xc00000300
+R	117	116	0
+C	20
+I	122	123	0
+L	122	0	[W00 01/32 d[2..18]] 0x230 add.s64 %rd31, %rd8, %rd30
+L	122	1	pc=0x230 op=INT space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r135 in=r112,r134\nsrc=hpwl_harness.sm_70.ptx:135\nptx=add.s64 %rd31, %rd8, %rd30\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	123	124	0
+L	123	0	[W00 01/32 d[2..18]] 0x238 ld.global.f32 %f23, [%rd31]
+L	123	1	pc=0x238 op=LD space=GLOBAL sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r44 in=r135\nsrc=hpwl_harness.sm_70.ptx:136\nptx=ld.global.f32 %f23, [%rd31]\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	120	0	X_MEM
+E	120	2	L1_LATQ
+E	120	3	LANES_1_TAIL
+E	121	0	SCH
+E	121	1	STL_GMEM
+S	120	0	WB
+L	120	2	Completed / Writeback
+S	120	2	L1_HIT
+L	120	2	reqs=1 hit=1 miss=0 hres=0 byp=0 addrs=0xc00000300
+S	121	0	IS
+L	121	2	Issued to INT
+S	121	3	LANES_1_TAIL
+L	121	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	122	0	D
+S	123	0	D
+C	1
+E	120	0	WB
+E	120	2	L1_HIT
+E	122	0	D
+E	123	0	D
+S	122	0	SCH
+L	122	2	In ibuffer / scheduler wait
+S	122	1	STL_ALU
+L	122	2	DEP_SCOREBOARD:SP_INT (r134:uid119:seq122:SP_INT)
+S	123	0	SCH
+L	123	2	In ibuffer / scheduler wait
+R	120	117	0
+C	1
+E	121	0	IS
+S	121	0	OC
+L	121	2	Operand Collector ready
+C	1
+E	121	0	OC
+S	121	0	X_ALU
+L	121	2	unit=X_ALU acc=0
+W	121	120	0
+C	6
+E	121	0	X_ALU
+E	121	3	LANES_1_TAIL
+E	122	0	SCH
+E	122	1	STL_ALU
+S	121	0	WB
+L	121	2	Completed / Writeback
+S	122	0	IS
+L	122	2	Issued to INT
+S	122	3	LANES_1_TAIL
+L	122	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+C	1
+E	121	0	WB
+S	123	1	STL_ALU
+L	123	2	DEP_SCOREBOARD:SP_INT (r135:uid120:seq123:SP_INT)
+R	121	118	0
+C	1
+E	122	0	IS
+S	122	0	OC
+L	122	2	Operand Collector ready
+C	1
+E	122	0	OC
+S	122	0	X_ALU
+L	122	2	unit=X_ALU acc=0
+W	122	81	0
+W	122	121	0
+C	6
+I	124	125	0
+L	124	0	[W00 01/32 d[2..18]] 0x240 setp.lt.f32 %p9, %f23, %f43
+L	124	1	pc=0x240 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r10 in=r44,r64\nsrc=hpwl_harness.sm_70.ptx:138\nptx=setp.lt.f32 %p9, %f23, %f43\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	125	126	0
+L	125	0	[W00 01/32 d[2..18]] 0x248 selp.f32 %f24, %f23, %f43, %p9
+L	125	1	pc=0x248 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r45 in=r44,r64,r10\nsrc=hpwl_harness.sm_70.ptx:139\nptx=selp.f32 %f24, %f23, %f43, %p9\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	122	0	X_ALU
+E	122	3	LANES_1_TAIL
+E	123	0	SCH
+E	123	1	STL_ALU
+S	122	0	WB
+L	122	2	Completed / Writeback
+S	123	0	IS
+L	123	2	Issued to MEM
+S	123	3	LANES_1_TAIL
+L	123	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	124	0	D
+S	125	0	D
+C	1
+E	122	0	WB
+E	124	0	D
+E	125	0	D
+S	124	0	SCH
+L	124	2	In ibuffer / scheduler wait
+S	124	1	STL_GMEM
+L	124	2	DEP_SCOREBOARD:MEM_GLOBAL (r44:uid121:seq124:MEM_GLOBAL)
+S	125	0	SCH
+L	125	2	In ibuffer / scheduler wait
+R	122	119	0
+C	1
+E	123	0	IS
+S	123	0	OC
+L	123	2	Operand Collector ready
+C	1
+E	123	0	OC
+S	123	0	X_MEM
+L	123	2	unit=X_MEM acc=1
+W	123	122	0
+C	1
+S	123	2	L1_LATQ
+L	123	2	reqs=1 hit=1 miss=0 hres=0 byp=0 addrs=0xc00000100
+C	20
+E	123	0	X_MEM
+E	123	2	L1_LATQ
+E	123	3	LANES_1_TAIL
+E	124	0	SCH
+E	124	1	STL_GMEM
+S	123	0	WB
+L	123	2	Completed / Writeback
+S	123	2	L1_HIT
+L	123	2	reqs=1 hit=1 miss=0 hres=0 byp=0 addrs=0xc00000100
+S	124	0	IS
+L	124	2	Issued to INT
+S	124	3	LANES_1_TAIL
+L	124	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+C	1
+E	123	0	WB
+E	123	2	L1_HIT
+S	125	1	STL_ALU
+L	125	2	DEP_SCOREBOARD:SP_INT (r10:uid122:seq125:SP_INT)
+R	123	120	0
+C	1
+E	124	0	IS
+S	124	0	OC
+L	124	2	Operand Collector ready
+C	1
+E	124	0	OC
+S	124	0	X_ALU
+L	124	2	unit=X_ALU acc=0
+W	124	111	0
+W	124	123	0
+C	3
+I	126	127	0
+L	126	0	[W00 01/32 d[2..18]] 0x250 setp.gt.f32 %p10, %f23, %f42
+L	126	1	pc=0x250 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r11 in=r44,r63\nsrc=hpwl_harness.sm_70.ptx:141\nptx=setp.gt.f32 %p10, %f23, %f42\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	127	128	0
+L	127	0	[W00 01/32 d[2..18]] 0x258 selp.f32 %f25, %f23, %f42, %p10
+L	127	1	pc=0x258 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r46 in=r44,r63,r11\nsrc=hpwl_harness.sm_70.ptx:142\nptx=selp.f32 %f25, %f23, %f42, %p10\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	124	0	X_ALU
+E	124	3	LANES_1_TAIL
+E	125	0	SCH
+E	125	1	STL_ALU
+S	124	0	WB
+L	124	2	Completed / Writeback
+S	125	0	IS
+L	125	2	Issued to INT
+S	125	3	LANES_1_TAIL
+L	125	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	126	0	D
+S	127	0	D
+C	1
+E	124	0	WB
+E	126	0	D
+E	127	0	D
+S	126	0	IS
+L	126	2	Issued to INT
+S	126	3	LANES_1_TAIL
+L	126	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	127	0	SCH
+L	127	2	In ibuffer / scheduler wait
+R	124	121	0
+C	1
+E	125	0	IS
+S	125	0	OC
+L	125	2	Operand Collector ready
+S	127	1	STL_ALU
+L	127	2	DEP_SCOREBOARD:SP_INT (r11:uid124:seq127:SP_INT)
+C	1
+E	125	0	OC
+E	126	0	IS
+S	125	0	X_ALU
+L	125	2	unit=X_ALU acc=0
+S	126	0	OC
+L	126	2	Operand Collector ready
+W	125	111	0
+W	125	123	0
+W	125	124	0
+C	1
+E	126	0	OC
+S	126	0	X_ALU
+L	126	2	unit=X_ALU acc=0
+W	126	113	0
+W	126	123	0
+C	2
+E	125	0	X_ALU
+E	125	3	LANES_1_TAIL
+S	125	0	WB
+L	125	2	Completed / Writeback
+C	1
+I	128	129	0
+L	128	0	[W00 01/32 d[2..18]] 0x260 ld.global.u32 %r27, [%rd42+-4]
+L	128	1	pc=0x260 op=LD space=GLOBAL sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r92 in=r146\nsrc=hpwl_harness.sm_70.ptx:144\nptx=ld.global.u32 %r27, [%rd42+-4]\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	129	130	0
+L	129	0	[W00 01/32 d[2..18]] 0x268 mul.wide.s32 %rd32, %r27, 4
+L	129	1	pc=0x268 op=INT space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r136 in=r92\nsrc=hpwl_harness.sm_70.ptx:145\nptx=mul.wide.s32 %rd32, %r27, 4\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	125	0	WB
+E	126	0	X_ALU
+E	126	3	LANES_1_TAIL
+E	127	0	SCH
+E	127	1	STL_ALU
+S	126	0	WB
+L	126	2	Completed / Writeback
+S	127	0	IS
+L	127	2	Issued to INT
+S	127	3	LANES_1_TAIL
+L	127	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	128	0	D
+S	129	0	D
+R	125	122	0
+C	1
+E	126	0	WB
+E	128	0	D
+E	129	0	D
+S	128	0	IS
+L	128	2	Issued to MEM
+S	128	3	LANES_1_TAIL
+L	128	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	129	0	SCH
+L	129	2	In ibuffer / scheduler wait
+R	126	123	0
+C	1
+E	127	0	IS
+S	127	0	OC
+L	127	2	Operand Collector ready
+S	129	1	STL_GMEM
+L	129	2	DEP_SCOREBOARD:MEM_GLOBAL (r92:uid126:seq129:MEM_GLOBAL)
+C	1
+E	127	0	OC
+E	128	0	IS
+S	127	0	X_ALU
+L	127	2	unit=X_ALU acc=0
+S	128	0	OC
+L	128	2	Operand Collector ready
+W	127	113	0
+W	127	123	0
+W	127	126	0
+C	1
+E	128	0	OC
+S	128	0	X_MEM
+L	128	2	unit=X_MEM acc=1
+W	128	114	0
+C	1
+S	128	2	L1_LATQ
+L	128	2	reqs=1 hit=1 miss=0 hres=0 byp=0 addrs=0xc00000300
+C	1
+E	127	0	X_ALU
+E	127	3	LANES_1_TAIL
+S	127	0	WB
+L	127	2	Completed / Writeback
+C	1
+E	127	0	WB
+R	127	124	0
+C	18
+I	130	131	0
+L	130	0	[W00 01/32 d[2..18]] 0x270 add.s64 %rd33, %rd8, %rd32
+L	130	1	pc=0x270 op=INT space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r137 in=r112,r136\nsrc=hpwl_harness.sm_70.ptx:146\nptx=add.s64 %rd33, %rd8, %rd32\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	131	132	0
+L	131	0	[W00 01/32 d[2..18]] 0x278 ld.global.f32 %f26, [%rd33]
+L	131	1	pc=0x278 op=LD space=GLOBAL sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r47 in=r137\nsrc=hpwl_harness.sm_70.ptx:147\nptx=ld.global.f32 %f26, [%rd33]\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	128	0	X_MEM
+E	128	2	L1_LATQ
+E	128	3	LANES_1_TAIL
+E	129	0	SCH
+E	129	1	STL_GMEM
+S	128	0	WB
+L	128	2	Completed / Writeback
+S	128	2	L1_HIT
+L	128	2	reqs=1 hit=1 miss=0 hres=0 byp=0 addrs=0xc00000300
+S	129	0	IS
+L	129	2	Issued to INT
+S	129	3	LANES_1_TAIL
+L	129	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	130	0	D
+S	131	0	D
+C	1
+E	128	0	WB
+E	128	2	L1_HIT
+E	130	0	D
+E	131	0	D
+S	130	0	SCH
+L	130	2	In ibuffer / scheduler wait
+S	130	1	STL_ALU
+L	130	2	DEP_SCOREBOARD:SP_INT (r136:uid127:seq130:SP_INT)
+S	131	0	SCH
+L	131	2	In ibuffer / scheduler wait
+R	128	125	0
+C	1
+E	129	0	IS
+S	129	0	OC
+L	129	2	Operand Collector ready
+C	1
+E	129	0	OC
+S	129	0	X_ALU
+L	129	2	unit=X_ALU acc=0
+W	129	128	0
+C	6
+E	129	0	X_ALU
+E	129	3	LANES_1_TAIL
+E	130	0	SCH
+E	130	1	STL_ALU
+S	129	0	WB
+L	129	2	Completed / Writeback
+S	130	0	IS
+L	130	2	Issued to INT
+S	130	3	LANES_1_TAIL
+L	130	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+C	1
+E	129	0	WB
+S	131	1	STL_ALU
+L	131	2	DEP_SCOREBOARD:SP_INT (r137:uid128:seq131:SP_INT)
+R	129	126	0
+C	1
+E	130	0	IS
+S	130	0	OC
+L	130	2	Operand Collector ready
+C	1
+E	130	0	OC
+S	130	0	X_ALU
+L	130	2	unit=X_ALU acc=0
+W	130	81	0
+W	130	129	0
+C	6
+I	132	133	0
+L	132	0	[W00 01/32 d[2..18]] 0x280 setp.lt.f32 %p11, %f26, %f24
+L	132	1	pc=0x280 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r12 in=r47,r45\nsrc=hpwl_harness.sm_70.ptx:149\nptx=setp.lt.f32 %p11, %f26, %f24\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	133	134	0
+L	133	0	[W00 01/32 d[2..18]] 0x288 selp.f32 %f27, %f26, %f24, %p11
+L	133	1	pc=0x288 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r48 in=r47,r45,r12\nsrc=hpwl_harness.sm_70.ptx:150\nptx=selp.f32 %f27, %f26, %f24, %p11\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	130	0	X_ALU
+E	130	3	LANES_1_TAIL
+E	131	0	SCH
+E	131	1	STL_ALU
+S	130	0	WB
+L	130	2	Completed / Writeback
+S	131	0	IS
+L	131	2	Issued to MEM
+S	131	3	LANES_1_TAIL
+L	131	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	132	0	D
+S	133	0	D
+C	1
+E	130	0	WB
+E	132	0	D
+E	133	0	D
+S	132	0	SCH
+L	132	2	In ibuffer / scheduler wait
+S	132	1	STL_GMEM
+L	132	2	DEP_SCOREBOARD:MEM_GLOBAL (r47:uid129:seq132:MEM_GLOBAL)
+S	133	0	SCH
+L	133	2	In ibuffer / scheduler wait
+R	130	127	0
+C	1
+E	131	0	IS
+S	131	0	OC
+L	131	2	Operand Collector ready
+C	1
+E	131	0	OC
+S	131	0	X_MEM
+L	131	2	unit=X_MEM acc=1
+W	131	130	0
+C	1
+S	131	2	L1_LATQ
+L	131	2	reqs=1 hit=1 miss=0 hres=0 byp=0 addrs=0xc00000100
+C	20
+E	131	0	X_MEM
+E	131	2	L1_LATQ
+E	131	3	LANES_1_TAIL
+E	132	0	SCH
+E	132	1	STL_GMEM
+S	131	0	WB
+L	131	2	Completed / Writeback
+S	131	2	L1_HIT
+L	131	2	reqs=1 hit=1 miss=0 hres=0 byp=0 addrs=0xc00000100
+S	132	0	IS
+L	132	2	Issued to INT
+S	132	3	LANES_1_TAIL
+L	132	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+C	1
+E	131	0	WB
+E	131	2	L1_HIT
+S	133	1	STL_ALU
+L	133	2	DEP_SCOREBOARD:SP_INT (r12:uid130:seq133:SP_INT)
+R	131	128	0
+C	1
+E	132	0	IS
+S	132	0	OC
+L	132	2	Operand Collector ready
+C	1
+E	132	0	OC
+S	132	0	X_ALU
+L	132	2	unit=X_ALU acc=0
+W	132	125	0
+W	132	131	0
+C	3
+I	134	135	0
+L	134	0	[W00 01/32 d[2..18]] 0x290 setp.gt.f32 %p12, %f26, %f25
+L	134	1	pc=0x290 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r13 in=r47,r46\nsrc=hpwl_harness.sm_70.ptx:152\nptx=setp.gt.f32 %p12, %f26, %f25\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	135	136	0
+L	135	0	[W00 01/32 d[2..18]] 0x298 selp.f32 %f28, %f26, %f25, %p12
+L	135	1	pc=0x298 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r49 in=r47,r46,r13\nsrc=hpwl_harness.sm_70.ptx:153\nptx=selp.f32 %f28, %f26, %f25, %p12\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	132	0	X_ALU
+E	132	3	LANES_1_TAIL
+E	133	0	SCH
+E	133	1	STL_ALU
+S	132	0	WB
+L	132	2	Completed / Writeback
+S	133	0	IS
+L	133	2	Issued to INT
+S	133	3	LANES_1_TAIL
+L	133	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	134	0	D
+S	135	0	D
+C	1
+E	132	0	WB
+E	134	0	D
+E	135	0	D
+S	134	0	IS
+L	134	2	Issued to INT
+S	134	3	LANES_1_TAIL
+L	134	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	135	0	SCH
+L	135	2	In ibuffer / scheduler wait
+R	132	129	0
+C	1
+E	133	0	IS
+S	133	0	OC
+L	133	2	Operand Collector ready
+S	135	1	STL_ALU
+L	135	2	DEP_SCOREBOARD:SP_INT (r13:uid132:seq135:SP_INT)
+C	1
+E	133	0	OC
+E	134	0	IS
+S	133	0	X_ALU
+L	133	2	unit=X_ALU acc=0
+S	134	0	OC
+L	134	2	Operand Collector ready
+W	133	125	0
+W	133	131	0
+W	133	132	0
+C	1
+E	134	0	OC
+S	134	0	X_ALU
+L	134	2	unit=X_ALU acc=0
+W	134	127	0
+W	134	131	0
+C	2
+E	133	0	X_ALU
+E	133	3	LANES_1_TAIL
+S	133	0	WB
+L	133	2	Completed / Writeback
+C	1
+I	136	137	0
+L	136	0	[W00 01/32 d[2..18]] 0x2a0 ld.global.u32 %r28, [%rd42]
+L	136	1	pc=0x2a0 op=LD space=GLOBAL sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r93 in=r146\nsrc=hpwl_harness.sm_70.ptx:155\nptx=ld.global.u32 %r28, [%rd42]\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	137	138	0
+L	137	0	[W00 01/32 d[2..18]] 0x2a8 mul.wide.s32 %rd34, %r28, 4
+L	137	1	pc=0x2a8 op=INT space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r138 in=r93\nsrc=hpwl_harness.sm_70.ptx:156\nptx=mul.wide.s32 %rd34, %r28, 4\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	133	0	WB
+E	134	0	X_ALU
+E	134	3	LANES_1_TAIL
+E	135	0	SCH
+E	135	1	STL_ALU
+S	134	0	WB
+L	134	2	Completed / Writeback
+S	135	0	IS
+L	135	2	Issued to INT
+S	135	3	LANES_1_TAIL
+L	135	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	136	0	D
+S	137	0	D
+R	133	130	0
+C	1
+E	134	0	WB
+E	136	0	D
+E	137	0	D
+S	136	0	IS
+L	136	2	Issued to MEM
+S	136	3	LANES_1_TAIL
+L	136	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	137	0	SCH
+L	137	2	In ibuffer / scheduler wait
+R	134	131	0
+C	1
+E	135	0	IS
+S	135	0	OC
+L	135	2	Operand Collector ready
+S	137	1	STL_GMEM
+L	137	2	DEP_SCOREBOARD:MEM_GLOBAL (r93:uid134:seq137:MEM_GLOBAL)
+C	1
+E	135	0	OC
+E	136	0	IS
+S	135	0	X_ALU
+L	135	2	unit=X_ALU acc=0
+S	136	0	OC
+L	136	2	Operand Collector ready
+W	135	127	0
+W	135	131	0
+W	135	134	0
+C	1
+E	136	0	OC
+S	136	0	X_MEM
+L	136	2	unit=X_MEM acc=1
+W	136	114	0
+C	1
+S	136	2	L1_LATQ
+L	136	2	reqs=1 hit=1 miss=0 hres=0 byp=0 addrs=0xc00000300
+C	1
+E	135	0	X_ALU
+E	135	3	LANES_1_TAIL
+S	135	0	WB
+L	135	2	Completed / Writeback
+C	1
+E	135	0	WB
+R	135	132	0
+C	18
+I	138	139	0
+L	138	0	[W00 01/32 d[2..18]] 0x2b0 add.s64 %rd35, %rd8, %rd34
+L	138	1	pc=0x2b0 op=INT space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r139 in=r112,r138\nsrc=hpwl_harness.sm_70.ptx:157\nptx=add.s64 %rd35, %rd8, %rd34\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	139	140	0
+L	139	0	[W00 01/32 d[2..18]] 0x2b8 ld.global.f32 %f29, [%rd35]
+L	139	1	pc=0x2b8 op=LD space=GLOBAL sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r50 in=r139\nsrc=hpwl_harness.sm_70.ptx:158\nptx=ld.global.f32 %f29, [%rd35]\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	136	0	X_MEM
+E	136	2	L1_LATQ
+E	136	3	LANES_1_TAIL
+E	137	0	SCH
+E	137	1	STL_GMEM
+S	136	0	WB
+L	136	2	Completed / Writeback
+S	136	2	L1_HIT
+L	136	2	reqs=1 hit=1 miss=0 hres=0 byp=0 addrs=0xc00000300
+S	137	0	IS
+L	137	2	Issued to INT
+S	137	3	LANES_1_TAIL
+L	137	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	138	0	D
+S	139	0	D
+C	1
+E	136	0	WB
+E	136	2	L1_HIT
+E	138	0	D
+E	139	0	D
+S	138	0	SCH
+L	138	2	In ibuffer / scheduler wait
+S	138	1	STL_ALU
+L	138	2	DEP_SCOREBOARD:SP_INT (r138:uid135:seq138:SP_INT)
+S	139	0	SCH
+L	139	2	In ibuffer / scheduler wait
+R	136	133	0
+C	1
+E	137	0	IS
+S	137	0	OC
+L	137	2	Operand Collector ready
+C	1
+E	137	0	OC
+S	137	0	X_ALU
+L	137	2	unit=X_ALU acc=0
+W	137	136	0
+C	6
+E	137	0	X_ALU
+E	137	3	LANES_1_TAIL
+E	138	0	SCH
+E	138	1	STL_ALU
+S	137	0	WB
+L	137	2	Completed / Writeback
+S	138	0	IS
+L	138	2	Issued to INT
+S	138	3	LANES_1_TAIL
+L	138	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+C	1
+E	137	0	WB
+S	139	1	STL_ALU
+L	139	2	DEP_SCOREBOARD:SP_INT (r139:uid136:seq139:SP_INT)
+R	137	134	0
+C	1
+E	138	0	IS
+S	138	0	OC
+L	138	2	Operand Collector ready
+C	1
+E	138	0	OC
+S	138	0	X_ALU
+L	138	2	unit=X_ALU acc=0
+W	138	81	0
+W	138	137	0
+C	6
+I	140	141	0
+L	140	0	[W00 01/32 d[2..18]] 0x2c0 setp.lt.f32 %p13, %f29, %f27
+L	140	1	pc=0x2c0 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r14 in=r50,r48\nsrc=hpwl_harness.sm_70.ptx:160\nptx=setp.lt.f32 %p13, %f29, %f27\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	141	142	0
+L	141	0	[W00 01/32 d[2..18]] 0x2c8 selp.f32 %f30, %f29, %f27, %p13
+L	141	1	pc=0x2c8 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r51 in=r50,r48,r14\nsrc=hpwl_harness.sm_70.ptx:161\nptx=selp.f32 %f30, %f29, %f27, %p13\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	138	0	X_ALU
+E	138	3	LANES_1_TAIL
+E	139	0	SCH
+E	139	1	STL_ALU
+S	138	0	WB
+L	138	2	Completed / Writeback
+S	139	0	IS
+L	139	2	Issued to MEM
+S	139	3	LANES_1_TAIL
+L	139	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	140	0	D
+S	141	0	D
+C	1
+E	138	0	WB
+E	140	0	D
+E	141	0	D
+S	140	0	SCH
+L	140	2	In ibuffer / scheduler wait
+S	140	1	STL_GMEM
+L	140	2	DEP_SCOREBOARD:MEM_GLOBAL (r50:uid137:seq140:MEM_GLOBAL)
+S	141	0	SCH
+L	141	2	In ibuffer / scheduler wait
+R	138	135	0
+C	1
+E	139	0	IS
+S	139	0	OC
+L	139	2	Operand Collector ready
+C	1
+E	139	0	OC
+S	139	0	X_MEM
+L	139	2	unit=X_MEM acc=1
+W	139	138	0
+C	1
+S	139	2	L1_LATQ
+L	139	2	reqs=1 hit=1 miss=0 hres=0 byp=0 addrs=0xc00000100
+C	20
+E	139	0	X_MEM
+E	139	2	L1_LATQ
+E	139	3	LANES_1_TAIL
+E	140	0	SCH
+E	140	1	STL_GMEM
+S	139	0	WB
+L	139	2	Completed / Writeback
+S	139	2	L1_HIT
+L	139	2	reqs=1 hit=1 miss=0 hres=0 byp=0 addrs=0xc00000100
+S	140	0	IS
+L	140	2	Issued to INT
+S	140	3	LANES_1_TAIL
+L	140	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+C	1
+E	139	0	WB
+E	139	2	L1_HIT
+S	141	1	STL_ALU
+L	141	2	DEP_SCOREBOARD:SP_INT (r14:uid138:seq141:SP_INT)
+R	139	136	0
+C	1
+E	140	0	IS
+S	140	0	OC
+L	140	2	Operand Collector ready
+C	1
+E	140	0	OC
+S	140	0	X_ALU
+L	140	2	unit=X_ALU acc=0
+W	140	133	0
+W	140	139	0
+C	3
+I	142	143	0
+L	142	0	[W00 01/32 d[2..18]] 0x2d0 setp.gt.f32 %p14, %f29, %f28
+L	142	1	pc=0x2d0 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r15 in=r50,r49\nsrc=hpwl_harness.sm_70.ptx:163\nptx=setp.gt.f32 %p14, %f29, %f28\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	143	144	0
+L	143	0	[W00 01/32 d[2..18]] 0x2d8 selp.f32 %f31, %f29, %f28, %p14
+L	143	1	pc=0x2d8 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r52 in=r50,r49,r15\nsrc=hpwl_harness.sm_70.ptx:164\nptx=selp.f32 %f31, %f29, %f28, %p14\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	140	0	X_ALU
+E	140	3	LANES_1_TAIL
+E	141	0	SCH
+E	141	1	STL_ALU
+S	140	0	WB
+L	140	2	Completed / Writeback
+S	141	0	IS
+L	141	2	Issued to INT
+S	141	3	LANES_1_TAIL
+L	141	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	142	0	D
+S	143	0	D
+C	1
+E	140	0	WB
+E	142	0	D
+E	143	0	D
+S	142	0	IS
+L	142	2	Issued to INT
+S	142	3	LANES_1_TAIL
+L	142	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	143	0	SCH
+L	143	2	In ibuffer / scheduler wait
+R	140	137	0
+C	1
+E	141	0	IS
+S	141	0	OC
+L	141	2	Operand Collector ready
+S	143	1	STL_ALU
+L	143	2	DEP_SCOREBOARD:SP_INT (r15:uid140:seq143:SP_INT)
+C	1
+E	141	0	OC
+E	142	0	IS
+S	141	0	X_ALU
+L	141	2	unit=X_ALU acc=0
+S	142	0	OC
+L	142	2	Operand Collector ready
+W	141	133	0
+W	141	139	0
+W	141	140	0
+C	1
+E	142	0	OC
+S	142	0	X_ALU
+L	142	2	unit=X_ALU acc=0
+W	142	135	0
+W	142	139	0
+C	2
+E	141	0	X_ALU
+E	141	3	LANES_1_TAIL
+S	141	0	WB
+L	141	2	Completed / Writeback
+C	1
+I	144	145	0
+L	144	0	[W00 01/32 d[2..18]] 0x2e0 ld.global.u32 %r29, [%rd42+4]
+L	144	1	pc=0x2e0 op=LD space=GLOBAL sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r94 in=r146\nsrc=hpwl_harness.sm_70.ptx:166\nptx=ld.global.u32 %r29, [%rd42+4]\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	145	146	0
+L	145	0	[W00 01/32 d[2..18]] 0x2e8 mul.wide.s32 %rd36, %r29, 4
+L	145	1	pc=0x2e8 op=INT space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r140 in=r94\nsrc=hpwl_harness.sm_70.ptx:167\nptx=mul.wide.s32 %rd36, %r29, 4\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	141	0	WB
+E	142	0	X_ALU
+E	142	3	LANES_1_TAIL
+E	143	0	SCH
+E	143	1	STL_ALU
+S	142	0	WB
+L	142	2	Completed / Writeback
+S	143	0	IS
+L	143	2	Issued to INT
+S	143	3	LANES_1_TAIL
+L	143	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	144	0	D
+S	145	0	D
+R	141	138	0
+C	1
+E	142	0	WB
+E	144	0	D
+E	145	0	D
+S	144	0	IS
+L	144	2	Issued to MEM
+S	144	3	LANES_1_TAIL
+L	144	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	145	0	SCH
+L	145	2	In ibuffer / scheduler wait
+R	142	139	0
+C	1
+E	143	0	IS
+S	143	0	OC
+L	143	2	Operand Collector ready
+S	145	1	STL_GMEM
+L	145	2	DEP_SCOREBOARD:MEM_GLOBAL (r94:uid142:seq145:MEM_GLOBAL)
+C	1
+E	143	0	OC
+E	144	0	IS
+S	143	0	X_ALU
+L	143	2	unit=X_ALU acc=0
+S	144	0	OC
+L	144	2	Operand Collector ready
+W	143	135	0
+W	143	139	0
+W	143	142	0
+C	1
+E	144	0	OC
+S	144	0	X_MEM
+L	144	2	unit=X_MEM acc=1
+W	144	114	0
+C	1
+S	144	2	L1_LATQ
+L	144	2	reqs=1 hit=1 miss=0 hres=0 byp=0 addrs=0xc00000300
+C	1
+E	143	0	X_ALU
+E	143	3	LANES_1_TAIL
+S	143	0	WB
+L	143	2	Completed / Writeback
+C	1
+E	143	0	WB
+R	143	140	0
+C	18
+I	146	147	0
+L	146	0	[W00 01/32 d[2..18]] 0x2f0 add.s64 %rd37, %rd8, %rd36
+L	146	1	pc=0x2f0 op=INT space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r141 in=r112,r140\nsrc=hpwl_harness.sm_70.ptx:168\nptx=add.s64 %rd37, %rd8, %rd36\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	147	148	0
+L	147	0	[W00 01/32 d[2..18]] 0x2f8 ld.global.f32 %f32, [%rd37]
+L	147	1	pc=0x2f8 op=LD space=GLOBAL sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r53 in=r141\nsrc=hpwl_harness.sm_70.ptx:169\nptx=ld.global.f32 %f32, [%rd37]\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	144	0	X_MEM
+E	144	2	L1_LATQ
+E	144	3	LANES_1_TAIL
+E	145	0	SCH
+E	145	1	STL_GMEM
+S	144	0	WB
+L	144	2	Completed / Writeback
+S	144	2	L1_HIT
+L	144	2	reqs=1 hit=1 miss=0 hres=0 byp=0 addrs=0xc00000300
+S	145	0	IS
+L	145	2	Issued to INT
+S	145	3	LANES_1_TAIL
+L	145	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	146	0	D
+S	147	0	D
+C	1
+E	144	0	WB
+E	144	2	L1_HIT
+E	146	0	D
+E	147	0	D
+S	146	0	SCH
+L	146	2	In ibuffer / scheduler wait
+S	146	1	STL_ALU
+L	146	2	DEP_SCOREBOARD:SP_INT (r140:uid143:seq146:SP_INT)
+S	147	0	SCH
+L	147	2	In ibuffer / scheduler wait
+R	144	141	0
+C	1
+E	145	0	IS
+S	145	0	OC
+L	145	2	Operand Collector ready
+C	1
+E	145	0	OC
+S	145	0	X_ALU
+L	145	2	unit=X_ALU acc=0
+W	145	144	0
+C	6
+E	145	0	X_ALU
+E	145	3	LANES_1_TAIL
+E	146	0	SCH
+E	146	1	STL_ALU
+S	145	0	WB
+L	145	2	Completed / Writeback
+S	146	0	IS
+L	146	2	Issued to INT
+S	146	3	LANES_1_TAIL
+L	146	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+C	1
+E	145	0	WB
+S	147	1	STL_ALU
+L	147	2	DEP_SCOREBOARD:SP_INT (r141:uid144:seq147:SP_INT)
+R	145	142	0
+C	1
+E	146	0	IS
+S	146	0	OC
+L	146	2	Operand Collector ready
+C	1
+E	146	0	OC
+S	146	0	X_ALU
+L	146	2	unit=X_ALU acc=0
+W	146	81	0
+W	146	145	0
+C	6
+I	148	149	0
+L	148	0	[W00 01/32 d[2..18]] 0x300 setp.lt.f32 %p15, %f32, %f30
+L	148	1	pc=0x300 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r16 in=r53,r51\nsrc=hpwl_harness.sm_70.ptx:171\nptx=setp.lt.f32 %p15, %f32, %f30\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	149	150	0
+L	149	0	[W00 01/32 d[2..18]] 0x308 selp.f32 %f43, %f32, %f30, %p15
+L	149	1	pc=0x308 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r64 in=r53,r51,r16\nsrc=hpwl_harness.sm_70.ptx:172\nptx=selp.f32 %f43, %f32, %f30, %p15\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	146	0	X_ALU
+E	146	3	LANES_1_TAIL
+E	147	0	SCH
+E	147	1	STL_ALU
+S	146	0	WB
+L	146	2	Completed / Writeback
+S	147	0	IS
+L	147	2	Issued to MEM
+S	147	3	LANES_1_TAIL
+L	147	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	148	0	D
+S	149	0	D
+C	1
+E	146	0	WB
+E	148	0	D
+E	149	0	D
+S	148	0	SCH
+L	148	2	In ibuffer / scheduler wait
+S	148	1	STL_GMEM
+L	148	2	DEP_SCOREBOARD:MEM_GLOBAL (r53:uid145:seq148:MEM_GLOBAL)
+S	149	0	SCH
+L	149	2	In ibuffer / scheduler wait
+R	146	143	0
+C	1
+E	147	0	IS
+S	147	0	OC
+L	147	2	Operand Collector ready
+C	1
+E	147	0	OC
+S	147	0	X_MEM
+L	147	2	unit=X_MEM acc=1
+W	147	146	0
+C	1
+S	147	2	L1_LATQ
+L	147	2	reqs=1 hit=1 miss=0 hres=0 byp=0 addrs=0xc00000100
+C	20
+E	147	0	X_MEM
+E	147	2	L1_LATQ
+E	147	3	LANES_1_TAIL
+E	148	0	SCH
+E	148	1	STL_GMEM
+S	147	0	WB
+L	147	2	Completed / Writeback
+S	147	2	L1_HIT
+L	147	2	reqs=1 hit=1 miss=0 hres=0 byp=0 addrs=0xc00000100
+S	148	0	IS
+L	148	2	Issued to INT
+S	148	3	LANES_1_TAIL
+L	148	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+C	1
+E	147	0	WB
+E	147	2	L1_HIT
+S	149	1	STL_ALU
+L	149	2	DEP_SCOREBOARD:SP_INT (r16:uid146:seq149:SP_INT)
+R	147	144	0
+C	1
+E	148	0	IS
+S	148	0	OC
+L	148	2	Operand Collector ready
+C	1
+E	148	0	OC
+S	148	0	X_ALU
+L	148	2	unit=X_ALU acc=0
+W	148	141	0
+W	148	147	0
+C	3
+I	150	151	0
+L	150	0	[W00 01/32 d[2..18]] 0x310 setp.gt.f32 %p16, %f32, %f31
+L	150	1	pc=0x310 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r17 in=r53,r52\nsrc=hpwl_harness.sm_70.ptx:174\nptx=setp.gt.f32 %p16, %f32, %f31\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	151	152	0
+L	151	0	[W00 01/32 d[2..18]] 0x318 selp.f32 %f42, %f32, %f31, %p16
+L	151	1	pc=0x318 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r63 in=r53,r52,r17\nsrc=hpwl_harness.sm_70.ptx:175\nptx=selp.f32 %f42, %f32, %f31, %p16\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	148	0	X_ALU
+E	148	3	LANES_1_TAIL
+E	149	0	SCH
+E	149	1	STL_ALU
+S	148	0	WB
+L	148	2	Completed / Writeback
+S	149	0	IS
+L	149	2	Issued to INT
+S	149	3	LANES_1_TAIL
+L	149	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	150	0	D
+S	151	0	D
+C	1
+E	148	0	WB
+E	150	0	D
+E	151	0	D
+S	150	0	IS
+L	150	2	Issued to INT
+S	150	3	LANES_1_TAIL
+L	150	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	151	0	SCH
+L	151	2	In ibuffer / scheduler wait
+R	148	145	0
+C	1
+E	149	0	IS
+S	149	0	OC
+L	149	2	Operand Collector ready
+S	151	1	STL_ALU
+L	151	2	DEP_SCOREBOARD:SP_INT (r17:uid148:seq151:SP_INT)
+C	1
+E	149	0	OC
+E	150	0	IS
+S	149	0	X_ALU
+L	149	2	unit=X_ALU acc=0
+S	150	0	OC
+L	150	2	Operand Collector ready
+W	149	141	0
+W	149	147	0
+W	149	148	0
+C	1
+E	150	0	OC
+S	150	0	X_ALU
+L	150	2	unit=X_ALU acc=0
+W	150	143	0
+W	150	147	0
+C	2
+E	149	0	X_ALU
+E	149	3	LANES_1_TAIL
+S	149	0	WB
+L	149	2	Completed / Writeback
+C	1
+I	152	153	0
+L	152	0	[W00 01/32 d[2..18]] 0x320 add.s64 %rd42, %rd42, 16
+L	152	1	pc=0x320 op=INT space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r146 in=r146\nsrc=hpwl_harness.sm_70.ptx:177\nptx=add.s64 %rd42, %rd42, 16\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	153	154	0
+L	153	0	[W00 01/32 d[2..18]] 0x328 add.s32 %r37, %r37, 4
+L	153	1	pc=0x328 op=INT space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r102 in=r102\nsrc=hpwl_harness.sm_70.ptx:179\nptx=add.s32 %r37, %r37, 4\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	149	0	WB
+E	150	0	X_ALU
+E	150	3	LANES_1_TAIL
+E	151	0	SCH
+E	151	1	STL_ALU
+S	150	0	WB
+L	150	2	Completed / Writeback
+S	151	0	IS
+L	151	2	Issued to INT
+S	151	3	LANES_1_TAIL
+L	151	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	152	0	D
+S	153	0	D
+R	149	146	0
+C	1
+E	150	0	WB
+E	152	0	D
+E	153	0	D
+S	152	0	IS
+L	152	2	Issued to INT
+S	152	3	LANES_1_TAIL
+L	152	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	153	0	SCH
+L	153	2	In ibuffer / scheduler wait
+R	150	147	0
+C	1
+I	154	155	0
+L	154	0	[W00 01/32 d[2..18]] 0x330 setp.lt.s32 %p17, %r37, %r2
+L	154	1	pc=0x330 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r18 in=r102,r67\nsrc=hpwl_harness.sm_70.ptx:181\nptx=setp.lt.s32 %p17, %r37, %r2\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	155	156	0
+L	155	0	[W00 01/32 d[2..18]] 0x338 @%p17 bra $L__BB0_8
+L	155	1	pc=0x338 op=BRANCH space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=- in=r18\nsrc=hpwl_harness.sm_70.ptx:182\nptx=@%p17 bra $L__BB0_8\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	151	0	IS
+E	153	0	SCH
+S	151	0	OC
+L	151	2	Operand Collector ready
+S	153	0	IS
+L	153	2	Issued to INT
+S	153	3	LANES_1_TAIL
+L	153	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	154	0	D
+S	155	0	D
+C	1
+E	151	0	OC
+E	152	0	IS
+E	154	0	D
+E	155	0	D
+S	151	0	X_ALU
+L	151	2	unit=X_ALU acc=0
+S	152	0	OC
+L	152	2	Operand Collector ready
+S	154	0	SCH
+L	154	2	In ibuffer / scheduler wait
+S	154	1	STL_ALU
+L	154	2	DEP_SCOREBOARD:SP_INT (r102:uid151:seq154:SP_INT)
+S	155	0	SCH
+L	155	2	In ibuffer / scheduler wait
+W	151	143	0
+W	151	147	0
+W	151	150	0
+C	1
+E	152	0	OC
+E	153	0	IS
+S	152	0	X_ALU
+L	152	2	unit=X_ALU acc=0
+S	153	0	OC
+L	153	2	Operand Collector ready
+W	152	114	0
+C	2
+E	151	0	X_ALU
+E	151	3	LANES_1_TAIL
+E	153	0	OC
+S	151	0	WB
+L	151	2	Completed / Writeback
+S	153	0	X_ALU
+L	153	2	unit=X_ALU acc=0
+W	153	115	0
+C	1
+E	151	0	WB
+R	151	148	0
+C	3
+E	152	0	X_ALU
+E	152	3	LANES_1_TAIL
+S	152	0	WB
+L	152	2	Completed / Writeback
+C	1
+E	152	0	WB
+R	152	149	0
+C	1
+E	153	0	X_ALU
+E	153	3	LANES_1_TAIL
+E	154	0	SCH
+E	154	1	STL_ALU
+S	153	0	WB
+L	153	2	Completed / Writeback
+S	154	0	IS
+L	154	2	Issued to INT
+S	154	3	LANES_1_TAIL
+L	154	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+C	1
+E	153	0	WB
+S	155	1	STL_ALU
+L	155	2	DEP_SCOREBOARD:SP_INT (r18:uid152:seq155:SP_INT)
+R	153	150	0
+C	1
+E	154	0	IS
+S	154	0	OC
+L	154	2	Operand Collector ready
+C	1
+E	154	0	OC
+S	154	0	X_ALU
+L	154	2	unit=X_ALU acc=0
+W	154	24	0
+W	154	153	0
+C	3
+I	156	157	0
+L	156	0	[W00 32/32 d[2..18]] 0x340 sub.f32 %f33, %f42, %f43
+L	156	1	pc=0x340 op=SP space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r54 in=r63,r64\nsrc=hpwl_harness.sm_70.ptx:186\nptx=sub.f32 %f33, %f42, %f43\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	157	158	0
+L	157	0	[W00 32/32 d[2..18]] 0x348 st.global.f32 [%rd2], %f33
+L	157	1	pc=0x348 op=ST space=GLOBAL sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=- in=r54,r106\nsrc=hpwl_harness.sm_70.ptx:187\nptx=st.global.f32 [%rd2], %f33\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	154	0	X_ALU
+E	154	3	LANES_1_TAIL
+E	155	0	SCH
+E	155	1	STL_ALU
+S	154	0	WB
+L	154	2	Completed / Writeback
+S	155	0	IS
+L	155	2	Issued to INT
+S	155	3	LANES_1_TAIL
+L	155	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	156	0	D
+L	156	2	Flushed: FLUSH
+S	157	0	D
+L	157	2	Flushed: FLUSH
+C	1
+I	158	159	0
+L	158	0	[W00 01/32 d[2..18]] 0x220 ld.global.u32 %r26, [%rd42+-8]
+L	158	1	pc=0x220 op=LD space=GLOBAL sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r91 in=r146\nsrc=hpwl_harness.sm_70.ptx:133\nptx=ld.global.u32 %r26, [%rd42+-8]\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	159	160	0
+L	159	0	[W00 01/32 d[2..18]] 0x228 mul.wide.s32 %rd30, %r26, 4
+L	159	1	pc=0x228 op=INT space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r134 in=r91\nsrc=hpwl_harness.sm_70.ptx:134\nptx=mul.wide.s32 %rd30, %r26, 4\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	154	0	WB
+E	155	0	IS
+E	156	0	D
+E	157	0	D
+S	155	0	OC
+L	155	2	Operand Collector ready
+S	158	0	D
+S	159	0	D
+R	154	151	0
+R	156	0	1
+R	157	0	1
+C	1
+E	155	0	OC
+E	158	0	D
+E	159	0	D
+S	155	0	X_ALU
+L	155	2	unit=X_ALU acc=0
+S	158	0	IS
+L	158	2	Issued to MEM
+S	158	3	LANES_1_TAIL
+L	158	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	159	0	SCH
+L	159	2	In ibuffer / scheduler wait
+W	155	154	0
+C	1
+S	159	1	STL_GMEM
+L	159	2	DEP_SCOREBOARD:MEM_GLOBAL (r91:uid154:seq159:MEM_GLOBAL)
+C	1
+E	158	0	IS
+S	158	0	OC
+L	158	2	Operand Collector ready
+C	1
+E	155	0	X_ALU
+E	155	3	LANES_1_TAIL
+E	158	0	OC
+S	155	0	WB
+L	155	2	Completed / Writeback
+S	158	0	X_MEM
+L	158	2	unit=X_MEM acc=1
+W	158	152	0
+C	1
+E	155	0	WB
+S	158	2	L1_LATQ
+L	158	2	reqs=1 hit=0 miss=1 hres=0 byp=0 addrs=0xc00000320
+R	155	152	0
+C	20
+E	158	2	L1_LATQ
+S	158	2	DRAM_MISS
+L	158	2	reqs=1 hit=0 miss=1 hres=0 byp=0 addrs=0xc00000320
+C	169
+I	160	161	0
+L	160	0	[W00 01/32 d[2..18]] 0x230 add.s64 %rd31, %rd8, %rd30
+L	160	1	pc=0x230 op=INT space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r135 in=r112,r134\nsrc=hpwl_harness.sm_70.ptx:135\nptx=add.s64 %rd31, %rd8, %rd30\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	161	162	0
+L	161	0	[W00 01/32 d[2..18]] 0x238 ld.global.f32 %f23, [%rd31]
+L	161	1	pc=0x238 op=LD space=GLOBAL sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r44 in=r135\nsrc=hpwl_harness.sm_70.ptx:136\nptx=ld.global.f32 %f23, [%rd31]\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	158	0	X_MEM
+E	158	3	LANES_1_TAIL
+E	159	0	SCH
+E	159	1	STL_GMEM
+S	158	0	WB
+L	158	2	Completed / Writeback
+S	159	0	IS
+L	159	2	Issued to INT
+S	159	3	LANES_1_TAIL
+L	159	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	160	0	D
+S	161	0	D
+C	1
+E	158	0	WB
+E	158	2	DRAM_MISS
+E	160	0	D
+E	161	0	D
+S	160	0	SCH
+L	160	2	In ibuffer / scheduler wait
+S	160	1	STL_ALU
+L	160	2	DEP_SCOREBOARD:SP_INT (r134:uid155:seq160:SP_INT)
+S	161	0	SCH
+L	161	2	In ibuffer / scheduler wait
+R	158	153	0
+C	1
+E	159	0	IS
+S	159	0	OC
+L	159	2	Operand Collector ready
+C	1
+E	159	0	OC
+S	159	0	X_ALU
+L	159	2	unit=X_ALU acc=0
+W	159	158	0
+C	6
+E	159	0	X_ALU
+E	159	3	LANES_1_TAIL
+E	160	0	SCH
+E	160	1	STL_ALU
+S	159	0	WB
+L	159	2	Completed / Writeback
+S	160	0	IS
+L	160	2	Issued to INT
+S	160	3	LANES_1_TAIL
+L	160	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+C	1
+E	159	0	WB
+S	161	1	STL_ALU
+L	161	2	DEP_SCOREBOARD:SP_INT (r135:uid156:seq161:SP_INT)
+R	159	154	0
+C	1
+E	160	0	IS
+S	160	0	OC
+L	160	2	Operand Collector ready
+C	1
+E	160	0	OC
+S	160	0	X_ALU
+L	160	2	unit=X_ALU acc=0
+W	160	81	0
+W	160	159	0
+C	6
+I	162	163	0
+L	162	0	[W00 01/32 d[2..18]] 0x240 setp.lt.f32 %p9, %f23, %f43
+L	162	1	pc=0x240 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r10 in=r44,r64\nsrc=hpwl_harness.sm_70.ptx:138\nptx=setp.lt.f32 %p9, %f23, %f43\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	163	164	0
+L	163	0	[W00 01/32 d[2..18]] 0x248 selp.f32 %f24, %f23, %f43, %p9
+L	163	1	pc=0x248 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r45 in=r44,r64,r10\nsrc=hpwl_harness.sm_70.ptx:139\nptx=selp.f32 %f24, %f23, %f43, %p9\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	160	0	X_ALU
+E	160	3	LANES_1_TAIL
+E	161	0	SCH
+E	161	1	STL_ALU
+S	160	0	WB
+L	160	2	Completed / Writeback
+S	161	0	IS
+L	161	2	Issued to MEM
+S	161	3	LANES_1_TAIL
+L	161	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	162	0	D
+S	163	0	D
+C	1
+E	160	0	WB
+E	162	0	D
+E	163	0	D
+S	162	0	SCH
+L	162	2	In ibuffer / scheduler wait
+S	162	1	STL_GMEM
+L	162	2	DEP_SCOREBOARD:MEM_GLOBAL (r44:uid157:seq162:MEM_GLOBAL)
+S	163	0	SCH
+L	163	2	In ibuffer / scheduler wait
+R	160	155	0
+C	1
+E	161	0	IS
+S	161	0	OC
+L	161	2	Operand Collector ready
+C	1
+E	161	0	OC
+S	161	0	X_MEM
+L	161	2	unit=X_MEM acc=1
+W	161	160	0
+C	1
+S	161	2	L1_LATQ
+L	161	2	reqs=1 hit=0 miss=1 hres=0 byp=0 addrs=0xc00000120
+C	20
+E	161	2	L1_LATQ
+S	161	2	DRAM_MISS
+L	161	2	reqs=1 hit=0 miss=1 hres=0 byp=0 addrs=0xc00000120
+C	169
+E	161	0	X_MEM
+E	161	3	LANES_1_TAIL
+E	162	0	SCH
+E	162	1	STL_GMEM
+S	161	0	WB
+L	161	2	Completed / Writeback
+S	162	0	IS
+L	162	2	Issued to INT
+S	162	3	LANES_1_TAIL
+L	162	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+C	1
+E	161	0	WB
+E	161	2	DRAM_MISS
+S	163	1	STL_ALU
+L	163	2	DEP_SCOREBOARD:SP_INT (r10:uid158:seq163:SP_INT)
+R	161	156	0
+C	1
+E	162	0	IS
+S	162	0	OC
+L	162	2	Operand Collector ready
+C	1
+E	162	0	OC
+S	162	0	X_ALU
+L	162	2	unit=X_ALU acc=0
+W	162	149	0
+W	162	161	0
+C	3
+I	164	165	0
+L	164	0	[W00 01/32 d[2..18]] 0x250 setp.gt.f32 %p10, %f23, %f42
+L	164	1	pc=0x250 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r11 in=r44,r63\nsrc=hpwl_harness.sm_70.ptx:141\nptx=setp.gt.f32 %p10, %f23, %f42\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	165	166	0
+L	165	0	[W00 01/32 d[2..18]] 0x258 selp.f32 %f25, %f23, %f42, %p10
+L	165	1	pc=0x258 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r46 in=r44,r63,r11\nsrc=hpwl_harness.sm_70.ptx:142\nptx=selp.f32 %f25, %f23, %f42, %p10\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	162	0	X_ALU
+E	162	3	LANES_1_TAIL
+E	163	0	SCH
+E	163	1	STL_ALU
+S	162	0	WB
+L	162	2	Completed / Writeback
+S	163	0	IS
+L	163	2	Issued to INT
+S	163	3	LANES_1_TAIL
+L	163	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	164	0	D
+S	165	0	D
+C	1
+E	162	0	WB
+E	164	0	D
+E	165	0	D
+S	164	0	IS
+L	164	2	Issued to INT
+S	164	3	LANES_1_TAIL
+L	164	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	165	0	SCH
+L	165	2	In ibuffer / scheduler wait
+R	162	157	0
+C	1
+E	163	0	IS
+S	163	0	OC
+L	163	2	Operand Collector ready
+S	165	1	STL_ALU
+L	165	2	DEP_SCOREBOARD:SP_INT (r11:uid160:seq165:SP_INT)
+C	1
+E	163	0	OC
+E	164	0	IS
+S	163	0	X_ALU
+L	163	2	unit=X_ALU acc=0
+S	164	0	OC
+L	164	2	Operand Collector ready
+W	163	149	0
+W	163	161	0
+W	163	162	0
+C	1
+E	164	0	OC
+S	164	0	X_ALU
+L	164	2	unit=X_ALU acc=0
+W	164	151	0
+W	164	161	0
+C	2
+E	163	0	X_ALU
+E	163	3	LANES_1_TAIL
+S	163	0	WB
+L	163	2	Completed / Writeback
+C	1
+I	166	167	0
+L	166	0	[W00 01/32 d[2..18]] 0x260 ld.global.u32 %r27, [%rd42+-4]
+L	166	1	pc=0x260 op=LD space=GLOBAL sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r92 in=r146\nsrc=hpwl_harness.sm_70.ptx:144\nptx=ld.global.u32 %r27, [%rd42+-4]\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	167	168	0
+L	167	0	[W00 01/32 d[2..18]] 0x268 mul.wide.s32 %rd32, %r27, 4
+L	167	1	pc=0x268 op=INT space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r136 in=r92\nsrc=hpwl_harness.sm_70.ptx:145\nptx=mul.wide.s32 %rd32, %r27, 4\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	163	0	WB
+E	164	0	X_ALU
+E	164	3	LANES_1_TAIL
+E	165	0	SCH
+E	165	1	STL_ALU
+S	164	0	WB
+L	164	2	Completed / Writeback
+S	165	0	IS
+L	165	2	Issued to INT
+S	165	3	LANES_1_TAIL
+L	165	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	166	0	D
+S	167	0	D
+R	163	158	0
+C	1
+E	164	0	WB
+E	166	0	D
+E	167	0	D
+S	166	0	IS
+L	166	2	Issued to MEM
+S	166	3	LANES_1_TAIL
+L	166	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	167	0	SCH
+L	167	2	In ibuffer / scheduler wait
+R	164	159	0
+C	1
+E	165	0	IS
+S	165	0	OC
+L	165	2	Operand Collector ready
+S	167	1	STL_GMEM
+L	167	2	DEP_SCOREBOARD:MEM_GLOBAL (r92:uid162:seq167:MEM_GLOBAL)
+C	1
+E	165	0	OC
+E	166	0	IS
+S	165	0	X_ALU
+L	165	2	unit=X_ALU acc=0
+S	166	0	OC
+L	166	2	Operand Collector ready
+W	165	151	0
+W	165	161	0
+W	165	164	0
+C	1
+E	166	0	OC
+S	166	0	X_MEM
+L	166	2	unit=X_MEM acc=1
+W	166	152	0
+C	1
+S	166	2	L1_LATQ
+L	166	2	reqs=1 hit=1 miss=0 hres=0 byp=0 addrs=0xc00000320
+C	1
+E	165	0	X_ALU
+E	165	3	LANES_1_TAIL
+S	165	0	WB
+L	165	2	Completed / Writeback
+C	1
+E	165	0	WB
+R	165	160	0
+C	18
+I	168	169	0
+L	168	0	[W00 01/32 d[2..18]] 0x270 add.s64 %rd33, %rd8, %rd32
+L	168	1	pc=0x270 op=INT space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r137 in=r112,r136\nsrc=hpwl_harness.sm_70.ptx:146\nptx=add.s64 %rd33, %rd8, %rd32\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	169	170	0
+L	169	0	[W00 01/32 d[2..18]] 0x278 ld.global.f32 %f26, [%rd33]
+L	169	1	pc=0x278 op=LD space=GLOBAL sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r47 in=r137\nsrc=hpwl_harness.sm_70.ptx:147\nptx=ld.global.f32 %f26, [%rd33]\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	166	0	X_MEM
+E	166	2	L1_LATQ
+E	166	3	LANES_1_TAIL
+E	167	0	SCH
+E	167	1	STL_GMEM
+S	166	0	WB
+L	166	2	Completed / Writeback
+S	166	2	L1_HIT
+L	166	2	reqs=1 hit=1 miss=0 hres=0 byp=0 addrs=0xc00000320
+S	167	0	IS
+L	167	2	Issued to INT
+S	167	3	LANES_1_TAIL
+L	167	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	168	0	D
+S	169	0	D
+C	1
+E	166	0	WB
+E	166	2	L1_HIT
+E	168	0	D
+E	169	0	D
+S	168	0	SCH
+L	168	2	In ibuffer / scheduler wait
+S	168	1	STL_ALU
+L	168	2	DEP_SCOREBOARD:SP_INT (r136:uid163:seq168:SP_INT)
+S	169	0	SCH
+L	169	2	In ibuffer / scheduler wait
+R	166	161	0
+C	1
+E	167	0	IS
+S	167	0	OC
+L	167	2	Operand Collector ready
+C	1
+E	167	0	OC
+S	167	0	X_ALU
+L	167	2	unit=X_ALU acc=0
+W	167	166	0
+C	6
+E	167	0	X_ALU
+E	167	3	LANES_1_TAIL
+E	168	0	SCH
+E	168	1	STL_ALU
+S	167	0	WB
+L	167	2	Completed / Writeback
+S	168	0	IS
+L	168	2	Issued to INT
+S	168	3	LANES_1_TAIL
+L	168	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+C	1
+E	167	0	WB
+S	169	1	STL_ALU
+L	169	2	DEP_SCOREBOARD:SP_INT (r137:uid164:seq169:SP_INT)
+R	167	162	0
+C	1
+E	168	0	IS
+S	168	0	OC
+L	168	2	Operand Collector ready
+C	1
+E	168	0	OC
+S	168	0	X_ALU
+L	168	2	unit=X_ALU acc=0
+W	168	81	0
+W	168	167	0
+C	6
+I	170	171	0
+L	170	0	[W00 01/32 d[2..18]] 0x280 setp.lt.f32 %p11, %f26, %f24
+L	170	1	pc=0x280 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r12 in=r47,r45\nsrc=hpwl_harness.sm_70.ptx:149\nptx=setp.lt.f32 %p11, %f26, %f24\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	171	172	0
+L	171	0	[W00 01/32 d[2..18]] 0x288 selp.f32 %f27, %f26, %f24, %p11
+L	171	1	pc=0x288 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r48 in=r47,r45,r12\nsrc=hpwl_harness.sm_70.ptx:150\nptx=selp.f32 %f27, %f26, %f24, %p11\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	168	0	X_ALU
+E	168	3	LANES_1_TAIL
+E	169	0	SCH
+E	169	1	STL_ALU
+S	168	0	WB
+L	168	2	Completed / Writeback
+S	169	0	IS
+L	169	2	Issued to MEM
+S	169	3	LANES_1_TAIL
+L	169	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	170	0	D
+S	171	0	D
+C	1
+E	168	0	WB
+E	170	0	D
+E	171	0	D
+S	170	0	SCH
+L	170	2	In ibuffer / scheduler wait
+S	170	1	STL_GMEM
+L	170	2	DEP_SCOREBOARD:MEM_GLOBAL (r47:uid165:seq170:MEM_GLOBAL)
+S	171	0	SCH
+L	171	2	In ibuffer / scheduler wait
+R	168	163	0
+C	1
+E	169	0	IS
+S	169	0	OC
+L	169	2	Operand Collector ready
+C	1
+E	169	0	OC
+S	169	0	X_MEM
+L	169	2	unit=X_MEM acc=1
+W	169	168	0
+C	1
+S	169	2	L1_LATQ
+L	169	2	reqs=1 hit=1 miss=0 hres=0 byp=0 addrs=0xc00000120
+C	20
+E	169	0	X_MEM
+E	169	2	L1_LATQ
+E	169	3	LANES_1_TAIL
+E	170	0	SCH
+E	170	1	STL_GMEM
+S	169	0	WB
+L	169	2	Completed / Writeback
+S	169	2	L1_HIT
+L	169	2	reqs=1 hit=1 miss=0 hres=0 byp=0 addrs=0xc00000120
+S	170	0	IS
+L	170	2	Issued to INT
+S	170	3	LANES_1_TAIL
+L	170	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+C	1
+E	169	0	WB
+E	169	2	L1_HIT
+S	171	1	STL_ALU
+L	171	2	DEP_SCOREBOARD:SP_INT (r12:uid166:seq171:SP_INT)
+R	169	164	0
+C	1
+E	170	0	IS
+S	170	0	OC
+L	170	2	Operand Collector ready
+C	1
+E	170	0	OC
+S	170	0	X_ALU
+L	170	2	unit=X_ALU acc=0
+W	170	163	0
+W	170	169	0
+C	3
+I	172	173	0
+L	172	0	[W00 01/32 d[2..18]] 0x290 setp.gt.f32 %p12, %f26, %f25
+L	172	1	pc=0x290 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r13 in=r47,r46\nsrc=hpwl_harness.sm_70.ptx:152\nptx=setp.gt.f32 %p12, %f26, %f25\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	173	174	0
+L	173	0	[W00 01/32 d[2..18]] 0x298 selp.f32 %f28, %f26, %f25, %p12
+L	173	1	pc=0x298 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r49 in=r47,r46,r13\nsrc=hpwl_harness.sm_70.ptx:153\nptx=selp.f32 %f28, %f26, %f25, %p12\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	170	0	X_ALU
+E	170	3	LANES_1_TAIL
+E	171	0	SCH
+E	171	1	STL_ALU
+S	170	0	WB
+L	170	2	Completed / Writeback
+S	171	0	IS
+L	171	2	Issued to INT
+S	171	3	LANES_1_TAIL
+L	171	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	172	0	D
+S	173	0	D
+C	1
+E	170	0	WB
+E	172	0	D
+E	173	0	D
+S	172	0	IS
+L	172	2	Issued to INT
+S	172	3	LANES_1_TAIL
+L	172	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	173	0	SCH
+L	173	2	In ibuffer / scheduler wait
+R	170	165	0
+C	1
+E	171	0	IS
+S	171	0	OC
+L	171	2	Operand Collector ready
+S	173	1	STL_ALU
+L	173	2	DEP_SCOREBOARD:SP_INT (r13:uid168:seq173:SP_INT)
+C	1
+E	171	0	OC
+E	172	0	IS
+S	171	0	X_ALU
+L	171	2	unit=X_ALU acc=0
+S	172	0	OC
+L	172	2	Operand Collector ready
+W	171	163	0
+W	171	169	0
+W	171	170	0
+C	1
+E	172	0	OC
+S	172	0	X_ALU
+L	172	2	unit=X_ALU acc=0
+W	172	165	0
+W	172	169	0
+C	2
+E	171	0	X_ALU
+E	171	3	LANES_1_TAIL
+S	171	0	WB
+L	171	2	Completed / Writeback
+C	1
+I	174	175	0
+L	174	0	[W00 01/32 d[2..18]] 0x2a0 ld.global.u32 %r28, [%rd42]
+L	174	1	pc=0x2a0 op=LD space=GLOBAL sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r93 in=r146\nsrc=hpwl_harness.sm_70.ptx:155\nptx=ld.global.u32 %r28, [%rd42]\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	175	176	0
+L	175	0	[W00 01/32 d[2..18]] 0x2a8 mul.wide.s32 %rd34, %r28, 4
+L	175	1	pc=0x2a8 op=INT space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r138 in=r93\nsrc=hpwl_harness.sm_70.ptx:156\nptx=mul.wide.s32 %rd34, %r28, 4\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	171	0	WB
+E	172	0	X_ALU
+E	172	3	LANES_1_TAIL
+E	173	0	SCH
+E	173	1	STL_ALU
+S	172	0	WB
+L	172	2	Completed / Writeback
+S	173	0	IS
+L	173	2	Issued to INT
+S	173	3	LANES_1_TAIL
+L	173	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	174	0	D
+S	175	0	D
+R	171	166	0
+C	1
+E	172	0	WB
+E	174	0	D
+E	175	0	D
+S	174	0	IS
+L	174	2	Issued to MEM
+S	174	3	LANES_1_TAIL
+L	174	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	175	0	SCH
+L	175	2	In ibuffer / scheduler wait
+R	172	167	0
+C	1
+E	173	0	IS
+S	173	0	OC
+L	173	2	Operand Collector ready
+S	175	1	STL_GMEM
+L	175	2	DEP_SCOREBOARD:MEM_GLOBAL (r93:uid170:seq175:MEM_GLOBAL)
+C	1
+E	173	0	OC
+E	174	0	IS
+S	173	0	X_ALU
+L	173	2	unit=X_ALU acc=0
+S	174	0	OC
+L	174	2	Operand Collector ready
+W	173	165	0
+W	173	169	0
+W	173	172	0
+C	1
+E	174	0	OC
+S	174	0	X_MEM
+L	174	2	unit=X_MEM acc=1
+W	174	152	0
+C	1
+S	174	2	L1_LATQ
+L	174	2	reqs=1 hit=1 miss=0 hres=0 byp=0 addrs=0xc00000320
+C	1
+E	173	0	X_ALU
+E	173	3	LANES_1_TAIL
+S	173	0	WB
+L	173	2	Completed / Writeback
+C	1
+E	173	0	WB
+R	173	168	0
+C	18
+I	176	177	0
+L	176	0	[W00 01/32 d[2..18]] 0x2b0 add.s64 %rd35, %rd8, %rd34
+L	176	1	pc=0x2b0 op=INT space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r139 in=r112,r138\nsrc=hpwl_harness.sm_70.ptx:157\nptx=add.s64 %rd35, %rd8, %rd34\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	177	178	0
+L	177	0	[W00 01/32 d[2..18]] 0x2b8 ld.global.f32 %f29, [%rd35]
+L	177	1	pc=0x2b8 op=LD space=GLOBAL sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r50 in=r139\nsrc=hpwl_harness.sm_70.ptx:158\nptx=ld.global.f32 %f29, [%rd35]\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	174	0	X_MEM
+E	174	2	L1_LATQ
+E	174	3	LANES_1_TAIL
+E	175	0	SCH
+E	175	1	STL_GMEM
+S	174	0	WB
+L	174	2	Completed / Writeback
+S	174	2	L1_HIT
+L	174	2	reqs=1 hit=1 miss=0 hres=0 byp=0 addrs=0xc00000320
+S	175	0	IS
+L	175	2	Issued to INT
+S	175	3	LANES_1_TAIL
+L	175	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	176	0	D
+S	177	0	D
+C	1
+E	174	0	WB
+E	174	2	L1_HIT
+E	176	0	D
+E	177	0	D
+S	176	0	SCH
+L	176	2	In ibuffer / scheduler wait
+S	176	1	STL_ALU
+L	176	2	DEP_SCOREBOARD:SP_INT (r138:uid171:seq176:SP_INT)
+S	177	0	SCH
+L	177	2	In ibuffer / scheduler wait
+R	174	169	0
+C	1
+E	175	0	IS
+S	175	0	OC
+L	175	2	Operand Collector ready
+C	1
+E	175	0	OC
+S	175	0	X_ALU
+L	175	2	unit=X_ALU acc=0
+W	175	174	0
+C	6
+E	175	0	X_ALU
+E	175	3	LANES_1_TAIL
+E	176	0	SCH
+E	176	1	STL_ALU
+S	175	0	WB
+L	175	2	Completed / Writeback
+S	176	0	IS
+L	176	2	Issued to INT
+S	176	3	LANES_1_TAIL
+L	176	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+C	1
+E	175	0	WB
+S	177	1	STL_ALU
+L	177	2	DEP_SCOREBOARD:SP_INT (r139:uid172:seq177:SP_INT)
+R	175	170	0
+C	1
+E	176	0	IS
+S	176	0	OC
+L	176	2	Operand Collector ready
+C	1
+E	176	0	OC
+S	176	0	X_ALU
+L	176	2	unit=X_ALU acc=0
+W	176	81	0
+W	176	175	0
+C	6
+I	178	179	0
+L	178	0	[W00 01/32 d[2..18]] 0x2c0 setp.lt.f32 %p13, %f29, %f27
+L	178	1	pc=0x2c0 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r14 in=r50,r48\nsrc=hpwl_harness.sm_70.ptx:160\nptx=setp.lt.f32 %p13, %f29, %f27\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	179	180	0
+L	179	0	[W00 01/32 d[2..18]] 0x2c8 selp.f32 %f30, %f29, %f27, %p13
+L	179	1	pc=0x2c8 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r51 in=r50,r48,r14\nsrc=hpwl_harness.sm_70.ptx:161\nptx=selp.f32 %f30, %f29, %f27, %p13\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	176	0	X_ALU
+E	176	3	LANES_1_TAIL
+E	177	0	SCH
+E	177	1	STL_ALU
+S	176	0	WB
+L	176	2	Completed / Writeback
+S	177	0	IS
+L	177	2	Issued to MEM
+S	177	3	LANES_1_TAIL
+L	177	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	178	0	D
+S	179	0	D
+C	1
+E	176	0	WB
+E	178	0	D
+E	179	0	D
+S	178	0	SCH
+L	178	2	In ibuffer / scheduler wait
+S	178	1	STL_GMEM
+L	178	2	DEP_SCOREBOARD:MEM_GLOBAL (r50:uid173:seq178:MEM_GLOBAL)
+S	179	0	SCH
+L	179	2	In ibuffer / scheduler wait
+R	176	171	0
+C	1
+E	177	0	IS
+S	177	0	OC
+L	177	2	Operand Collector ready
+C	1
+E	177	0	OC
+S	177	0	X_MEM
+L	177	2	unit=X_MEM acc=1
+W	177	176	0
+C	1
+S	177	2	L1_LATQ
+L	177	2	reqs=1 hit=1 miss=0 hres=0 byp=0 addrs=0xc00000120
+C	20
+E	177	0	X_MEM
+E	177	2	L1_LATQ
+E	177	3	LANES_1_TAIL
+E	178	0	SCH
+E	178	1	STL_GMEM
+S	177	0	WB
+L	177	2	Completed / Writeback
+S	177	2	L1_HIT
+L	177	2	reqs=1 hit=1 miss=0 hres=0 byp=0 addrs=0xc00000120
+S	178	0	IS
+L	178	2	Issued to INT
+S	178	3	LANES_1_TAIL
+L	178	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+C	1
+E	177	0	WB
+E	177	2	L1_HIT
+S	179	1	STL_ALU
+L	179	2	DEP_SCOREBOARD:SP_INT (r14:uid174:seq179:SP_INT)
+R	177	172	0
+C	1
+E	178	0	IS
+S	178	0	OC
+L	178	2	Operand Collector ready
+C	1
+E	178	0	OC
+S	178	0	X_ALU
+L	178	2	unit=X_ALU acc=0
+W	178	171	0
+W	178	177	0
+C	3
+I	180	181	0
+L	180	0	[W00 01/32 d[2..18]] 0x2d0 setp.gt.f32 %p14, %f29, %f28
+L	180	1	pc=0x2d0 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r15 in=r50,r49\nsrc=hpwl_harness.sm_70.ptx:163\nptx=setp.gt.f32 %p14, %f29, %f28\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	181	182	0
+L	181	0	[W00 01/32 d[2..18]] 0x2d8 selp.f32 %f31, %f29, %f28, %p14
+L	181	1	pc=0x2d8 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r52 in=r50,r49,r15\nsrc=hpwl_harness.sm_70.ptx:164\nptx=selp.f32 %f31, %f29, %f28, %p14\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	178	0	X_ALU
+E	178	3	LANES_1_TAIL
+E	179	0	SCH
+E	179	1	STL_ALU
+S	178	0	WB
+L	178	2	Completed / Writeback
+S	179	0	IS
+L	179	2	Issued to INT
+S	179	3	LANES_1_TAIL
+L	179	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	180	0	D
+S	181	0	D
+C	1
+E	178	0	WB
+E	180	0	D
+E	181	0	D
+S	180	0	IS
+L	180	2	Issued to INT
+S	180	3	LANES_1_TAIL
+L	180	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	181	0	SCH
+L	181	2	In ibuffer / scheduler wait
+R	178	173	0
+C	1
+E	179	0	IS
+S	179	0	OC
+L	179	2	Operand Collector ready
+S	181	1	STL_ALU
+L	181	2	DEP_SCOREBOARD:SP_INT (r15:uid176:seq181:SP_INT)
+C	1
+E	179	0	OC
+E	180	0	IS
+S	179	0	X_ALU
+L	179	2	unit=X_ALU acc=0
+S	180	0	OC
+L	180	2	Operand Collector ready
+W	179	171	0
+W	179	177	0
+W	179	178	0
+C	1
+E	180	0	OC
+S	180	0	X_ALU
+L	180	2	unit=X_ALU acc=0
+W	180	173	0
+W	180	177	0
+C	2
+E	179	0	X_ALU
+E	179	3	LANES_1_TAIL
+S	179	0	WB
+L	179	2	Completed / Writeback
+C	1
+I	182	183	0
+L	182	0	[W00 01/32 d[2..18]] 0x2e0 ld.global.u32 %r29, [%rd42+4]
+L	182	1	pc=0x2e0 op=LD space=GLOBAL sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r94 in=r146\nsrc=hpwl_harness.sm_70.ptx:166\nptx=ld.global.u32 %r29, [%rd42+4]\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	183	184	0
+L	183	0	[W00 01/32 d[2..18]] 0x2e8 mul.wide.s32 %rd36, %r29, 4
+L	183	1	pc=0x2e8 op=INT space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r140 in=r94\nsrc=hpwl_harness.sm_70.ptx:167\nptx=mul.wide.s32 %rd36, %r29, 4\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	179	0	WB
+E	180	0	X_ALU
+E	180	3	LANES_1_TAIL
+E	181	0	SCH
+E	181	1	STL_ALU
+S	180	0	WB
+L	180	2	Completed / Writeback
+S	181	0	IS
+L	181	2	Issued to INT
+S	181	3	LANES_1_TAIL
+L	181	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	182	0	D
+S	183	0	D
+R	179	174	0
+C	1
+E	180	0	WB
+E	182	0	D
+E	183	0	D
+S	182	0	IS
+L	182	2	Issued to MEM
+S	182	3	LANES_1_TAIL
+L	182	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	183	0	SCH
+L	183	2	In ibuffer / scheduler wait
+R	180	175	0
+C	1
+E	181	0	IS
+S	181	0	OC
+L	181	2	Operand Collector ready
+S	183	1	STL_GMEM
+L	183	2	DEP_SCOREBOARD:MEM_GLOBAL (r94:uid178:seq183:MEM_GLOBAL)
+C	1
+E	181	0	OC
+E	182	0	IS
+S	181	0	X_ALU
+L	181	2	unit=X_ALU acc=0
+S	182	0	OC
+L	182	2	Operand Collector ready
+W	181	173	0
+W	181	177	0
+W	181	180	0
+C	1
+E	182	0	OC
+S	182	0	X_MEM
+L	182	2	unit=X_MEM acc=1
+W	182	152	0
+C	1
+S	182	2	L1_LATQ
+L	182	2	reqs=1 hit=1 miss=0 hres=0 byp=0 addrs=0xc00000320
+C	1
+E	181	0	X_ALU
+E	181	3	LANES_1_TAIL
+S	181	0	WB
+L	181	2	Completed / Writeback
+C	1
+E	181	0	WB
+R	181	176	0
+C	18
+I	184	185	0
+L	184	0	[W00 01/32 d[2..18]] 0x2f0 add.s64 %rd37, %rd8, %rd36
+L	184	1	pc=0x2f0 op=INT space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r141 in=r112,r140\nsrc=hpwl_harness.sm_70.ptx:168\nptx=add.s64 %rd37, %rd8, %rd36\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	185	186	0
+L	185	0	[W00 01/32 d[2..18]] 0x2f8 ld.global.f32 %f32, [%rd37]
+L	185	1	pc=0x2f8 op=LD space=GLOBAL sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r53 in=r141\nsrc=hpwl_harness.sm_70.ptx:169\nptx=ld.global.f32 %f32, [%rd37]\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	182	0	X_MEM
+E	182	2	L1_LATQ
+E	182	3	LANES_1_TAIL
+E	183	0	SCH
+E	183	1	STL_GMEM
+S	182	0	WB
+L	182	2	Completed / Writeback
+S	182	2	L1_HIT
+L	182	2	reqs=1 hit=1 miss=0 hres=0 byp=0 addrs=0xc00000320
+S	183	0	IS
+L	183	2	Issued to INT
+S	183	3	LANES_1_TAIL
+L	183	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	184	0	D
+S	185	0	D
+C	1
+E	182	0	WB
+E	182	2	L1_HIT
+E	184	0	D
+E	185	0	D
+S	184	0	SCH
+L	184	2	In ibuffer / scheduler wait
+S	184	1	STL_ALU
+L	184	2	DEP_SCOREBOARD:SP_INT (r140:uid179:seq184:SP_INT)
+S	185	0	SCH
+L	185	2	In ibuffer / scheduler wait
+R	182	177	0
+C	1
+E	183	0	IS
+S	183	0	OC
+L	183	2	Operand Collector ready
+C	1
+E	183	0	OC
+S	183	0	X_ALU
+L	183	2	unit=X_ALU acc=0
+W	183	182	0
+C	6
+E	183	0	X_ALU
+E	183	3	LANES_1_TAIL
+E	184	0	SCH
+E	184	1	STL_ALU
+S	183	0	WB
+L	183	2	Completed / Writeback
+S	184	0	IS
+L	184	2	Issued to INT
+S	184	3	LANES_1_TAIL
+L	184	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+C	1
+E	183	0	WB
+S	185	1	STL_ALU
+L	185	2	DEP_SCOREBOARD:SP_INT (r141:uid180:seq185:SP_INT)
+R	183	178	0
+C	1
+E	184	0	IS
+S	184	0	OC
+L	184	2	Operand Collector ready
+C	1
+E	184	0	OC
+S	184	0	X_ALU
+L	184	2	unit=X_ALU acc=0
+W	184	81	0
+W	184	183	0
+C	6
+I	186	187	0
+L	186	0	[W00 01/32 d[2..18]] 0x300 setp.lt.f32 %p15, %f32, %f30
+L	186	1	pc=0x300 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r16 in=r53,r51\nsrc=hpwl_harness.sm_70.ptx:171\nptx=setp.lt.f32 %p15, %f32, %f30\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	187	188	0
+L	187	0	[W00 01/32 d[2..18]] 0x308 selp.f32 %f43, %f32, %f30, %p15
+L	187	1	pc=0x308 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r64 in=r53,r51,r16\nsrc=hpwl_harness.sm_70.ptx:172\nptx=selp.f32 %f43, %f32, %f30, %p15\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	184	0	X_ALU
+E	184	3	LANES_1_TAIL
+E	185	0	SCH
+E	185	1	STL_ALU
+S	184	0	WB
+L	184	2	Completed / Writeback
+S	185	0	IS
+L	185	2	Issued to MEM
+S	185	3	LANES_1_TAIL
+L	185	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	186	0	D
+S	187	0	D
+C	1
+E	184	0	WB
+E	186	0	D
+E	187	0	D
+S	186	0	SCH
+L	186	2	In ibuffer / scheduler wait
+S	186	1	STL_GMEM
+L	186	2	DEP_SCOREBOARD:MEM_GLOBAL (r53:uid181:seq186:MEM_GLOBAL)
+S	187	0	SCH
+L	187	2	In ibuffer / scheduler wait
+R	184	179	0
+C	1
+E	185	0	IS
+S	185	0	OC
+L	185	2	Operand Collector ready
+C	1
+E	185	0	OC
+S	185	0	X_MEM
+L	185	2	unit=X_MEM acc=1
+W	185	184	0
+C	1
+S	185	2	L1_LATQ
+L	185	2	reqs=1 hit=1 miss=0 hres=0 byp=0 addrs=0xc00000120
+C	20
+E	185	0	X_MEM
+E	185	2	L1_LATQ
+E	185	3	LANES_1_TAIL
+E	186	0	SCH
+E	186	1	STL_GMEM
+S	185	0	WB
+L	185	2	Completed / Writeback
+S	185	2	L1_HIT
+L	185	2	reqs=1 hit=1 miss=0 hres=0 byp=0 addrs=0xc00000120
+S	186	0	IS
+L	186	2	Issued to INT
+S	186	3	LANES_1_TAIL
+L	186	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+C	1
+E	185	0	WB
+E	185	2	L1_HIT
+S	187	1	STL_ALU
+L	187	2	DEP_SCOREBOARD:SP_INT (r16:uid182:seq187:SP_INT)
+R	185	180	0
+C	1
+E	186	0	IS
+S	186	0	OC
+L	186	2	Operand Collector ready
+C	1
+E	186	0	OC
+S	186	0	X_ALU
+L	186	2	unit=X_ALU acc=0
+W	186	179	0
+W	186	185	0
+C	3
+I	188	189	0
+L	188	0	[W00 01/32 d[2..18]] 0x310 setp.gt.f32 %p16, %f32, %f31
+L	188	1	pc=0x310 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r17 in=r53,r52\nsrc=hpwl_harness.sm_70.ptx:174\nptx=setp.gt.f32 %p16, %f32, %f31\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	189	190	0
+L	189	0	[W00 01/32 d[2..18]] 0x318 selp.f32 %f42, %f32, %f31, %p16
+L	189	1	pc=0x318 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r63 in=r53,r52,r17\nsrc=hpwl_harness.sm_70.ptx:175\nptx=selp.f32 %f42, %f32, %f31, %p16\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	186	0	X_ALU
+E	186	3	LANES_1_TAIL
+E	187	0	SCH
+E	187	1	STL_ALU
+S	186	0	WB
+L	186	2	Completed / Writeback
+S	187	0	IS
+L	187	2	Issued to INT
+S	187	3	LANES_1_TAIL
+L	187	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	188	0	D
+S	189	0	D
+C	1
+E	186	0	WB
+E	188	0	D
+E	189	0	D
+S	188	0	IS
+L	188	2	Issued to INT
+S	188	3	LANES_1_TAIL
+L	188	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	189	0	SCH
+L	189	2	In ibuffer / scheduler wait
+R	186	181	0
+C	1
+E	187	0	IS
+S	187	0	OC
+L	187	2	Operand Collector ready
+S	189	1	STL_ALU
+L	189	2	DEP_SCOREBOARD:SP_INT (r17:uid184:seq189:SP_INT)
+C	1
+E	187	0	OC
+E	188	0	IS
+S	187	0	X_ALU
+L	187	2	unit=X_ALU acc=0
+S	188	0	OC
+L	188	2	Operand Collector ready
+W	187	179	0
+W	187	185	0
+W	187	186	0
+C	1
+E	188	0	OC
+S	188	0	X_ALU
+L	188	2	unit=X_ALU acc=0
+W	188	181	0
+W	188	185	0
+C	2
+E	187	0	X_ALU
+E	187	3	LANES_1_TAIL
+S	187	0	WB
+L	187	2	Completed / Writeback
+C	1
+I	190	191	0
+L	190	0	[W00 01/32 d[2..18]] 0x320 add.s64 %rd42, %rd42, 16
+L	190	1	pc=0x320 op=INT space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r146 in=r146\nsrc=hpwl_harness.sm_70.ptx:177\nptx=add.s64 %rd42, %rd42, 16\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	191	192	0
+L	191	0	[W00 01/32 d[2..18]] 0x328 add.s32 %r37, %r37, 4
+L	191	1	pc=0x328 op=INT space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r102 in=r102\nsrc=hpwl_harness.sm_70.ptx:179\nptx=add.s32 %r37, %r37, 4\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	187	0	WB
+E	188	0	X_ALU
+E	188	3	LANES_1_TAIL
+E	189	0	SCH
+E	189	1	STL_ALU
+S	188	0	WB
+L	188	2	Completed / Writeback
+S	189	0	IS
+L	189	2	Issued to INT
+S	189	3	LANES_1_TAIL
+L	189	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	190	0	D
+S	191	0	D
+R	187	182	0
+C	1
+E	188	0	WB
+E	190	0	D
+E	191	0	D
+S	190	0	IS
+L	190	2	Issued to INT
+S	190	3	LANES_1_TAIL
+L	190	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	191	0	SCH
+L	191	2	In ibuffer / scheduler wait
+R	188	183	0
+C	1
+I	192	193	0
+L	192	0	[W00 01/32 d[2..18]] 0x330 setp.lt.s32 %p17, %r37, %r2
+L	192	1	pc=0x330 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r18 in=r102,r67\nsrc=hpwl_harness.sm_70.ptx:181\nptx=setp.lt.s32 %p17, %r37, %r2\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	193	194	0
+L	193	0	[W00 01/32 d[2..18]] 0x338 @%p17 bra $L__BB0_8
+L	193	1	pc=0x338 op=BRANCH space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=- in=r18\nsrc=hpwl_harness.sm_70.ptx:182\nptx=@%p17 bra $L__BB0_8\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	189	0	IS
+E	191	0	SCH
+S	189	0	OC
+L	189	2	Operand Collector ready
+S	191	0	IS
+L	191	2	Issued to INT
+S	191	3	LANES_1_TAIL
+L	191	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	192	0	D
+S	193	0	D
+C	1
+E	189	0	OC
+E	190	0	IS
+E	192	0	D
+E	193	0	D
+S	189	0	X_ALU
+L	189	2	unit=X_ALU acc=0
+S	190	0	OC
+L	190	2	Operand Collector ready
+S	192	0	SCH
+L	192	2	In ibuffer / scheduler wait
+S	192	1	STL_ALU
+L	192	2	DEP_SCOREBOARD:SP_INT (r102:uid187:seq192:SP_INT)
+S	193	0	SCH
+L	193	2	In ibuffer / scheduler wait
+W	189	181	0
+W	189	185	0
+W	189	188	0
+C	1
+E	190	0	OC
+E	191	0	IS
+S	190	0	X_ALU
+L	190	2	unit=X_ALU acc=0
+S	191	0	OC
+L	191	2	Operand Collector ready
+W	190	152	0
+C	2
+E	189	0	X_ALU
+E	189	3	LANES_1_TAIL
+E	191	0	OC
+S	189	0	WB
+L	189	2	Completed / Writeback
+S	191	0	X_ALU
+L	191	2	unit=X_ALU acc=0
+W	191	153	0
+C	1
+E	189	0	WB
+R	189	184	0
+C	3
+E	190	0	X_ALU
+E	190	3	LANES_1_TAIL
+S	190	0	WB
+L	190	2	Completed / Writeback
+C	1
+E	190	0	WB
+R	190	185	0
+C	1
+E	191	0	X_ALU
+E	191	3	LANES_1_TAIL
+E	192	0	SCH
+E	192	1	STL_ALU
+S	191	0	WB
+L	191	2	Completed / Writeback
+S	192	0	IS
+L	192	2	Issued to INT
+S	192	3	LANES_1_TAIL
+L	192	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+C	1
+E	191	0	WB
+S	193	1	STL_ALU
+L	193	2	DEP_SCOREBOARD:SP_INT (r18:uid188:seq193:SP_INT)
+R	191	186	0
+C	1
+E	192	0	IS
+S	192	0	OC
+L	192	2	Operand Collector ready
+C	1
+E	192	0	OC
+S	192	0	X_ALU
+L	192	2	unit=X_ALU acc=0
+W	192	24	0
+W	192	191	0
+C	3
+I	194	195	0
+L	194	0	[W00 32/32 d[2..18]] 0x340 sub.f32 %f33, %f42, %f43
+L	194	1	pc=0x340 op=SP space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r54 in=r63,r64\nsrc=hpwl_harness.sm_70.ptx:186\nptx=sub.f32 %f33, %f42, %f43\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	195	196	0
+L	195	0	[W00 32/32 d[2..18]] 0x348 st.global.f32 [%rd2], %f33
+L	195	1	pc=0x348 op=ST space=GLOBAL sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=- in=r54,r106\nsrc=hpwl_harness.sm_70.ptx:187\nptx=st.global.f32 [%rd2], %f33\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	192	0	X_ALU
+E	192	3	LANES_1_TAIL
+E	193	0	SCH
+E	193	1	STL_ALU
+S	192	0	WB
+L	192	2	Completed / Writeback
+S	193	0	IS
+L	193	2	Issued to INT
+S	193	3	LANES_1_TAIL
+L	193	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	194	0	D
+L	194	2	Flushed: FLUSH
+S	195	0	D
+L	195	2	Flushed: FLUSH
+C	1
+I	196	197	0
+L	196	0	[W00 01/32 d[2..18]] 0x220 ld.global.u32 %r26, [%rd42+-8]
+L	196	1	pc=0x220 op=LD space=GLOBAL sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r91 in=r146\nsrc=hpwl_harness.sm_70.ptx:133\nptx=ld.global.u32 %r26, [%rd42+-8]\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	197	198	0
+L	197	0	[W00 01/32 d[2..18]] 0x228 mul.wide.s32 %rd30, %r26, 4
+L	197	1	pc=0x228 op=INT space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r134 in=r91\nsrc=hpwl_harness.sm_70.ptx:134\nptx=mul.wide.s32 %rd30, %r26, 4\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	192	0	WB
+E	193	0	IS
+E	194	0	D
+E	195	0	D
+S	193	0	OC
+L	193	2	Operand Collector ready
+S	196	0	D
+S	197	0	D
+R	192	187	0
+R	194	0	1
+R	195	0	1
+C	1
+E	193	0	OC
+E	196	0	D
+E	197	0	D
+S	193	0	X_ALU
+L	193	2	unit=X_ALU acc=0
+S	196	0	IS
+L	196	2	Issued to MEM
+S	196	3	LANES_1_TAIL
+L	196	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	197	0	SCH
+L	197	2	In ibuffer / scheduler wait
+W	193	192	0
+C	1
+S	197	1	STL_GMEM
+L	197	2	DEP_SCOREBOARD:MEM_GLOBAL (r91:uid190:seq197:MEM_GLOBAL)
+C	1
+E	196	0	IS
+S	196	0	OC
+L	196	2	Operand Collector ready
+C	1
+E	193	0	X_ALU
+E	193	3	LANES_1_TAIL
+E	196	0	OC
+S	193	0	WB
+L	193	2	Completed / Writeback
+S	196	0	X_MEM
+L	196	2	unit=X_MEM acc=1
+W	196	190	0
+C	1
+E	193	0	WB
+S	196	2	L1_LATQ
+L	196	2	reqs=1 hit=1 miss=0 hres=0 byp=0 addrs=0xc00000320
+R	193	188	0
+C	20
+I	198	199	0
+L	198	0	[W00 01/32 d[2..18]] 0x230 add.s64 %rd31, %rd8, %rd30
+L	198	1	pc=0x230 op=INT space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r135 in=r112,r134\nsrc=hpwl_harness.sm_70.ptx:135\nptx=add.s64 %rd31, %rd8, %rd30\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	199	200	0
+L	199	0	[W00 01/32 d[2..18]] 0x238 ld.global.f32 %f23, [%rd31]
+L	199	1	pc=0x238 op=LD space=GLOBAL sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r44 in=r135\nsrc=hpwl_harness.sm_70.ptx:136\nptx=ld.global.f32 %f23, [%rd31]\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	196	0	X_MEM
+E	196	2	L1_LATQ
+E	196	3	LANES_1_TAIL
+E	197	0	SCH
+E	197	1	STL_GMEM
+S	196	0	WB
+L	196	2	Completed / Writeback
+S	196	2	L1_HIT
+L	196	2	reqs=1 hit=1 miss=0 hres=0 byp=0 addrs=0xc00000320
+S	197	0	IS
+L	197	2	Issued to INT
+S	197	3	LANES_1_TAIL
+L	197	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	198	0	D
+S	199	0	D
+C	1
+E	196	0	WB
+E	196	2	L1_HIT
+E	198	0	D
+E	199	0	D
+S	198	0	SCH
+L	198	2	In ibuffer / scheduler wait
+S	198	1	STL_ALU
+L	198	2	DEP_SCOREBOARD:SP_INT (r134:uid191:seq198:SP_INT)
+S	199	0	SCH
+L	199	2	In ibuffer / scheduler wait
+R	196	189	0
+C	1
+E	197	0	IS
+S	197	0	OC
+L	197	2	Operand Collector ready
+C	1
+E	197	0	OC
+S	197	0	X_ALU
+L	197	2	unit=X_ALU acc=0
+W	197	196	0
+C	6
+E	197	0	X_ALU
+E	197	3	LANES_1_TAIL
+E	198	0	SCH
+E	198	1	STL_ALU
+S	197	0	WB
+L	197	2	Completed / Writeback
+S	198	0	IS
+L	198	2	Issued to INT
+S	198	3	LANES_1_TAIL
+L	198	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+C	1
+E	197	0	WB
+S	199	1	STL_ALU
+L	199	2	DEP_SCOREBOARD:SP_INT (r135:uid192:seq199:SP_INT)
+R	197	190	0
+C	1
+E	198	0	IS
+S	198	0	OC
+L	198	2	Operand Collector ready
+C	1
+E	198	0	OC
+S	198	0	X_ALU
+L	198	2	unit=X_ALU acc=0
+W	198	81	0
+W	198	197	0
+C	6
+I	200	201	0
+L	200	0	[W00 01/32 d[2..18]] 0x240 setp.lt.f32 %p9, %f23, %f43
+L	200	1	pc=0x240 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r10 in=r44,r64\nsrc=hpwl_harness.sm_70.ptx:138\nptx=setp.lt.f32 %p9, %f23, %f43\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	201	202	0
+L	201	0	[W00 01/32 d[2..18]] 0x248 selp.f32 %f24, %f23, %f43, %p9
+L	201	1	pc=0x248 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r45 in=r44,r64,r10\nsrc=hpwl_harness.sm_70.ptx:139\nptx=selp.f32 %f24, %f23, %f43, %p9\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	198	0	X_ALU
+E	198	3	LANES_1_TAIL
+E	199	0	SCH
+E	199	1	STL_ALU
+S	198	0	WB
+L	198	2	Completed / Writeback
+S	199	0	IS
+L	199	2	Issued to MEM
+S	199	3	LANES_1_TAIL
+L	199	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	200	0	D
+S	201	0	D
+C	1
+E	198	0	WB
+E	200	0	D
+E	201	0	D
+S	200	0	SCH
+L	200	2	In ibuffer / scheduler wait
+S	200	1	STL_GMEM
+L	200	2	DEP_SCOREBOARD:MEM_GLOBAL (r44:uid193:seq200:MEM_GLOBAL)
+S	201	0	SCH
+L	201	2	In ibuffer / scheduler wait
+R	198	191	0
+C	1
+E	199	0	IS
+S	199	0	OC
+L	199	2	Operand Collector ready
+C	1
+E	199	0	OC
+S	199	0	X_MEM
+L	199	2	unit=X_MEM acc=1
+W	199	198	0
+C	1
+S	199	2	L1_LATQ
+L	199	2	reqs=1 hit=1 miss=0 hres=0 byp=0 addrs=0xc00000120
+C	20
+E	199	0	X_MEM
+E	199	2	L1_LATQ
+E	199	3	LANES_1_TAIL
+E	200	0	SCH
+E	200	1	STL_GMEM
+S	199	0	WB
+L	199	2	Completed / Writeback
+S	199	2	L1_HIT
+L	199	2	reqs=1 hit=1 miss=0 hres=0 byp=0 addrs=0xc00000120
+S	200	0	IS
+L	200	2	Issued to INT
+S	200	3	LANES_1_TAIL
+L	200	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+C	1
+E	199	0	WB
+E	199	2	L1_HIT
+S	201	1	STL_ALU
+L	201	2	DEP_SCOREBOARD:SP_INT (r10:uid194:seq201:SP_INT)
+R	199	192	0
+C	1
+E	200	0	IS
+S	200	0	OC
+L	200	2	Operand Collector ready
+C	1
+E	200	0	OC
+S	200	0	X_ALU
+L	200	2	unit=X_ALU acc=0
+W	200	187	0
+W	200	199	0
+C	3
+I	202	203	0
+L	202	0	[W00 01/32 d[2..18]] 0x250 setp.gt.f32 %p10, %f23, %f42
+L	202	1	pc=0x250 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r11 in=r44,r63\nsrc=hpwl_harness.sm_70.ptx:141\nptx=setp.gt.f32 %p10, %f23, %f42\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	203	204	0
+L	203	0	[W00 01/32 d[2..18]] 0x258 selp.f32 %f25, %f23, %f42, %p10
+L	203	1	pc=0x258 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r46 in=r44,r63,r11\nsrc=hpwl_harness.sm_70.ptx:142\nptx=selp.f32 %f25, %f23, %f42, %p10\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	200	0	X_ALU
+E	200	3	LANES_1_TAIL
+E	201	0	SCH
+E	201	1	STL_ALU
+S	200	0	WB
+L	200	2	Completed / Writeback
+S	201	0	IS
+L	201	2	Issued to INT
+S	201	3	LANES_1_TAIL
+L	201	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	202	0	D
+S	203	0	D
+C	1
+E	200	0	WB
+E	202	0	D
+E	203	0	D
+S	202	0	IS
+L	202	2	Issued to INT
+S	202	3	LANES_1_TAIL
+L	202	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	203	0	SCH
+L	203	2	In ibuffer / scheduler wait
+R	200	193	0
+C	1
+E	201	0	IS
+S	201	0	OC
+L	201	2	Operand Collector ready
+S	203	1	STL_ALU
+L	203	2	DEP_SCOREBOARD:SP_INT (r11:uid196:seq203:SP_INT)
+C	1
+E	201	0	OC
+E	202	0	IS
+S	201	0	X_ALU
+L	201	2	unit=X_ALU acc=0
+S	202	0	OC
+L	202	2	Operand Collector ready
+W	201	187	0
+W	201	199	0
+W	201	200	0
+C	1
+E	202	0	OC
+S	202	0	X_ALU
+L	202	2	unit=X_ALU acc=0
+W	202	189	0
+W	202	199	0
+C	2
+E	201	0	X_ALU
+E	201	3	LANES_1_TAIL
+S	201	0	WB
+L	201	2	Completed / Writeback
+C	1
+I	204	205	0
+L	204	0	[W00 01/32 d[2..18]] 0x260 ld.global.u32 %r27, [%rd42+-4]
+L	204	1	pc=0x260 op=LD space=GLOBAL sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r92 in=r146\nsrc=hpwl_harness.sm_70.ptx:144\nptx=ld.global.u32 %r27, [%rd42+-4]\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	205	206	0
+L	205	0	[W00 01/32 d[2..18]] 0x268 mul.wide.s32 %rd32, %r27, 4
+L	205	1	pc=0x268 op=INT space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r136 in=r92\nsrc=hpwl_harness.sm_70.ptx:145\nptx=mul.wide.s32 %rd32, %r27, 4\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	201	0	WB
+E	202	0	X_ALU
+E	202	3	LANES_1_TAIL
+E	203	0	SCH
+E	203	1	STL_ALU
+S	202	0	WB
+L	202	2	Completed / Writeback
+S	203	0	IS
+L	203	2	Issued to INT
+S	203	3	LANES_1_TAIL
+L	203	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	204	0	D
+S	205	0	D
+R	201	194	0
+C	1
+E	202	0	WB
+E	204	0	D
+E	205	0	D
+S	204	0	IS
+L	204	2	Issued to MEM
+S	204	3	LANES_1_TAIL
+L	204	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	205	0	SCH
+L	205	2	In ibuffer / scheduler wait
+R	202	195	0
+C	1
+E	203	0	IS
+S	203	0	OC
+L	203	2	Operand Collector ready
+S	205	1	STL_GMEM
+L	205	2	DEP_SCOREBOARD:MEM_GLOBAL (r92:uid198:seq205:MEM_GLOBAL)
+C	1
+E	203	0	OC
+E	204	0	IS
+S	203	0	X_ALU
+L	203	2	unit=X_ALU acc=0
+S	204	0	OC
+L	204	2	Operand Collector ready
+W	203	189	0
+W	203	199	0
+W	203	202	0
+C	1
+E	204	0	OC
+S	204	0	X_MEM
+L	204	2	unit=X_MEM acc=1
+W	204	190	0
+C	1
+S	204	2	L1_LATQ
+L	204	2	reqs=1 hit=1 miss=0 hres=0 byp=0 addrs=0xc00000320
+C	1
+E	203	0	X_ALU
+E	203	3	LANES_1_TAIL
+S	203	0	WB
+L	203	2	Completed / Writeback
+C	1
+E	203	0	WB
+R	203	196	0
+C	18
+I	206	207	0
+L	206	0	[W00 01/32 d[2..18]] 0x270 add.s64 %rd33, %rd8, %rd32
+L	206	1	pc=0x270 op=INT space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r137 in=r112,r136\nsrc=hpwl_harness.sm_70.ptx:146\nptx=add.s64 %rd33, %rd8, %rd32\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	207	208	0
+L	207	0	[W00 01/32 d[2..18]] 0x278 ld.global.f32 %f26, [%rd33]
+L	207	1	pc=0x278 op=LD space=GLOBAL sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r47 in=r137\nsrc=hpwl_harness.sm_70.ptx:147\nptx=ld.global.f32 %f26, [%rd33]\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	204	0	X_MEM
+E	204	2	L1_LATQ
+E	204	3	LANES_1_TAIL
+E	205	0	SCH
+E	205	1	STL_GMEM
+S	204	0	WB
+L	204	2	Completed / Writeback
+S	204	2	L1_HIT
+L	204	2	reqs=1 hit=1 miss=0 hres=0 byp=0 addrs=0xc00000320
+S	205	0	IS
+L	205	2	Issued to INT
+S	205	3	LANES_1_TAIL
+L	205	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	206	0	D
+S	207	0	D
+C	1
+E	204	0	WB
+E	204	2	L1_HIT
+E	206	0	D
+E	207	0	D
+S	206	0	SCH
+L	206	2	In ibuffer / scheduler wait
+S	206	1	STL_ALU
+L	206	2	DEP_SCOREBOARD:SP_INT (r136:uid199:seq206:SP_INT)
+S	207	0	SCH
+L	207	2	In ibuffer / scheduler wait
+R	204	197	0
+C	1
+E	205	0	IS
+S	205	0	OC
+L	205	2	Operand Collector ready
+C	1
+E	205	0	OC
+S	205	0	X_ALU
+L	205	2	unit=X_ALU acc=0
+W	205	204	0
+C	6
+E	205	0	X_ALU
+E	205	3	LANES_1_TAIL
+E	206	0	SCH
+E	206	1	STL_ALU
+S	205	0	WB
+L	205	2	Completed / Writeback
+S	206	0	IS
+L	206	2	Issued to INT
+S	206	3	LANES_1_TAIL
+L	206	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+C	1
+E	205	0	WB
+S	207	1	STL_ALU
+L	207	2	DEP_SCOREBOARD:SP_INT (r137:uid200:seq207:SP_INT)
+R	205	198	0
+C	1
+E	206	0	IS
+S	206	0	OC
+L	206	2	Operand Collector ready
+C	1
+E	206	0	OC
+S	206	0	X_ALU
+L	206	2	unit=X_ALU acc=0
+W	206	81	0
+W	206	205	0
+C	6
+I	208	209	0
+L	208	0	[W00 01/32 d[2..18]] 0x280 setp.lt.f32 %p11, %f26, %f24
+L	208	1	pc=0x280 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r12 in=r47,r45\nsrc=hpwl_harness.sm_70.ptx:149\nptx=setp.lt.f32 %p11, %f26, %f24\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	209	210	0
+L	209	0	[W00 01/32 d[2..18]] 0x288 selp.f32 %f27, %f26, %f24, %p11
+L	209	1	pc=0x288 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r48 in=r47,r45,r12\nsrc=hpwl_harness.sm_70.ptx:150\nptx=selp.f32 %f27, %f26, %f24, %p11\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	206	0	X_ALU
+E	206	3	LANES_1_TAIL
+E	207	0	SCH
+E	207	1	STL_ALU
+S	206	0	WB
+L	206	2	Completed / Writeback
+S	207	0	IS
+L	207	2	Issued to MEM
+S	207	3	LANES_1_TAIL
+L	207	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	208	0	D
+S	209	0	D
+C	1
+E	206	0	WB
+E	208	0	D
+E	209	0	D
+S	208	0	SCH
+L	208	2	In ibuffer / scheduler wait
+S	208	1	STL_GMEM
+L	208	2	DEP_SCOREBOARD:MEM_GLOBAL (r47:uid201:seq208:MEM_GLOBAL)
+S	209	0	SCH
+L	209	2	In ibuffer / scheduler wait
+R	206	199	0
+C	1
+E	207	0	IS
+S	207	0	OC
+L	207	2	Operand Collector ready
+C	1
+E	207	0	OC
+S	207	0	X_MEM
+L	207	2	unit=X_MEM acc=1
+W	207	206	0
+C	1
+S	207	2	L1_LATQ
+L	207	2	reqs=1 hit=1 miss=0 hres=0 byp=0 addrs=0xc00000120
+C	20
+E	207	0	X_MEM
+E	207	2	L1_LATQ
+E	207	3	LANES_1_TAIL
+E	208	0	SCH
+E	208	1	STL_GMEM
+S	207	0	WB
+L	207	2	Completed / Writeback
+S	207	2	L1_HIT
+L	207	2	reqs=1 hit=1 miss=0 hres=0 byp=0 addrs=0xc00000120
+S	208	0	IS
+L	208	2	Issued to INT
+S	208	3	LANES_1_TAIL
+L	208	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+C	1
+E	207	0	WB
+E	207	2	L1_HIT
+S	209	1	STL_ALU
+L	209	2	DEP_SCOREBOARD:SP_INT (r12:uid202:seq209:SP_INT)
+R	207	200	0
+C	1
+E	208	0	IS
+S	208	0	OC
+L	208	2	Operand Collector ready
+C	1
+E	208	0	OC
+S	208	0	X_ALU
+L	208	2	unit=X_ALU acc=0
+W	208	201	0
+W	208	207	0
+C	3
+I	210	211	0
+L	210	0	[W00 01/32 d[2..18]] 0x290 setp.gt.f32 %p12, %f26, %f25
+L	210	1	pc=0x290 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r13 in=r47,r46\nsrc=hpwl_harness.sm_70.ptx:152\nptx=setp.gt.f32 %p12, %f26, %f25\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	211	212	0
+L	211	0	[W00 01/32 d[2..18]] 0x298 selp.f32 %f28, %f26, %f25, %p12
+L	211	1	pc=0x298 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r49 in=r47,r46,r13\nsrc=hpwl_harness.sm_70.ptx:153\nptx=selp.f32 %f28, %f26, %f25, %p12\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	208	0	X_ALU
+E	208	3	LANES_1_TAIL
+E	209	0	SCH
+E	209	1	STL_ALU
+S	208	0	WB
+L	208	2	Completed / Writeback
+S	209	0	IS
+L	209	2	Issued to INT
+S	209	3	LANES_1_TAIL
+L	209	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	210	0	D
+S	211	0	D
+C	1
+E	208	0	WB
+E	210	0	D
+E	211	0	D
+S	210	0	IS
+L	210	2	Issued to INT
+S	210	3	LANES_1_TAIL
+L	210	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	211	0	SCH
+L	211	2	In ibuffer / scheduler wait
+R	208	201	0
+C	1
+E	209	0	IS
+S	209	0	OC
+L	209	2	Operand Collector ready
+S	211	1	STL_ALU
+L	211	2	DEP_SCOREBOARD:SP_INT (r13:uid204:seq211:SP_INT)
+C	1
+E	209	0	OC
+E	210	0	IS
+S	209	0	X_ALU
+L	209	2	unit=X_ALU acc=0
+S	210	0	OC
+L	210	2	Operand Collector ready
+W	209	201	0
+W	209	207	0
+W	209	208	0
+C	1
+E	210	0	OC
+S	210	0	X_ALU
+L	210	2	unit=X_ALU acc=0
+W	210	203	0
+W	210	207	0
+C	2
+E	209	0	X_ALU
+E	209	3	LANES_1_TAIL
+S	209	0	WB
+L	209	2	Completed / Writeback
+C	1
+I	212	213	0
+L	212	0	[W00 01/32 d[2..18]] 0x2a0 ld.global.u32 %r28, [%rd42]
+L	212	1	pc=0x2a0 op=LD space=GLOBAL sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r93 in=r146\nsrc=hpwl_harness.sm_70.ptx:155\nptx=ld.global.u32 %r28, [%rd42]\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	213	214	0
+L	213	0	[W00 01/32 d[2..18]] 0x2a8 mul.wide.s32 %rd34, %r28, 4
+L	213	1	pc=0x2a8 op=INT space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r138 in=r93\nsrc=hpwl_harness.sm_70.ptx:156\nptx=mul.wide.s32 %rd34, %r28, 4\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	209	0	WB
+E	210	0	X_ALU
+E	210	3	LANES_1_TAIL
+E	211	0	SCH
+E	211	1	STL_ALU
+S	210	0	WB
+L	210	2	Completed / Writeback
+S	211	0	IS
+L	211	2	Issued to INT
+S	211	3	LANES_1_TAIL
+L	211	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	212	0	D
+S	213	0	D
+R	209	202	0
+C	1
+E	210	0	WB
+E	212	0	D
+E	213	0	D
+S	212	0	IS
+L	212	2	Issued to MEM
+S	212	3	LANES_1_TAIL
+L	212	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	213	0	SCH
+L	213	2	In ibuffer / scheduler wait
+R	210	203	0
+C	1
+E	211	0	IS
+S	211	0	OC
+L	211	2	Operand Collector ready
+S	213	1	STL_GMEM
+L	213	2	DEP_SCOREBOARD:MEM_GLOBAL (r93:uid206:seq213:MEM_GLOBAL)
+C	1
+E	211	0	OC
+E	212	0	IS
+S	211	0	X_ALU
+L	211	2	unit=X_ALU acc=0
+S	212	0	OC
+L	212	2	Operand Collector ready
+W	211	203	0
+W	211	207	0
+W	211	210	0
+C	1
+E	212	0	OC
+S	212	0	X_MEM
+L	212	2	unit=X_MEM acc=1
+W	212	190	0
+C	1
+S	212	2	L1_LATQ
+L	212	2	reqs=1 hit=1 miss=0 hres=0 byp=0 addrs=0xc00000320
+C	1
+E	211	0	X_ALU
+E	211	3	LANES_1_TAIL
+S	211	0	WB
+L	211	2	Completed / Writeback
+C	1
+E	211	0	WB
+R	211	204	0
+C	18
+I	214	215	0
+L	214	0	[W00 01/32 d[2..18]] 0x2b0 add.s64 %rd35, %rd8, %rd34
+L	214	1	pc=0x2b0 op=INT space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r139 in=r112,r138\nsrc=hpwl_harness.sm_70.ptx:157\nptx=add.s64 %rd35, %rd8, %rd34\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	215	216	0
+L	215	0	[W00 01/32 d[2..18]] 0x2b8 ld.global.f32 %f29, [%rd35]
+L	215	1	pc=0x2b8 op=LD space=GLOBAL sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r50 in=r139\nsrc=hpwl_harness.sm_70.ptx:158\nptx=ld.global.f32 %f29, [%rd35]\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	212	0	X_MEM
+E	212	2	L1_LATQ
+E	212	3	LANES_1_TAIL
+E	213	0	SCH
+E	213	1	STL_GMEM
+S	212	0	WB
+L	212	2	Completed / Writeback
+S	212	2	L1_HIT
+L	212	2	reqs=1 hit=1 miss=0 hres=0 byp=0 addrs=0xc00000320
+S	213	0	IS
+L	213	2	Issued to INT
+S	213	3	LANES_1_TAIL
+L	213	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	214	0	D
+S	215	0	D
+C	1
+E	212	0	WB
+E	212	2	L1_HIT
+E	214	0	D
+E	215	0	D
+S	214	0	SCH
+L	214	2	In ibuffer / scheduler wait
+S	214	1	STL_ALU
+L	214	2	DEP_SCOREBOARD:SP_INT (r138:uid207:seq214:SP_INT)
+S	215	0	SCH
+L	215	2	In ibuffer / scheduler wait
+R	212	205	0
+C	1
+E	213	0	IS
+S	213	0	OC
+L	213	2	Operand Collector ready
+C	1
+E	213	0	OC
+S	213	0	X_ALU
+L	213	2	unit=X_ALU acc=0
+W	213	212	0
+C	6
+E	213	0	X_ALU
+E	213	3	LANES_1_TAIL
+E	214	0	SCH
+E	214	1	STL_ALU
+S	213	0	WB
+L	213	2	Completed / Writeback
+S	214	0	IS
+L	214	2	Issued to INT
+S	214	3	LANES_1_TAIL
+L	214	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+C	1
+E	213	0	WB
+S	215	1	STL_ALU
+L	215	2	DEP_SCOREBOARD:SP_INT (r139:uid208:seq215:SP_INT)
+R	213	206	0
+C	1
+E	214	0	IS
+S	214	0	OC
+L	214	2	Operand Collector ready
+C	1
+E	214	0	OC
+S	214	0	X_ALU
+L	214	2	unit=X_ALU acc=0
+W	214	81	0
+W	214	213	0
+C	6
+I	216	217	0
+L	216	0	[W00 01/32 d[2..18]] 0x2c0 setp.lt.f32 %p13, %f29, %f27
+L	216	1	pc=0x2c0 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r14 in=r50,r48\nsrc=hpwl_harness.sm_70.ptx:160\nptx=setp.lt.f32 %p13, %f29, %f27\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	217	218	0
+L	217	0	[W00 01/32 d[2..18]] 0x2c8 selp.f32 %f30, %f29, %f27, %p13
+L	217	1	pc=0x2c8 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r51 in=r50,r48,r14\nsrc=hpwl_harness.sm_70.ptx:161\nptx=selp.f32 %f30, %f29, %f27, %p13\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	214	0	X_ALU
+E	214	3	LANES_1_TAIL
+E	215	0	SCH
+E	215	1	STL_ALU
+S	214	0	WB
+L	214	2	Completed / Writeback
+S	215	0	IS
+L	215	2	Issued to MEM
+S	215	3	LANES_1_TAIL
+L	215	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	216	0	D
+S	217	0	D
+C	1
+E	214	0	WB
+E	216	0	D
+E	217	0	D
+S	216	0	SCH
+L	216	2	In ibuffer / scheduler wait
+S	216	1	STL_GMEM
+L	216	2	DEP_SCOREBOARD:MEM_GLOBAL (r50:uid209:seq216:MEM_GLOBAL)
+S	217	0	SCH
+L	217	2	In ibuffer / scheduler wait
+R	214	207	0
+C	1
+E	215	0	IS
+S	215	0	OC
+L	215	2	Operand Collector ready
+C	1
+E	215	0	OC
+S	215	0	X_MEM
+L	215	2	unit=X_MEM acc=1
+W	215	214	0
+C	1
+S	215	2	L1_LATQ
+L	215	2	reqs=1 hit=1 miss=0 hres=0 byp=0 addrs=0xc00000120
+C	20
+E	215	0	X_MEM
+E	215	2	L1_LATQ
+E	215	3	LANES_1_TAIL
+E	216	0	SCH
+E	216	1	STL_GMEM
+S	215	0	WB
+L	215	2	Completed / Writeback
+S	215	2	L1_HIT
+L	215	2	reqs=1 hit=1 miss=0 hres=0 byp=0 addrs=0xc00000120
+S	216	0	IS
+L	216	2	Issued to INT
+S	216	3	LANES_1_TAIL
+L	216	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+C	1
+E	215	0	WB
+E	215	2	L1_HIT
+S	217	1	STL_ALU
+L	217	2	DEP_SCOREBOARD:SP_INT (r14:uid210:seq217:SP_INT)
+R	215	208	0
+C	1
+E	216	0	IS
+S	216	0	OC
+L	216	2	Operand Collector ready
+C	1
+E	216	0	OC
+S	216	0	X_ALU
+L	216	2	unit=X_ALU acc=0
+W	216	209	0
+W	216	215	0
+C	3
+I	218	219	0
+L	218	0	[W00 01/32 d[2..18]] 0x2d0 setp.gt.f32 %p14, %f29, %f28
+L	218	1	pc=0x2d0 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r15 in=r50,r49\nsrc=hpwl_harness.sm_70.ptx:163\nptx=setp.gt.f32 %p14, %f29, %f28\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	219	220	0
+L	219	0	[W00 01/32 d[2..18]] 0x2d8 selp.f32 %f31, %f29, %f28, %p14
+L	219	1	pc=0x2d8 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r52 in=r50,r49,r15\nsrc=hpwl_harness.sm_70.ptx:164\nptx=selp.f32 %f31, %f29, %f28, %p14\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	216	0	X_ALU
+E	216	3	LANES_1_TAIL
+E	217	0	SCH
+E	217	1	STL_ALU
+S	216	0	WB
+L	216	2	Completed / Writeback
+S	217	0	IS
+L	217	2	Issued to INT
+S	217	3	LANES_1_TAIL
+L	217	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	218	0	D
+S	219	0	D
+C	1
+E	216	0	WB
+E	218	0	D
+E	219	0	D
+S	218	0	IS
+L	218	2	Issued to INT
+S	218	3	LANES_1_TAIL
+L	218	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	219	0	SCH
+L	219	2	In ibuffer / scheduler wait
+R	216	209	0
+C	1
+E	217	0	IS
+S	217	0	OC
+L	217	2	Operand Collector ready
+S	219	1	STL_ALU
+L	219	2	DEP_SCOREBOARD:SP_INT (r15:uid212:seq219:SP_INT)
+C	1
+E	217	0	OC
+E	218	0	IS
+S	217	0	X_ALU
+L	217	2	unit=X_ALU acc=0
+S	218	0	OC
+L	218	2	Operand Collector ready
+W	217	209	0
+W	217	215	0
+W	217	216	0
+C	1
+E	218	0	OC
+S	218	0	X_ALU
+L	218	2	unit=X_ALU acc=0
+W	218	211	0
+W	218	215	0
+C	2
+E	217	0	X_ALU
+E	217	3	LANES_1_TAIL
+S	217	0	WB
+L	217	2	Completed / Writeback
+C	1
+I	220	221	0
+L	220	0	[W00 01/32 d[2..18]] 0x2e0 ld.global.u32 %r29, [%rd42+4]
+L	220	1	pc=0x2e0 op=LD space=GLOBAL sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r94 in=r146\nsrc=hpwl_harness.sm_70.ptx:166\nptx=ld.global.u32 %r29, [%rd42+4]\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	221	222	0
+L	221	0	[W00 01/32 d[2..18]] 0x2e8 mul.wide.s32 %rd36, %r29, 4
+L	221	1	pc=0x2e8 op=INT space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r140 in=r94\nsrc=hpwl_harness.sm_70.ptx:167\nptx=mul.wide.s32 %rd36, %r29, 4\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	217	0	WB
+E	218	0	X_ALU
+E	218	3	LANES_1_TAIL
+E	219	0	SCH
+E	219	1	STL_ALU
+S	218	0	WB
+L	218	2	Completed / Writeback
+S	219	0	IS
+L	219	2	Issued to INT
+S	219	3	LANES_1_TAIL
+L	219	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	220	0	D
+S	221	0	D
+R	217	210	0
+C	1
+E	218	0	WB
+E	220	0	D
+E	221	0	D
+S	220	0	IS
+L	220	2	Issued to MEM
+S	220	3	LANES_1_TAIL
+L	220	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	221	0	SCH
+L	221	2	In ibuffer / scheduler wait
+R	218	211	0
+C	1
+E	219	0	IS
+S	219	0	OC
+L	219	2	Operand Collector ready
+S	221	1	STL_GMEM
+L	221	2	DEP_SCOREBOARD:MEM_GLOBAL (r94:uid214:seq221:MEM_GLOBAL)
+C	1
+E	219	0	OC
+E	220	0	IS
+S	219	0	X_ALU
+L	219	2	unit=X_ALU acc=0
+S	220	0	OC
+L	220	2	Operand Collector ready
+W	219	211	0
+W	219	215	0
+W	219	218	0
+C	1
+E	220	0	OC
+S	220	0	X_MEM
+L	220	2	unit=X_MEM acc=1
+W	220	190	0
+C	1
+S	220	2	L1_LATQ
+L	220	2	reqs=1 hit=1 miss=0 hres=0 byp=0 addrs=0xc00000320
+C	1
+E	219	0	X_ALU
+E	219	3	LANES_1_TAIL
+S	219	0	WB
+L	219	2	Completed / Writeback
+C	1
+E	219	0	WB
+R	219	212	0
+C	18
+I	222	223	0
+L	222	0	[W00 01/32 d[2..18]] 0x2f0 add.s64 %rd37, %rd8, %rd36
+L	222	1	pc=0x2f0 op=INT space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r141 in=r112,r140\nsrc=hpwl_harness.sm_70.ptx:168\nptx=add.s64 %rd37, %rd8, %rd36\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	223	224	0
+L	223	0	[W00 01/32 d[2..18]] 0x2f8 ld.global.f32 %f32, [%rd37]
+L	223	1	pc=0x2f8 op=LD space=GLOBAL sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r53 in=r141\nsrc=hpwl_harness.sm_70.ptx:169\nptx=ld.global.f32 %f32, [%rd37]\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	220	0	X_MEM
+E	220	2	L1_LATQ
+E	220	3	LANES_1_TAIL
+E	221	0	SCH
+E	221	1	STL_GMEM
+S	220	0	WB
+L	220	2	Completed / Writeback
+S	220	2	L1_HIT
+L	220	2	reqs=1 hit=1 miss=0 hres=0 byp=0 addrs=0xc00000320
+S	221	0	IS
+L	221	2	Issued to INT
+S	221	3	LANES_1_TAIL
+L	221	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	222	0	D
+S	223	0	D
+C	1
+E	220	0	WB
+E	220	2	L1_HIT
+E	222	0	D
+E	223	0	D
+S	222	0	SCH
+L	222	2	In ibuffer / scheduler wait
+S	222	1	STL_ALU
+L	222	2	DEP_SCOREBOARD:SP_INT (r140:uid215:seq222:SP_INT)
+S	223	0	SCH
+L	223	2	In ibuffer / scheduler wait
+R	220	213	0
+C	1
+E	221	0	IS
+S	221	0	OC
+L	221	2	Operand Collector ready
+C	1
+E	221	0	OC
+S	221	0	X_ALU
+L	221	2	unit=X_ALU acc=0
+W	221	220	0
+C	6
+E	221	0	X_ALU
+E	221	3	LANES_1_TAIL
+E	222	0	SCH
+E	222	1	STL_ALU
+S	221	0	WB
+L	221	2	Completed / Writeback
+S	222	0	IS
+L	222	2	Issued to INT
+S	222	3	LANES_1_TAIL
+L	222	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+C	1
+E	221	0	WB
+S	223	1	STL_ALU
+L	223	2	DEP_SCOREBOARD:SP_INT (r141:uid216:seq223:SP_INT)
+R	221	214	0
+C	1
+E	222	0	IS
+S	222	0	OC
+L	222	2	Operand Collector ready
+C	1
+E	222	0	OC
+S	222	0	X_ALU
+L	222	2	unit=X_ALU acc=0
+W	222	81	0
+W	222	221	0
+C	6
+I	224	225	0
+L	224	0	[W00 01/32 d[2..18]] 0x300 setp.lt.f32 %p15, %f32, %f30
+L	224	1	pc=0x300 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r16 in=r53,r51\nsrc=hpwl_harness.sm_70.ptx:171\nptx=setp.lt.f32 %p15, %f32, %f30\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	225	226	0
+L	225	0	[W00 01/32 d[2..18]] 0x308 selp.f32 %f43, %f32, %f30, %p15
+L	225	1	pc=0x308 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r64 in=r53,r51,r16\nsrc=hpwl_harness.sm_70.ptx:172\nptx=selp.f32 %f43, %f32, %f30, %p15\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	222	0	X_ALU
+E	222	3	LANES_1_TAIL
+E	223	0	SCH
+E	223	1	STL_ALU
+S	222	0	WB
+L	222	2	Completed / Writeback
+S	223	0	IS
+L	223	2	Issued to MEM
+S	223	3	LANES_1_TAIL
+L	223	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	224	0	D
+S	225	0	D
+C	1
+E	222	0	WB
+E	224	0	D
+E	225	0	D
+S	224	0	SCH
+L	224	2	In ibuffer / scheduler wait
+S	224	1	STL_GMEM
+L	224	2	DEP_SCOREBOARD:MEM_GLOBAL (r53:uid217:seq224:MEM_GLOBAL)
+S	225	0	SCH
+L	225	2	In ibuffer / scheduler wait
+R	222	215	0
+C	1
+E	223	0	IS
+S	223	0	OC
+L	223	2	Operand Collector ready
+C	1
+E	223	0	OC
+S	223	0	X_MEM
+L	223	2	unit=X_MEM acc=1
+W	223	222	0
+C	1
+S	223	2	L1_LATQ
+L	223	2	reqs=1 hit=1 miss=0 hres=0 byp=0 addrs=0xc00000120
+C	20
+E	223	0	X_MEM
+E	223	2	L1_LATQ
+E	223	3	LANES_1_TAIL
+E	224	0	SCH
+E	224	1	STL_GMEM
+S	223	0	WB
+L	223	2	Completed / Writeback
+S	223	2	L1_HIT
+L	223	2	reqs=1 hit=1 miss=0 hres=0 byp=0 addrs=0xc00000120
+S	224	0	IS
+L	224	2	Issued to INT
+S	224	3	LANES_1_TAIL
+L	224	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+C	1
+E	223	0	WB
+E	223	2	L1_HIT
+S	225	1	STL_ALU
+L	225	2	DEP_SCOREBOARD:SP_INT (r16:uid218:seq225:SP_INT)
+R	223	216	0
+C	1
+E	224	0	IS
+S	224	0	OC
+L	224	2	Operand Collector ready
+C	1
+E	224	0	OC
+S	224	0	X_ALU
+L	224	2	unit=X_ALU acc=0
+W	224	217	0
+W	224	223	0
+C	3
+I	226	227	0
+L	226	0	[W00 01/32 d[2..18]] 0x310 setp.gt.f32 %p16, %f32, %f31
+L	226	1	pc=0x310 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r17 in=r53,r52\nsrc=hpwl_harness.sm_70.ptx:174\nptx=setp.gt.f32 %p16, %f32, %f31\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	227	228	0
+L	227	0	[W00 01/32 d[2..18]] 0x318 selp.f32 %f42, %f32, %f31, %p16
+L	227	1	pc=0x318 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r63 in=r53,r52,r17\nsrc=hpwl_harness.sm_70.ptx:175\nptx=selp.f32 %f42, %f32, %f31, %p16\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	224	0	X_ALU
+E	224	3	LANES_1_TAIL
+E	225	0	SCH
+E	225	1	STL_ALU
+S	224	0	WB
+L	224	2	Completed / Writeback
+S	225	0	IS
+L	225	2	Issued to INT
+S	225	3	LANES_1_TAIL
+L	225	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	226	0	D
+S	227	0	D
+C	1
+E	224	0	WB
+E	226	0	D
+E	227	0	D
+S	226	0	IS
+L	226	2	Issued to INT
+S	226	3	LANES_1_TAIL
+L	226	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	227	0	SCH
+L	227	2	In ibuffer / scheduler wait
+R	224	217	0
+C	1
+E	225	0	IS
+S	225	0	OC
+L	225	2	Operand Collector ready
+S	227	1	STL_ALU
+L	227	2	DEP_SCOREBOARD:SP_INT (r17:uid220:seq227:SP_INT)
+C	1
+E	225	0	OC
+E	226	0	IS
+S	225	0	X_ALU
+L	225	2	unit=X_ALU acc=0
+S	226	0	OC
+L	226	2	Operand Collector ready
+W	225	217	0
+W	225	223	0
+W	225	224	0
+C	1
+E	226	0	OC
+S	226	0	X_ALU
+L	226	2	unit=X_ALU acc=0
+W	226	219	0
+W	226	223	0
+C	2
+E	225	0	X_ALU
+E	225	3	LANES_1_TAIL
+S	225	0	WB
+L	225	2	Completed / Writeback
+C	1
+I	228	229	0
+L	228	0	[W00 01/32 d[2..18]] 0x320 add.s64 %rd42, %rd42, 16
+L	228	1	pc=0x320 op=INT space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r146 in=r146\nsrc=hpwl_harness.sm_70.ptx:177\nptx=add.s64 %rd42, %rd42, 16\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	229	230	0
+L	229	0	[W00 01/32 d[2..18]] 0x328 add.s32 %r37, %r37, 4
+L	229	1	pc=0x328 op=INT space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r102 in=r102\nsrc=hpwl_harness.sm_70.ptx:179\nptx=add.s32 %r37, %r37, 4\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	225	0	WB
+E	226	0	X_ALU
+E	226	3	LANES_1_TAIL
+E	227	0	SCH
+E	227	1	STL_ALU
+S	226	0	WB
+L	226	2	Completed / Writeback
+S	227	0	IS
+L	227	2	Issued to INT
+S	227	3	LANES_1_TAIL
+L	227	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	228	0	D
+S	229	0	D
+R	225	218	0
+C	1
+E	226	0	WB
+E	228	0	D
+E	229	0	D
+S	228	0	IS
+L	228	2	Issued to INT
+S	228	3	LANES_1_TAIL
+L	228	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	229	0	SCH
+L	229	2	In ibuffer / scheduler wait
+R	226	219	0
+C	1
+I	230	231	0
+L	230	0	[W00 01/32 d[2..18]] 0x330 setp.lt.s32 %p17, %r37, %r2
+L	230	1	pc=0x330 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=r18 in=r102,r67\nsrc=hpwl_harness.sm_70.ptx:181\nptx=setp.lt.s32 %p17, %r37, %r2\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	231	232	0
+L	231	0	[W00 01/32 d[2..18]] 0x338 @%p17 bra $L__BB0_8
+L	231	1	pc=0x338 op=BRANCH space=NONE sm=0 hw_warp=0 global_warp=0\nactive=1/32 mask=0x80000000 live=32/32 out=- in=r18\nsrc=hpwl_harness.sm_70.ptx:182\nptx=@%p17 bra $L__BB0_8\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	227	0	IS
+E	229	0	SCH
+S	227	0	OC
+L	227	2	Operand Collector ready
+S	229	0	IS
+L	229	2	Issued to INT
+S	229	3	LANES_1_TAIL
+L	229	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	230	0	D
+S	231	0	D
+C	1
+E	227	0	OC
+E	228	0	IS
+E	230	0	D
+E	231	0	D
+S	227	0	X_ALU
+L	227	2	unit=X_ALU acc=0
+S	228	0	OC
+L	228	2	Operand Collector ready
+S	230	0	SCH
+L	230	2	In ibuffer / scheduler wait
+S	230	1	STL_ALU
+L	230	2	DEP_SCOREBOARD:SP_INT (r102:uid223:seq230:SP_INT)
+S	231	0	SCH
+L	231	2	In ibuffer / scheduler wait
+W	227	219	0
+W	227	223	0
+W	227	226	0
+C	1
+E	228	0	OC
+E	229	0	IS
+S	228	0	X_ALU
+L	228	2	unit=X_ALU acc=0
+S	229	0	OC
+L	229	2	Operand Collector ready
+W	228	190	0
+C	2
+E	227	0	X_ALU
+E	227	3	LANES_1_TAIL
+E	229	0	OC
+S	227	0	WB
+L	227	2	Completed / Writeback
+S	229	0	X_ALU
+L	229	2	unit=X_ALU acc=0
+W	229	191	0
+C	1
+E	227	0	WB
+R	227	220	0
+C	3
+E	228	0	X_ALU
+E	228	3	LANES_1_TAIL
+S	228	0	WB
+L	228	2	Completed / Writeback
+C	1
+E	228	0	WB
+R	228	221	0
+C	1
+E	229	0	X_ALU
+E	229	3	LANES_1_TAIL
+E	230	0	SCH
+E	230	1	STL_ALU
+S	229	0	WB
+L	229	2	Completed / Writeback
+S	230	0	IS
+L	230	2	Issued to INT
+S	230	3	LANES_1_TAIL
+L	230	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+C	1
+E	229	0	WB
+S	231	1	STL_ALU
+L	231	2	DEP_SCOREBOARD:SP_INT (r18:uid224:seq231:SP_INT)
+R	229	222	0
+C	1
+E	230	0	IS
+S	230	0	OC
+L	230	2	Operand Collector ready
+C	1
+E	230	0	OC
+S	230	0	X_ALU
+L	230	2	unit=X_ALU acc=0
+W	230	24	0
+W	230	229	0
+C	3
+I	232	233	0
+L	232	0	[W00 32/32 d[2..18]] 0x340 sub.f32 %f33, %f42, %f43
+L	232	1	pc=0x340 op=SP space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r54 in=r63,r64\nsrc=hpwl_harness.sm_70.ptx:186\nptx=sub.f32 %f33, %f42, %f43\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	233	234	0
+L	233	0	[W00 32/32 d[2..18]] 0x348 st.global.f32 [%rd2], %f33
+L	233	1	pc=0x348 op=ST space=GLOBAL sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=- in=r54,r106\nsrc=hpwl_harness.sm_70.ptx:187\nptx=st.global.f32 [%rd2], %f33\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	230	0	X_ALU
+E	230	3	LANES_1_TAIL
+E	231	0	SCH
+E	231	1	STL_ALU
+S	230	0	WB
+L	230	2	Completed / Writeback
+S	231	0	IS
+L	231	2	Issued to INT
+S	231	3	LANES_1_TAIL
+L	231	2	active=1/32 live=32/32 mask=0x80000000 deg[2..18]
+S	232	0	D
+S	233	0	D
+C	1
+E	230	0	WB
+E	231	0	IS
+E	232	0	D
+E	233	0	D
+S	231	0	OC
+L	231	2	Operand Collector ready
+S	232	0	IS
+L	232	2	Issued to SP
+S	232	3	LANES_32
+L	232	2	active=32/32 live=32/32 mask=0xffffffff deg[2..18]
+S	233	0	SCH
+L	233	2	In ibuffer / scheduler wait
+R	230	223	0
+C	1
+E	231	0	OC
+S	231	0	X_ALU
+L	231	2	unit=X_ALU acc=0
+S	233	1	STL_ALU
+L	233	2	DEP_SCOREBOARD:SP_INT (r54:uid226:seq233:SP_INT)
+W	231	230	0
+C	1
+E	232	0	IS
+S	232	0	OC
+L	232	2	Operand Collector ready
+C	1
+E	232	0	OC
+S	232	0	X_FP
+L	232	2	unit=X_FP acc=0
+W	232	225	0
+W	232	227	0
+C	1
+E	231	0	X_ALU
+E	231	3	LANES_1_TAIL
+S	231	0	WB
+L	231	2	Completed / Writeback
+C	1
+E	231	0	WB
+R	231	224	0
+C	4
+I	234	235	0
+L	234	0	[W00 32/32 d[2..18]] 0x350 bra.uni $L__BB0_11
+L	234	1	pc=0x350 op=BRANCH space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=- in=-\nsrc=hpwl_harness.sm_70.ptx:188\nptx=bra.uni $L__BB0_11\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+I	235	236	0
+L	235	0	[W00 32/32 d[2..18]] 0x358 mov.u32 %r34, 0
+L	235	1	pc=0x358 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r99 in=-\nsrc=hpwl_harness.sm_70.ptx:192\nptx=mov.u32 %r34, 0\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	232	0	X_FP
+E	232	3	LANES_32
+E	233	0	SCH
+E	233	1	STL_ALU
+S	232	0	WB
+L	232	2	Completed / Writeback
+S	233	0	IS
+L	233	2	Issued to MEM
+S	233	3	LANES_32
+L	233	2	active=32/32 live=32/32 mask=0xffffffff deg[2..18]
+S	234	0	D
+S	235	0	D
+L	235	2	Flushed: FLUSH
+C	1
+E	232	0	WB
+E	234	0	D
+S	234	0	IS
+L	234	2	Issued to INT
+S	234	3	LANES_32
+L	234	2	active=32/32 live=32/32 mask=0xffffffff deg[2..18]
+R	232	225	0
+C	1
+I	236	237	0
+L	236	0	[W00 32/32 d[2..18]] 0x368 ret
+L	236	1	pc=0x368 op=RET space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=- in=-\nsrc=hpwl_harness.sm_70.ptx:197\nptx=ret\nwarp_net_degrees min=2 max=18 mean=2.50 pins=80
+E	233	0	IS
+E	234	0	IS
+E	235	0	D
+S	233	0	OC
+L	233	2	Operand Collector ready
+S	234	0	OC
+L	234	2	Operand Collector ready
+S	236	0	D
+R	235	0	1
+C	1
+E	233	0	OC
+E	234	0	OC
+E	236	0	D
+S	233	0	X_MEM
+L	233	2	unit=X_MEM acc=4
+S	234	0	X_ALU
+L	234	2	unit=X_ALU acc=0
+S	236	0	IS
+L	236	2	Issued to INT
+S	236	3	LANES_32
+L	236	2	active=32/32 live=32/32 mask=0xffffffff deg[2..18]
+W	233	19	0
+W	233	232	0
+C	1
+E	233	0	X_MEM
+E	233	3	LANES_32
+E	236	0	IS
+S	233	0	WB
+L	233	2	Completed / Writeback
+S	233	2	DRAM_MISS
+L	233	2	reqs=4 hit=0 miss=4 hres=0 byp=0 addrs=0xc00000660,0xc00000640,0xc00000620,0xc00000600
+S	236	0	OC
+L	236	2	Operand Collector ready
+C	1
+E	233	0	WB
+E	233	2	DRAM_MISS
+E	236	0	OC
+S	236	0	X_ALU
+L	236	2	unit=X_ALU acc=0
+R	233	226	0
+C	1
+E	234	0	X_ALU
+E	234	3	LANES_32
+S	234	0	WB
+L	234	2	Completed / Writeback
+C	1
+E	234	0	WB
+R	234	227	0
+C	1
+E	236	0	X_ALU
+E	236	3	LANES_32
+S	236	0	WB
+L	236	2	Completed / Writeback
+C	1
+E	236	0	WB
+R	236	228	0

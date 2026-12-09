@@ -1,0 +1,708 @@
+diff --git a/src/gpgpu-sim/gpu-sim.cc b/src/gpgpu-sim/gpu-sim.cc
+index c3d4165..41b56d5 100644
+--- a/src/gpgpu-sim/gpu-sim.cc
++++ b/src/gpgpu-sim/gpu-sim.cc
+@@ -45,6 +45,7 @@
+ #include "mem_fetch.h"
+ #include "shader.h"
+ #include "shader_trace.h"
++#include "pipeline_viz_trace.h"
+ 
+ #include <time.h>
+ #include "addrdec.h"
+@@ -1705,6 +1706,7 @@ void gpgpu_sim_config::reg_options(option_parser_t opp) {
+ /////////////////////////////////////////////////////////////////////////////
+ 
+ void gpgpu_sim::launch(kernel_info_t *kinfo) {
++  pipeline_viz_trace::init_from_env();
+   unsigned kernelID = kinfo->get_uid();
+   unsigned long long streamID = kinfo->get_streamID();
+ 
+@@ -1848,6 +1850,11 @@ kernel_info_t *gpgpu_sim::select_kernel() {
+       m_executed_kernel_uids.push_back(launch_uid);
+       m_executed_kernel_names.push_back(
+           m_running_kernels[m_last_issued_kernel]->name());
++      if (pipeline_viz_trace::is_active()) {
++        pipeline_viz_trace::on_kernel_start(
++            m_running_kernels[m_last_issued_kernel],
++            m_running_kernels[m_last_issued_kernel]->start_cycle);
++      }
+     }
+     return m_running_kernels[m_last_issued_kernel];
+   }
+@@ -1867,6 +1874,10 @@ kernel_info_t *gpgpu_sim::select_kernel() {
+                        launch_uid) == m_executed_kernel_uids.end());
+       m_executed_kernel_uids.push_back(launch_uid);
+       m_executed_kernel_names.push_back(m_running_kernels[idx]->name());
++      if (pipeline_viz_trace::is_active()) {
++        pipeline_viz_trace::on_kernel_start(
++            m_running_kernels[idx], m_running_kernels[idx]->start_cycle);
++      }
+ 
+       return m_running_kernels[idx];
+     }
+@@ -1905,6 +1916,11 @@ void gpgpu_sim::set_kernel_done(kernel_info_t *kernel) {
+       kernel->end_cycle = gpu_sim_cycle + gpu_tot_sim_cycle;
+       printf("gpu_kernel_sim_cycle[%u] = %llu\n", uid,
+              kernel->end_cycle - kernel->start_cycle);
++      if (pipeline_viz_trace::is_active()) {
++        pipeline_viz_trace::on_kernel_end(
++            kernel, kernel->end_cycle, gpu_sim_insn,
++            gpu_tot_sim_insn + gpu_sim_insn);
++      }
+       *k = NULL;
+       break;
+     }
+@@ -1942,6 +1958,7 @@ void sst_gpgpu_sim::createSIMTCluster() {
+ 
+ gpgpu_sim::gpgpu_sim(const gpgpu_sim_config &config, gpgpu_context *ctx)
+     : gpgpu_t(config, ctx), m_config(config) {
++  pipeline_viz_trace::init_from_env();
+   gpgpu_ctx = ctx;
+   m_shader_config = &m_config.m_shader_config;
+   m_memory_config = &m_config.m_memory_config;
+diff --git a/src/gpgpu-sim/scoreboard.cc b/src/gpgpu-sim/scoreboard.cc
+index f1e294f..2ed8375 100644
+--- a/src/gpgpu-sim/scoreboard.cc
++++ b/src/gpgpu-sim/scoreboard.cc
+@@ -266,6 +266,35 @@ reg_producer_t Scoreboard::getCollisionType(unsigned wid,
+   return worst;
+ }
+ 
++void Scoreboard::getCollisions(unsigned wid, const class inst_t* inst,
++                               std::vector<scoreboard_collision_t>& out) const {
++  out.clear();
++  if (!inst || wid >= reg_table.size()) return;
++  std::set<int> inst_regs;
++  for (unsigned i = 0; i < inst->outcount; i++) inst_regs.insert(inst->out[i]);
++  for (unsigned i = 0; i < inst->incount; i++) inst_regs.insert(inst->in[i]);
++  inst_regs.insert(inst->extra_out.begin(), inst->extra_out.end());
++  inst_regs.insert(inst->extra_in.begin(), inst->extra_in.end());
++  if (inst->pred > 0) inst_regs.insert(inst->pred);
++  if (inst->ar1 > 0) inst_regs.insert(inst->ar1);
++  if (inst->ar2 > 0) inst_regs.insert(inst->ar2);
++
++  for (auto it = inst_regs.begin(); it != inst_regs.end(); ++it) {
++    if (*it <= 0) continue;
++    unsigned reg = static_cast<unsigned>(*it);
++    if (reg_table[wid].find(reg) != reg_table[wid].end() &&
++        ready_regs[wid].find(reg) == ready_regs[wid].end()) {
++      auto own_it = reg_owner[wid].find(reg);
++      unsigned puid = (own_it != reg_owner[wid].end()) ? own_it->second : 0u;
++      auto prod_it = reg_producer[wid].find(reg);
++      reg_producer_t ptype = (prod_it != reg_producer[wid].end())
++                                 ? prod_it->second
++                                 : PROD_OTHER;
++      out.push_back(scoreboard_collision_t{reg, puid, ptype});
++    }
++  }
++}
++
+ /**
+  * Checks to see if registers used by an instruction are reserved in the
+  *scoreboard
+diff --git a/src/gpgpu-sim/scoreboard.h b/src/gpgpu-sim/scoreboard.h
+index e99643b..30f6340 100644
+--- a/src/gpgpu-sim/scoreboard.h
++++ b/src/gpgpu-sim/scoreboard.h
+@@ -49,6 +49,12 @@ enum reg_producer_t {
+   PROD_OTHER,
+ };
+ 
++struct scoreboard_collision_t {
++  unsigned regnum;
++  unsigned producer_uid;
++  reg_producer_t producer_type;
++};
++
+ // Interpret latency as issue-to-dependent-ready with a nominal two-cycle
+ // issue/collector transit. Preserve any additional delay before FU admission.
+ unsigned long long scoreboard_forward_ready_cycle(
+@@ -70,6 +76,8 @@ class Scoreboard {
+ 
+   bool checkCollision(unsigned wid, const inst_t *inst) const;
+   reg_producer_t getCollisionType(unsigned wid, const inst_t *inst) const;
++  void getCollisions(unsigned wid, const inst_t *inst,
++                     std::vector<scoreboard_collision_t> &out) const;
+   bool pendingWrites(unsigned wid) const;
+   void clearWarp(unsigned warp_id);
+   void printContents() const;
+diff --git a/src/gpgpu-sim/shader.cc b/src/gpgpu-sim/shader.cc
+index ac96e5a..c964714 100644
+--- a/src/gpgpu-sim/shader.cc
++++ b/src/gpgpu-sim/shader.cc
+@@ -59,6 +59,7 @@
+ #include "mem_fetch.h"
+ #include "mem_latency_stat.h"
+ #include "shader_trace.h"
++#include "pipeline_viz_trace.h"
+ #include "stat-tool.h"
+ #include "traffic_breakdown.h"
+ #include "visualizer.h"
+@@ -975,6 +976,11 @@ void shader_core_ctx::init_warps(unsigned cta_id, unsigned start_thread,
+       m_shared_barrier_state[i] = shared_barrier_state{};
+       m_warp[i]->init(start_pc, cta_id, i, active_threads, m_dynamic_warp_id,
+                       kernel.get_streamID());
++      if (pipeline_viz_trace::is_active()) {
++        pipeline_viz_trace::on_warp_init(
++            m_sid, i, cta_id, get_logical_cta_id(i), get_cta_warp_id(i),
++            m_dynamic_warp_id, kernel_id);
++      }
+       ++m_dynamic_warp_id;
+       m_not_completed += n_active;
+       ++m_active_warps;
+@@ -1721,6 +1727,11 @@ void shader_core_ctx::decode() {
+     m_warp[m_inst_fetch_buffer.m_warp_id]->ibuffer_fill(0, pI1);
+     m_warp[m_inst_fetch_buffer.m_warp_id]->inc_inst_in_pipeline();
+     if (pI1) {
++      if (pipeline_viz_trace::is_active()) {
++        pipeline_viz_trace::on_decode_slot(
++            this, m_sid, m_inst_fetch_buffer.m_warp_id, 0,
++            m_gpu->gpu_tot_sim_cycle + m_gpu->gpu_sim_cycle, pI1);
++      }
+       m_stats->m_num_decoded_insn[m_sid]++;
+       if ((pI1->oprnd_type == INT_OP) ||
+           (pI1->oprnd_type == UN_OP)) {  // these counters get added up in mcPat
+@@ -1734,6 +1745,11 @@ void shader_core_ctx::decode() {
+       if (pI2) {
+         m_warp[m_inst_fetch_buffer.m_warp_id]->ibuffer_fill(1, pI2);
+         m_warp[m_inst_fetch_buffer.m_warp_id]->inc_inst_in_pipeline();
++        if (pipeline_viz_trace::is_active()) {
++          pipeline_viz_trace::on_decode_slot(
++              this, m_sid, m_inst_fetch_buffer.m_warp_id, 1,
++              m_gpu->gpu_tot_sim_cycle + m_gpu->gpu_sim_cycle, pI2);
++        }
+         m_stats->m_num_decoded_insn[m_sid]++;
+         if ((pI1->oprnd_type == INT_OP) ||
+             (pI1->oprnd_type == UN_OP)) {  // these counters get added up in
+@@ -1775,6 +1791,11 @@ void shader_core_ctx::fetch() {
+              mapper.functional_pc(mf->get_addr(), PROGRAM_MEM_START));
+       m_inst_fetch_buffer.m_valid = true;
+       m_warp[mf->get_wid()]->set_last_fetch(m_gpu->gpu_sim_cycle);
++      if (pipeline_viz_trace::is_active()) {
++        pipeline_viz_trace::on_ifetch_done(
++            m_sid, mf->get_wid(), m_gpu->gpu_tot_sim_cycle + m_gpu->gpu_sim_cycle,
++            m_warp[mf->get_wid()]->get_pc());
++      }
+       delete mf;
+       delivered_demand_response = true;
+     }
+@@ -1861,11 +1882,19 @@ void shader_core_ctx::fetch() {
+             m_last_warp_fetched = warp_id;
+             m_warp[warp_id]->set_imiss_pending();
+             m_warp[warp_id]->set_last_fetch(m_gpu->gpu_sim_cycle);
++            if (pipeline_viz_trace::is_active()) {
++              pipeline_viz_trace::on_ifetch(m_sid, warp_id, fetch_cycle, pc,
++                                            "MISS");
++            }
+           } else if (status == HIT) {
+             m_last_warp_fetched = warp_id;
+             m_inst_fetch_buffer =
+                 ifetch_buffer_t(pc, fetch.functional_bytes, warp_id);
+             m_warp[warp_id]->set_last_fetch(m_gpu->gpu_sim_cycle);
++            if (pipeline_viz_trace::is_active()) {
++              pipeline_viz_trace::on_ifetch(m_sid, warp_id, fetch_cycle, pc,
++                                            "HIT");
++            }
+             delete mf;
+           } else {
+             m_last_warp_fetched = warp_id;
+@@ -2616,6 +2645,7 @@ void shader_core_ctx::issue_warp(register_set &pipe_reg_set,
+   assert(pipe_reg);
+   mark_scheduler_issued(sch_id);
+ 
++  const unsigned ibuf_slot = m_warp[warp_id]->get_ibuffer_next_slot();
+   m_warp[warp_id]->ibuffer_free();
+   assert(next_inst->valid());
+   // ! zhengrong: Note here GPGPU-Sim creates a copy of next_inst.
+@@ -2624,6 +2654,24 @@ void shader_core_ctx::issue_warp(register_set &pipe_reg_set,
+       active_mask, warp_id, m_gpu->gpu_tot_sim_cycle + m_gpu->gpu_sim_cycle,
+       m_warp[warp_id]->get_dynamic_warp_id(), sch_id,
+       m_warp[warp_id]->get_streamID());  // dynamic instruction information
++  if (pipeline_viz_trace::is_active()) {
++    const char *pipe_name = "OTHER";
++    if (&pipe_reg_set == &m_pipeline_reg[ID_OC_MEM])
++      pipe_name = "MEM";
++    else if (&pipe_reg_set == &m_pipeline_reg[ID_OC_SP])
++      pipe_name = "SP";
++    else if (&pipe_reg_set == &m_pipeline_reg[ID_OC_INT])
++      pipe_name = "INT";
++    else if (&pipe_reg_set == &m_pipeline_reg[ID_OC_DP])
++      pipe_name = "DP";
++    else if (&pipe_reg_set == &m_pipeline_reg[ID_OC_SFU])
++      pipe_name = "SFU";
++    pipeline_viz_trace::on_warp_issue(
++        this, m_sid, sch_id, warp_id, ibuf_slot,
++        m_gpu->gpu_tot_sim_cycle + m_gpu->gpu_sim_cycle, *pipe_reg, pipe_name,
++        active_mask.to_ullong(), static_cast<unsigned>(active_mask.count()),
++        m_warp[warp_id]->live_thread_count());
++  }
+ 
+   // Reset per-lane dynamic fields before functional execution.  The functional
+   // model fills the dyn ptx instruction, while the pipeline register only holds
+@@ -3963,6 +4011,93 @@ void scheduler_unit::cycle() {
+       }
+     }
+     m_stats->warp_stall_counts[reason]++;
++    if (pipeline_viz_trace::is_active() && reason != STALL_SELECTED &&
++        !warp(wid).functional_done()) {
++      const unsigned long long viz_now =
++          m_shader->m_gpu->gpu_tot_sim_cycle + m_shader->m_gpu->gpu_sim_cycle;
++      const warp_inst_t *pI_viz =
++          (!warp(wid).waiting() && !warp(wid).ibuffer_empty() &&
++           warp(wid).ibuffer_next_valid())
++              ? warp(wid).ibuffer_next_inst()
++              : nullptr;
++      const unsigned long long viz_pc =
++          (pI_viz != nullptr) ? static_cast<unsigned long long>(pI_viz->pc) : 0ULL;
++      const unsigned live_cnt = warp(wid).live_thread_count();
++      const unsigned long long live_mask = warp(wid).live_thread_mask_ull();
++      const char *viz_cat = "RES_RF";
++      const char *viz_rsn = "OTHER";
++      std::vector<scoreboard_collision_t> collisions;
++      const std::vector<scoreboard_collision_t> *coll_ptr = nullptr;
++
++      switch (reason) {
++        case STALL_SCOREBOARD_MEM_GLOBAL:
++          viz_cat = "DEP_SCOREBOARD";
++          viz_rsn = "MEM_GLOBAL";
++          break;
++        case STALL_SCOREBOARD_MEM_SHARED:
++          viz_cat = "DEP_SCOREBOARD";
++          viz_rsn = "MEM_SHARED";
++          break;
++        case STALL_SCOREBOARD_SP_INT:
++          viz_cat = "DEP_SCOREBOARD";
++          viz_rsn = "SP_INT";
++          break;
++        case STALL_SCOREBOARD_SFU:
++          viz_cat = "DEP_SCOREBOARD";
++          viz_rsn = "SFU";
++          break;
++        case STALL_SCOREBOARD_TENSOR_CORE:
++          viz_cat = "DEP_SCOREBOARD";
++          viz_rsn = "TENSOR";
++          break;
++        case STALL_SCOREBOARD_TMA:
++          viz_cat = "DEP_SCOREBOARD";
++          viz_rsn = "TMA";
++          break;
++        case STALL_SCOREBOARD_OTHER:
++          viz_cat = "DEP_SCOREBOARD";
++          viz_rsn = "OTHER";
++          break;
++        case STALL_BARRIER:
++        case STALL_MEMBAR:
++        case STALL_ATOMIC:
++        case STALL_WAIT_TMA:
++        case STALL_WAIT_WGMMA:
++        case STALL_WAIT_TCGEN05:
++          viz_cat = "DEP_BARRIER";
++          viz_rsn = "BARRIER";
++          break;
++        case STALL_NO_INSTRUCTION:
++          viz_cat = "IBUF_EMPTY";
++          viz_rsn = warp(wid).imiss_pending() ? "IMISS" : "IFETCH_WAIT";
++          break;
++        case STALL_MIO_THROTTLE:
++          viz_cat = "RES_PIPE";
++          viz_rsn = "MEM_MIO_PIPE";
++          break;
++        case STALL_MATH_PIPE_THROTTLE:
++          viz_cat = "RES_PIPE";
++          viz_rsn = "MATH_PIPE";
++          break;
++        case STALL_NOT_SELECTED:
++          viz_cat = "NOT_SELECTED";
++          viz_rsn = "OTHER_WARP_ISSUED";
++          break;
++        default:
++          viz_cat = "RES_RF";
++          viz_rsn = "RF_OR_ISSUE_POLICY";
++          break;
++      }
++      if (std::strcmp(viz_cat, "DEP_SCOREBOARD") == 0 && pI_viz != nullptr &&
++          !pI_viz->has_explicit_dependency_control()) {
++        m_scoreboard->getCollisions(wid, pI_viz, collisions);
++        coll_ptr = &collisions;
++      }
++      pipeline_viz_trace::on_warp_stall(
++          m_shader, m_shader->get_sid(), m_id, wid,
++          warp(wid).get_dynamic_warp_id(), viz_now, pI_viz, viz_pc, viz_cat,
++          viz_rsn, coll_ptr, live_cnt, live_mask);
++    }
+   }
+ }
+ 
+@@ -4357,6 +4492,11 @@ void shader_core_ctx::warp_inst_complete(const warp_inst_t &inst) {
+       printf("[warp_inst_complete] uid=%u core=%u warp=%u pc=%#x @ time=%llu \n",
+              inst.get_uid(), m_sid, inst.warp_id(), inst.pc,  m_gpu->gpu_tot_sim_cycle +  m_gpu->gpu_sim_cycle);
+ #endif
++  if (pipeline_viz_trace::is_active()) {
++    pipeline_viz_trace::on_inst_complete(
++        m_sid, inst.warp_id(), m_gpu->gpu_tot_sim_cycle + m_gpu->gpu_sim_cycle,
++        &inst);
++  }
+   issue_trace_log(this, static_cast<unsigned>(-1), inst.warp_id(),
+                   m_warp[inst.warp_id()]->get_dynamic_warp_id(), &inst,
+                   "COMPLETE", "-");
+@@ -4393,6 +4533,11 @@ void shader_core_ctx::warp_inst_complete(const warp_inst_t &inst) {
+ }
+ 
+ void shader_core_ctx::warp_inst_operands_read(const warp_inst_t &inst) {
++  if (pipeline_viz_trace::is_active()) {
++    pipeline_viz_trace::on_oc_ready(
++        m_sid, inst.warp_id(), m_gpu->gpu_tot_sim_cycle + m_gpu->gpu_sim_cycle,
++        &inst);
++  }
+   issue_trace_log(this, static_cast<unsigned>(-1), inst.warp_id(),
+                   m_warp[inst.warp_id()]->get_dynamic_warp_id(), &inst,
+                   "OPERANDS_READ", "-");
+@@ -4576,12 +4721,38 @@ mem_stage_stall_type ldst_unit::process_cache_access(
+     for (unsigned i = 0; i < inc_ack; ++i)
+       m_core->inc_store_req(inst.warp_id());
+   }
++  if (pipeline_viz_trace::is_active() && cache == m_L1D &&
++      status != RESERVATION_FAIL) {
++    const char *st_str =
++        (status == HIT) ? "HIT" : ((status == MISS) ? "MISS" : "HIT_RESERVED");
++    pipeline_viz_trace::on_gmem_req(
++        m_core->get_sid(), inst.warp_id(),
++        m_core->get_gpu()->gpu_sim_cycle +
++            m_core->get_gpu()->gpu_tot_sim_cycle,
++        &inst, mf, st_str);
++  }
+   if (status == HIT) {
+     assert(!read_sent);
+     inst.accessq_pop_back();
+     if (inst.is_load()) {
++      bool logged_resp = false;
++      unsigned first_rem = 0;
+       for (unsigned r = 0; r < MAX_OUTPUT_VALUES; r++)
+-        if (inst.out[r] > 0) m_pending_writes[inst.warp_id()][inst.out[r]]--;
++        if (inst.out[r] > 0) {
++          unsigned rem = --m_pending_writes[inst.warp_id()][inst.out[r]];
++          if (!logged_resp) {
++            first_rem = rem;
++            logged_resp = true;
++          }
++        }
++      if (pipeline_viz_trace::is_active() && cache == m_L1D && mf != NULL) {
++        pipeline_viz_trace::on_gmem_resp(
++            m_core->get_sid(), inst.warp_id(),
++            m_core->get_gpu()->gpu_sim_cycle +
++                m_core->get_gpu()->gpu_tot_sim_cycle,
++            inst.get_uid(), inst.pc, mf->get_request_uid(),
++            (unsigned long long)mf->get_addr(), first_rem, "L1_HIT_DIRECT");
++      }
+ 
+       // release LDGSTS
+       if (inst.m_is_ldgsts) {
+@@ -4674,6 +4845,13 @@ mem_stage_stall_type ldst_unit::process_memory_access_queue_l1cache(
+       if ((l1_latency_queue[bank_id][m_config->m_L1D_config.l1_latency - 1]) ==
+           NULL) {
+         l1_latency_queue[bank_id][m_config->m_L1D_config.l1_latency - 1] = mf;
++        if (pipeline_viz_trace::is_active() && cache == m_L1D) {
++          pipeline_viz_trace::on_gmem_req(
++              m_core->get_sid(), inst.warp_id(),
++              m_core->get_gpu()->gpu_sim_cycle +
++                  m_core->get_gpu()->gpu_tot_sim_cycle,
++              &inst, mf, "L1_LAT_Q");
++        }
+ 
+         if (mf->get_inst().is_store()) {
+           unsigned inc_ack =
+@@ -4722,6 +4900,15 @@ void ldst_unit::L1_latency_queue_cycle() {
+                         m_core->get_gpu()->gpu_sim_cycle +
+                             m_core->get_gpu()->gpu_tot_sim_cycle,
+                         events);
++      if (pipeline_viz_trace::is_active() && status != RESERVATION_FAIL) {
++        const char *st_str =
++            (status == HIT) ? "HIT" : ((status == MISS) ? "MISS" : "HIT_RESERVED");
++        pipeline_viz_trace::on_gmem_l1_probe(
++            m_core->get_sid(),
++            m_core->get_gpu()->gpu_sim_cycle +
++                m_core->get_gpu()->gpu_tot_sim_cycle,
++            mf_next, st_str);
++      }
+ 
+       bool write_sent = was_write_sent(events);
+       bool read_sent = was_read_sent(events);
+@@ -4730,6 +4917,7 @@ void ldst_unit::L1_latency_queue_cycle() {
+         assert(!read_sent);
+         l1_latency_queue[j][0] = NULL;
+         if (mf_next->get_inst().is_load()) {
++          bool logged_resp = false;
+           for (unsigned r = 0; r < MAX_OUTPUT_VALUES; r++)
+             if (mf_next->get_inst().out[r] > 0) {
+               assert(m_pending_writes[mf_next->get_inst().warp_id()]
+@@ -4737,6 +4925,19 @@ void ldst_unit::L1_latency_queue_cycle() {
+               unsigned still_pending =
+                   --m_pending_writes[mf_next->get_inst().warp_id()]
+                                     [mf_next->get_inst().out[r]];
++              if (!logged_resp) {
++                logged_resp = true;
++                if (pipeline_viz_trace::is_active()) {
++                  pipeline_viz_trace::on_gmem_resp(
++                      m_core->get_sid(), mf_next->get_inst().warp_id(),
++                      m_core->get_gpu()->gpu_sim_cycle +
++                          m_core->get_gpu()->gpu_tot_sim_cycle,
++                      mf_next->get_inst().get_uid(), mf_next->get_inst().pc,
++                      mf_next->get_request_uid(),
++                      (unsigned long long)mf_next->get_addr(), still_pending,
++                      "L1_HIT");
++                }
++              }
+               if (!still_pending) {
+                 m_pending_writes[mf_next->get_inst().warp_id()].erase(
+                     mf_next->get_inst().out[r]);
+@@ -4909,6 +5110,13 @@ bool ldst_unit::memory_cycle(warp_inst_t &inst,
+           m_mf_allocator->alloc(inst, access,
+                                 m_core->get_gpu()->gpu_sim_cycle +
+                                 m_core->get_gpu()->gpu_tot_sim_cycle);
++      if (pipeline_viz_trace::is_active()) {
++        pipeline_viz_trace::on_gmem_req(
++            m_core->get_sid(), inst.warp_id(),
++            m_core->get_gpu()->gpu_sim_cycle +
++                m_core->get_gpu()->gpu_tot_sim_cycle,
++            &inst, mf, "BYPASS_ICNT");
++      }
+       m_icnt->push(mf);
+       inst.accessq_pop_back();
+       if (inst.is_load()) {
+@@ -5129,6 +5337,13 @@ void sfu::issue(register_set &source_reg) {
+   issue_trace_log(m_core, (*ready_reg)->get_schd_id(),
+                   (*ready_reg)->warp_id(), (*ready_reg)->dynamic_warp_id(),
+                   *ready_reg, "FU_ISSUE", "SFU");
++  if (pipeline_viz_trace::is_active()) {
++    pipeline_viz_trace::on_exec_start(
++        m_core->get_sid(), (*ready_reg)->warp_id(),
++        m_core->get_gpu()->gpu_sim_cycle +
++            m_core->get_gpu()->gpu_tot_sim_cycle,
++        *ready_reg, "X_SFU", 0);
++  }
+   m_core->mio_queue_begin_service(
+       **ready_reg,
+       m_core->get_gpu()->gpu_tot_sim_cycle + m_core->get_gpu()->gpu_sim_cycle);
+@@ -5309,6 +5524,13 @@ void sp_unit ::issue(register_set &source_reg) {
+   warp_inst_t **ready_reg =
+       source_reg.get_ready(m_config->sub_core_model, m_issue_reg_id);
+   (*ready_reg)->op_pipe = SP__OP;
++  if (pipeline_viz_trace::is_active()) {
++    pipeline_viz_trace::on_exec_start(
++        m_core->get_sid(), (*ready_reg)->warp_id(),
++        m_core->get_gpu()->gpu_sim_cycle +
++            m_core->get_gpu()->gpu_tot_sim_cycle,
++        *ready_reg, "X_FP", 0);
++  }
+   m_core->incsp_stat(m_core->get_config()->warp_size, (*ready_reg)->latency);
+   pipelined_simd_unit::issue(source_reg);
+ }
+@@ -5317,6 +5539,13 @@ void dp_unit ::issue(register_set &source_reg) {
+   warp_inst_t **ready_reg =
+       source_reg.get_ready(m_config->sub_core_model, m_issue_reg_id);
+   (*ready_reg)->op_pipe = DP__OP;
++  if (pipeline_viz_trace::is_active()) {
++    pipeline_viz_trace::on_exec_start(
++        m_core->get_sid(), (*ready_reg)->warp_id(),
++        m_core->get_gpu()->gpu_sim_cycle +
++            m_core->get_gpu()->gpu_tot_sim_cycle,
++        *ready_reg, "X_DP", 0);
++  }
+   m_core->incsp_stat(m_core->get_config()->warp_size, (*ready_reg)->latency);
+   pipelined_simd_unit::issue(source_reg);
+ }
+@@ -5333,6 +5562,13 @@ void int_unit ::issue(register_set &source_reg) {
+   warp_inst_t **ready_reg =
+       source_reg.get_ready(m_config->sub_core_model, m_issue_reg_id);
+   (*ready_reg)->op_pipe = INTP__OP;
++  if (pipeline_viz_trace::is_active()) {
++    pipeline_viz_trace::on_exec_start(
++        m_core->get_sid(), (*ready_reg)->warp_id(),
++        m_core->get_gpu()->gpu_sim_cycle +
++            m_core->get_gpu()->gpu_tot_sim_cycle,
++        *ready_reg, "X_ALU", 0);
++  }
+   m_core->incsp_stat(m_core->get_config()->warp_size, (*ready_reg)->latency);
+   pipelined_simd_unit::issue(source_reg);
+ }
+@@ -5538,6 +5774,13 @@ void ldst_unit::issue(register_set &reg_set) {
+            inst->accessq_count());
+   issue_trace_log(m_core, inst->get_schd_id(), inst->warp_id(),
+                   inst->dynamic_warp_id(), inst, "LDST_ISSUE", access_count);
++  if (pipeline_viz_trace::is_active()) {
++    pipeline_viz_trace::on_exec_start(
++        m_core->get_sid(), inst->warp_id(),
++        m_core->get_gpu()->gpu_sim_cycle +
++            m_core->get_gpu()->gpu_tot_sim_cycle,
++        inst, "X_MEM", inst->accessq_count());
++  }
+ 
+   // record how many pending register writes/memory accesses there are for this
+   // instruction
+@@ -5575,6 +5818,8 @@ void ldst_unit::retire_bypass_response(mem_fetch *mf) {
+   const unsigned warp_id = inst.warp_id();
+   bool has_output = false;
+   bool all_outputs_ready = true;
++  bool logged_resp = false;
++  unsigned first_rem = 0;
+ 
+   for (unsigned r = 0; r < MAX_OUTPUT_VALUES; ++r) {
+     const unsigned reg_id = inst.out[r];
+@@ -5587,12 +5832,28 @@ void ldst_unit::retire_bypass_response(mem_fetch *mf) {
+         warp_pending->second.find(reg_id);
+     assert(reg_pending != warp_pending->second.end());
+     assert(reg_pending->second != 0);
+-    if (--reg_pending->second == 0) {
++    unsigned rem = --reg_pending->second;
++    if (!logged_resp) {
++      first_rem = rem;
++      logged_resp = true;
++    }
++    if (rem == 0) {
+       warp_pending->second.erase(reg_pending);
+     } else {
+       all_outputs_ready = false;
+     }
+   }
++  if (pipeline_viz_trace::is_active() && inst.is_load() &&
++      (inst.space.get_type() == global_space ||
++       inst.space.get_type() == local_space ||
++       inst.space.get_type() == param_space_local)) {
++    pipeline_viz_trace::on_gmem_resp(
++        m_core->get_sid(), warp_id,
++        m_core->get_gpu()->gpu_sim_cycle +
++            m_core->get_gpu()->gpu_tot_sim_cycle,
++        inst.get_uid(), inst.pc, mf->get_request_uid(),
++        (unsigned long long)mf->get_addr(), first_rem, "BYPASS_RETIRE");
++  }
+ 
+   bool ldgsts_ready = false;
+   if (inst.m_is_ldgsts) {
+@@ -5637,6 +5898,8 @@ void ldst_unit::writeback() {
+         }
+         insn_completed = true;
+       } else {
++        bool logged_resp = false;
++        unsigned first_rem = 0;
+         for (unsigned r = 0; r < MAX_OUTPUT_VALUES; r++) {
+           if (m_next_wb.out[r] > 0) {
+             if (m_next_wb.space.get_type() != shared_space) {
+@@ -5644,6 +5907,10 @@ void ldst_unit::writeback() {
+                      0);
+               unsigned still_pending =
+                   --m_pending_writes[m_next_wb.warp_id()][m_next_wb.out[r]];
++              if (!logged_resp) {
++                first_rem = still_pending;
++                logged_resp = true;
++              }
+               if (!still_pending) {
+                 m_pending_writes[m_next_wb.warp_id()].erase(m_next_wb.out[r]);
+                 m_scoreboard->releaseRegister(m_next_wb.warp_id(),
+@@ -5668,6 +5935,18 @@ void ldst_unit::writeback() {
+             break;
+           }
+         }
++        if (pipeline_viz_trace::is_active() && m_next_wb.is_load() &&
++            logged_resp &&
++            (m_next_wb.space.get_type() == global_space ||
++             m_next_wb.space.get_type() == local_space ||
++             m_next_wb.space.get_type() == param_space_local)) {
++          pipeline_viz_trace::on_gmem_resp(
++              m_core->get_sid(), m_next_wb.warp_id(),
++              m_core->get_gpu()->gpu_sim_cycle +
++                  m_core->get_gpu()->gpu_tot_sim_cycle,
++              m_next_wb.get_uid(), m_next_wb.pc, 0, 0ULL, first_rem,
++              "LDST_WB");
++        }
+       }
+       if (insn_completed) {
+         m_core->warp_inst_complete(m_next_wb);
+@@ -5727,6 +6006,11 @@ void ldst_unit::writeback() {
+           m_next_wb_is_retired_global_response = true;
+           serviced_client = next_client;
+         } else if (m_next_global) {
++          if (pipeline_viz_trace::is_active()) {
++            pipeline_viz_trace::on_ldst_wb_select(
++                m_core->get_sid(), m_next_global->get_request_uid(),
++                (unsigned long long)m_next_global->get_addr());
++          }
+           m_next_wb = m_next_global->get_inst();
+       m_next_wb_is_retired_global_response = false;
+           // SASS atomics apply their RMW at functional issue, so no PTX
+@@ -5745,6 +6029,11 @@ void ldst_unit::writeback() {
+       case 4:
+         if (m_L1D && m_L1D->access_ready()) {
+           mem_fetch *mf = m_L1D->next_access();
++          if (pipeline_viz_trace::is_active()) {
++            pipeline_viz_trace::on_ldst_wb_select(
++                m_core->get_sid(), mf->get_request_uid(),
++                (unsigned long long)mf->get_addr());
++          }
+           m_next_wb = mf->get_inst();
+           m_next_wb_is_retired_global_response = false;
+           delete mf;
+@@ -5924,6 +6213,13 @@ void ldst_unit::cycle() {
+     issue_trace_log(m_core, pipe_reg.get_schd_id(), pipe_reg.warp_id(),
+                     pipe_reg.dynamic_warp_id(), &pipe_reg, "LDST_STALL",
+                     issue_trace_mem_stall_name(rc_fail));
++    if (pipeline_viz_trace::is_active()) {
++      pipeline_viz_trace::on_ldst_stall(
++          m_core->get_sid(), pipe_reg.warp_id(),
++          m_core->get_gpu()->gpu_sim_cycle +
++              m_core->get_gpu()->gpu_tot_sim_cycle,
++          &pipe_reg, issue_trace_mem_stall_name(rc_fail));
++    }
+     m_stats->gpgpu_n_stall_shd_mem++;
+     m_stats->gpu_stall_shd_mem_breakdown[type][rc_fail]++;
+     return;
+diff --git a/src/gpgpu-sim/shader.h b/src/gpgpu-sim/shader.h
+index d48db3a..4e0e8d2 100644
+--- a/src/gpgpu-sim/shader.h
++++ b/src/gpgpu-sim/shader.h
+@@ -56,6 +56,7 @@
+ #include "dsm_fabric.h"
+ #include "flash/tb_cluster.h"
+ #include "gpu_topology.h"
++#include "pipeline_viz_trace.h"
+ #include "smem_service.h"
+ 
+ // #include "../cuda-sim/ptx.tab.h"
+@@ -315,6 +316,9 @@ class shd_warp_t {
+     return true;
+   }
+   void ibuffer_flush() {
++    if (pipeline_viz_trace::is_active()) {
++      pipeline_viz_trace::on_warp_ibuffer_flush(m_shader, m_warp_id, "FLUSH");
++    }
+     for (unsigned i = 0; i < IBUFFER_SIZE; i++) {
+       if (m_ibuffer[i].m_valid) dec_inst_in_pipeline();
+       m_ibuffer[i].m_inst = NULL;
+@@ -323,6 +327,16 @@ class shd_warp_t {
+   }
+   const warp_inst_t *ibuffer_next_inst() { return m_ibuffer[m_next].m_inst; }
+   bool ibuffer_next_valid() { return m_ibuffer[m_next].m_valid; }
++  unsigned get_ibuffer_next_slot() const { return m_next; }
++  bool is_ibuffer_slot_valid(unsigned slot) const {
++    return slot < IBUFFER_SIZE && m_ibuffer[slot].m_valid;
++  }
++  unsigned live_thread_count() const {
++    return static_cast<unsigned>(m_active_threads.count());
++  }
++  unsigned long long live_thread_mask_ull() const {
++    return m_active_threads.to_ullong();
++  }
+   void ibuffer_free() {
+     m_ibuffer[m_next].m_inst = NULL;
+     m_ibuffer[m_next].m_valid = false;
+@@ -344,6 +358,10 @@ class shd_warp_t {
+   }
+   // Same as abandon, but leave the pipeline count for an in-flight load.
+   void stop_issuing() {
++    if (pipeline_viz_trace::is_active()) {
++      pipeline_viz_trace::on_warp_ibuffer_flush(m_shader, m_warp_id,
++                                                "STOP_ISSUING");
++    }
+     m_active_threads.reset();
+     n_completed = m_warp_size;
+     clear_imiss_pending();

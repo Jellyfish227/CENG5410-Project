@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.o
+workloads/hpwl_harness
+_cuobjdump_*
+_app_cuda_version_*
+.DS_Store

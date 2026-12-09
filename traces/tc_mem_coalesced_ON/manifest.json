@@ -1,0 +1,15 @@
+{
+  "workload": "tc_mem_coalesced",
+  "order": "microbench",
+  "case_type": "mem_coalesced",
+  "axes": "n/a",
+  "preprocess_us": 0.0,
+  "description": "Unit-stride coalesced global loads: Pass 1 cold DRAM_MISS vs Pass 2 warm L1_HIT (2 warps)",
+  "num_nets": 0,
+  "num_pins": 768,
+  "grid_dim": 1,
+  "block_dim": 64,
+  "max_abs_err": 1.90735e-06,
+  "mismatches": 0,
+  "nets": []
+}

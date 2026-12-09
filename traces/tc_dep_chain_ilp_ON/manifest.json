@@ -1,0 +1,15 @@
+{
+  "workload": "tc_dep_chain_ilp",
+  "order": "microbench",
+  "case_type": "dep_chain_ilp",
+  "axes": "n/a",
+  "preprocess_us": 0.0,
+  "description": "Serialized SFU/FP/ALU dependency chain vs 4-way independent ILP burst (1 warp)",
+  "num_nets": 0,
+  "num_pins": 10,
+  "grid_dim": 1,
+  "block_dim": 32,
+  "max_abs_err": 0,
+  "mismatches": 0,
+  "nets": []
+}

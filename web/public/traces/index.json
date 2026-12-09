@@ -1,0 +1,167 @@
+{
+  "version": 1,
+  "traces": [
+    {
+      "id": "tc_dep_chain_ilp",
+      "title": "TC1 \u00b7 RAW Dependency Chain vs. 4-Way ILP",
+      "category": "microbench",
+      "subtitle": "1 warp (32 threads) \u00b7 Serialized SFU/FP/ALU chain vs. overlapped ILP burst",
+      "tags": [
+        "SFU",
+        "RAW Chain",
+        "4-Way ILP",
+        "Microbench"
+      ],
+      "url": "./traces/tc_dep_chain_ilp.viz.json",
+      "kernelCycles": 3170,
+      "issuedWarpInsts": 219,
+      "simtEfficiency": 1.0,
+      "activeWarps": 1,
+      "sectorsPerGmemLoad": 2.667
+    },
+    {
+      "id": "tc_mem_coalesced",
+      "title": "TC2 \u00b7 Coalesced Global Memory (DRAM Miss vs. L1 Hit)",
+      "category": "microbench",
+      "subtitle": "2 warps (64 threads) \u00b7 Pass 1 cold misses vs. Pass 2 L1D cache hits",
+      "tags": [
+        "Coalesced GMEM",
+        "DRAM_MISS",
+        "L1_HIT",
+        "Microbench"
+      ],
+      "url": "./traces/tc_mem_coalesced.viz.json",
+      "kernelCycles": 1881,
+      "issuedWarpInsts": 240,
+      "simtEfficiency": 1.0,
+      "activeWarps": 2,
+      "sectorsPerGmemLoad": 3.25
+    },
+    {
+      "id": "tc_mem_strided_gather",
+      "title": "TC3 \u00b7 Uncoalesced Strided Gather (32 Sectors/Load)",
+      "category": "microbench",
+      "subtitle": "2 warps (64 threads) \u00b7 32B-strided gather causing COAL_STALL bursts",
+      "tags": [
+        "Uncoalesced",
+        "MEM_COAL",
+        "32 Sectors/Load",
+        "Microbench"
+      ],
+      "url": "./traces/tc_mem_strided_gather.viz.json",
+      "kernelCycles": 1878,
+      "issuedWarpInsts": 132,
+      "simtEfficiency": 1.0,
+      "activeWarps": 2,
+      "sectorsPerGmemLoad": 17.909
+    },
+    {
+      "id": "tc_smem_bank_barrier",
+      "title": "TC4 \u00b7 CTA Barrier Skew & 32-Way SMEM Bank Conflicts",
+      "category": "microbench",
+      "subtitle": "4 warps (128 threads) \u00b7 Asymmetric __syncthreads() + 32-way bank conflicts",
+      "tags": [
+        "DEP_BARRIER",
+        "BK_CONF",
+        "STL_SMEM",
+        "Microbench"
+      ],
+      "url": "./traces/tc_smem_bank_barrier.viz.json",
+      "kernelCycles": 5642,
+      "issuedWarpInsts": 1328,
+      "simtEfficiency": 1.0,
+      "activeWarps": 4,
+      "sectorsPerGmemLoad": 2.8
+    },
+    {
+      "id": "micro_uniform",
+      "title": "HPWL \u00b7 Micro Uniform (32 Nets \u00d7 Deg 2)",
+      "category": "eda_hpwl",
+      "subtitle": "1 warp \u00b7 Balanced control workload achieving 100.0% SIMT efficiency",
+      "tags": [
+        "DREAMPlace",
+        "100% SIMT",
+        "Baseline",
+        "1-Warp"
+      ],
+      "url": "./traces/micro_uniform.viz.json",
+      "kernelCycles": 1330,
+      "issuedWarpInsts": 80,
+      "simtEfficiency": 1.0,
+      "activeWarps": 1,
+      "sectorsPerGmemLoad": 3.692
+    },
+    {
+      "id": "micro_skewed",
+      "title": "HPWL \u00b7 Micro Skewed (31 \u00d7 Deg 2 + Lane 31 \u00d7 Deg 18)",
+      "category": "eda_hpwl",
+      "subtitle": "1 warp \u00b7 Single hub net leaves 31 lanes masked (37.0% SIMT efficiency)",
+      "tags": [
+        "DREAMPlace",
+        "Lane-31 Tail",
+        "SIMT Divergence",
+        "1-Warp"
+      ],
+      "url": "./traces/micro_skewed.viz.json",
+      "kernelCycles": 3388,
+      "issuedWarpInsts": 229,
+      "simtEfficiency": 0.369678,
+      "activeWarps": 1,
+      "sectorsPerGmemLoad": 1.778
+    },
+    {
+      "id": "balanced_512_orig",
+      "title": "HPWL \u00b7 Balanced 512 Nets (Deg 3\u20135, Original)",
+      "category": "eda_hpwl",
+      "subtitle": "16 warps \u00b7 512 nets, 2,048 pins, mean deg 4.00 \u00b7 70.3% SIMT eff \u00b7 2,978 cyc",
+      "tags": [
+        "DREAMPlace",
+        "512 Nets",
+        "Balanced",
+        "16 Warps"
+      ],
+      "url": "./traces/balanced_512_orig.viz.json",
+      "kernelCycles": 2978,
+      "issuedWarpInsts": 2144,
+      "simtEfficiency": 0.703358,
+      "activeWarps": 16,
+      "sectorsPerGmemLoad": 9.644
+    },
+    {
+      "id": "skewed_512_orig",
+      "title": "HPWL \u00b7 Skewed 512 Nets (Deg 2\u201368, Original Order)",
+      "category": "eda_hpwl",
+      "subtitle": "16 warps \u00b7 Same 512 nets & 2,048 pins \u00b7 29.1% SIMT eff \u00b7 10,598 cyc",
+      "tags": [
+        "DREAMPlace",
+        "512 Nets",
+        "Heavy Skew",
+        "Baseline"
+      ],
+      "url": "./traces/skewed_512_orig.viz.json",
+      "kernelCycles": 10598,
+      "issuedWarpInsts": 5384,
+      "simtEfficiency": 0.29114,
+      "activeWarps": 16,
+      "sectorsPerGmemLoad": 3.397
+    },
+    {
+      "id": "skewed_512_grouped",
+      "title": "HPWL \u00b7 Skewed 512 Nets (Degree-Grouped Order)",
+      "category": "eda_hpwl",
+      "subtitle": "16 warps \u00b7 Reordered desc \u00b7 78.7% SIMT eff (-88.9% inactive slots) \u00b7 30.3 us prep",
+      "tags": [
+        "DREAMPlace",
+        "Degree-Grouped",
+        "78.7% SIMT",
+        "Optimization"
+      ],
+      "url": "./traces/skewed_512_grouped.viz.json",
+      "kernelCycles": 10556,
+      "issuedWarpInsts": 1991,
+      "simtEfficiency": 0.787293,
+      "activeWarps": 16,
+      "sectorsPerGmemLoad": 9.225
+    }
+  ]
+}

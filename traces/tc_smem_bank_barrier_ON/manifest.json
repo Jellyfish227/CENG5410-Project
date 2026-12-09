@@ -1,0 +1,15 @@
+{
+  "workload": "tc_smem_bank_barrier",
+  "order": "microbench",
+  "case_type": "smem_bank_barrier",
+  "axes": "n/a",
+  "preprocess_us": 0.0,
+  "description": "Asymmetric __syncthreads() barrier wait (Warps 0..2 wait on Warp 3) + 32-way shared bank conflicts",
+  "num_nets": 0,
+  "num_pins": 1024,
+  "grid_dim": 1,
+  "block_dim": 128,
+  "max_abs_err": 3.8147e-06,
+  "mismatches": 0,
+  "nets": []
+}

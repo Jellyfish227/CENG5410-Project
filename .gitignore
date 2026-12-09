@@ -2,6 +2,10 @@ __pycache__/
 *.pyc
 *.o
 workloads/hpwl_harness
+workloads/pipeline_microbench
+*.tsv
 _cuobjdump_*
 _app_cuda_version_*
 .DS_Store
+web/node_modules/
+web/dist/

@@ -1,0 +1,21 @@
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function '_Z19k_smem_bank_barrierPKfPfiiii' for 'sm_70'
+ptxas info    : Function properties for _Z19k_smem_bank_barrierPKfPfiiii
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 14 registers, used 1 barriers, 4096 bytes smem, 384 bytes cmem[0]
+ptxas info    : Compile time = 5.857 ms
+ptxas info    : Compiling entry function '_Z20k_mem_strided_gatherPKfPfiii' for 'sm_70'
+ptxas info    : Function properties for _Z20k_mem_strided_gatherPKfPfiii
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 12 registers, used 0 barriers, 380 bytes cmem[0]
+ptxas info    : Compile time = 2.007 ms
+ptxas info    : Compiling entry function '_Z15k_mem_coalescedPKfPfii' for 'sm_70'
+ptxas info    : Function properties for _Z15k_mem_coalescedPKfPfii
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 14 registers, used 0 barriers, 376 bytes cmem[0]
+ptxas info    : Compile time = 2.578 ms
+ptxas info    : Compiling entry function '_Z15k_dep_chain_ilpPKfPfii' for 'sm_70'
+ptxas info    : Function properties for _Z15k_dep_chain_ilpPKfPfii
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 18 registers, used 0 barriers, 376 bytes cmem[0]
+ptxas info    : Compile time = 4.353 ms

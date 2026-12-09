@@ -1,0 +1,7028 @@
+Kanata	0004
+C=	5001
+I	0	3	0
+L	0	0	[W00 32/32] 0x228 ld.param.u64 %rd11, [_Z15k_mem_co...
+L	0	1	pc=0x228 op=LD space=PARAM sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r58 in=-\nsrc=pipeline_microbench.sm_70.ptx:162\nptx=ld.param.u64 %rd11, [_Z15k_mem_coalescedPKfPfii_param_0]
+I	1	4	0
+L	1	0	[W00 32/32] 0x230 ld.param.u64 %rd10, [_Z15k_mem_co...
+L	1	1	pc=0x230 op=LD space=PARAM sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r57 in=-\nsrc=pipeline_microbench.sm_70.ptx:163\nptx=ld.param.u64 %rd10, [_Z15k_mem_coalescedPKfPfii_param_1]
+I	2	1	1
+L	2	0	[W01 32/32] 0x228 ld.param.u64 %rd11, [_Z15k_mem_co...
+L	2	1	pc=0x228 op=LD space=PARAM sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r58 in=-\nsrc=pipeline_microbench.sm_70.ptx:162\nptx=ld.param.u64 %rd11, [_Z15k_mem_coalescedPKfPfii_param_0]
+I	3	2	1
+L	3	0	[W01 32/32] 0x230 ld.param.u64 %rd10, [_Z15k_mem_co...
+L	3	1	pc=0x230 op=LD space=PARAM sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r57 in=-\nsrc=pipeline_microbench.sm_70.ptx:163\nptx=ld.param.u64 %rd10, [_Z15k_mem_coalescedPKfPfii_param_1]
+S	0	0	D
+S	1	0	D
+S	2	0	D
+S	3	0	D
+C	1
+E	0	0	D
+E	1	0	D
+E	2	0	D
+E	3	0	D
+S	0	0	IS
+L	0	2	Issued to MEM
+S	0	3	LANES_32
+L	0	2	active=32/32 live=32/32 mask=0xffffffff
+S	1	0	SCH
+L	1	2	In ibuffer / scheduler wait
+S	2	0	IS
+L	2	2	Issued to MEM
+S	2	3	LANES_32
+L	2	2	active=32/32 live=32/32 mask=0xffffffff
+S	3	0	SCH
+L	3	2	In ibuffer / scheduler wait
+C	1
+I	4	7	0
+L	4	0	[W00 32/32] 0x238 ld.param.u32 %r9, [_Z15k_mem_coal...
+L	4	1	pc=0x238 op=LD space=PARAM sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r36 in=-\nsrc=pipeline_microbench.sm_70.ptx:164\nptx=ld.param.u32 %r9, [_Z15k_mem_coalescedPKfPfii_param_2]
+I	5	8	0
+L	5	0	[W00 32/32] 0x240 ld.param.u32 %r10, [_Z15k_mem_coa...
+L	5	1	pc=0x240 op=LD space=PARAM sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r37 in=-\nsrc=pipeline_microbench.sm_70.ptx:165\nptx=ld.param.u32 %r10, [_Z15k_mem_coalescedPKfPfii_param_3]
+I	6	5	1
+L	6	0	[W01 32/32] 0x238 ld.param.u32 %r9, [_Z15k_mem_coal...
+L	6	1	pc=0x238 op=LD space=PARAM sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r36 in=-\nsrc=pipeline_microbench.sm_70.ptx:164\nptx=ld.param.u32 %r9, [_Z15k_mem_coalescedPKfPfii_param_2]
+I	7	6	1
+L	7	0	[W01 32/32] 0x240 ld.param.u32 %r10, [_Z15k_mem_coa...
+L	7	1	pc=0x240 op=LD space=PARAM sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r37 in=-\nsrc=pipeline_microbench.sm_70.ptx:165\nptx=ld.param.u32 %r10, [_Z15k_mem_coalescedPKfPfii_param_3]
+E	0	0	IS
+E	1	0	SCH
+E	2	0	IS
+E	3	0	SCH
+S	0	0	OC
+L	0	2	Operand Collector ready
+S	1	0	IS
+L	1	2	Issued to MEM
+S	1	3	LANES_32
+L	1	2	active=32/32 live=32/32 mask=0xffffffff
+S	2	0	OC
+L	2	2	Operand Collector ready
+S	3	0	IS
+L	3	2	Issued to MEM
+S	3	3	LANES_32
+L	3	2	active=32/32 live=32/32 mask=0xffffffff
+S	4	0	D
+S	5	0	D
+S	6	0	D
+S	7	0	D
+C	1
+E	2	0	OC
+E	3	0	IS
+E	4	0	D
+E	5	0	D
+E	6	0	D
+E	7	0	D
+S	2	0	X_MEM
+L	2	2	unit=X_MEM acc=1
+S	3	0	OC
+L	3	2	Operand Collector ready
+S	4	0	IS
+L	4	2	Issued to MEM
+S	4	3	LANES_32
+L	4	2	active=32/32 live=32/32 mask=0xffffffff
+S	5	0	SCH
+L	5	2	In ibuffer / scheduler wait
+S	6	0	IS
+L	6	2	Issued to MEM
+S	6	3	LANES_32
+L	6	2	active=32/32 live=32/32 mask=0xffffffff
+S	7	0	SCH
+L	7	2	In ibuffer / scheduler wait
+C	1
+I	8	11	0
+L	8	0	[W00 32/32] 0x248 cvta.to.global.u64 %rd1, %rd11
+L	8	1	pc=0x248 op=ALU space=GLOBAL sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r48 in=r58\nsrc=pipeline_microbench.sm_70.ptx:167\nptx=cvta.to.global.u64 %rd1, %rd11
+I	9	12	0
+L	9	0	[W00 32/32] 0x250 mov.u32 %r1, %ntid.x
+L	9	1	pc=0x250 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r28 in=-\nsrc=pipeline_microbench.sm_70.ptx:168\nptx=mov.u32 %r1, %ntid.x
+I	10	9	1
+L	10	0	[W01 32/32] 0x248 cvta.to.global.u64 %rd1, %rd11
+L	10	1	pc=0x248 op=ALU space=GLOBAL sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r48 in=r58\nsrc=pipeline_microbench.sm_70.ptx:167\nptx=cvta.to.global.u64 %rd1, %rd11
+I	11	10	1
+L	11	0	[W01 32/32] 0x250 mov.u32 %r1, %ntid.x
+L	11	1	pc=0x250 op=ALU space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r28 in=-\nsrc=pipeline_microbench.sm_70.ptx:168\nptx=mov.u32 %r1, %ntid.x
+E	0	0	OC
+E	1	0	IS
+E	2	0	X_MEM
+E	2	3	LANES_32
+E	5	0	SCH
+E	7	0	SCH
+S	0	0	X_MEM
+L	0	2	unit=X_MEM acc=1
+S	1	0	OC
+L	1	2	Operand Collector ready
+S	2	0	WB
+L	2	2	Completed / Writeback
+S	5	0	IS
+L	5	2	Issued to MEM
+S	5	3	LANES_32
+L	5	2	active=32/32 live=32/32 mask=0xffffffff
+S	7	0	IS
+L	7	2	Issued to MEM
+S	7	3	LANES_32
+L	7	2	active=32/32 live=32/32 mask=0xffffffff
+S	8	0	D
+S	9	0	D
+S	10	0	D
+S	11	0	D
+C	1
+E	0	0	X_MEM
+E	0	3	LANES_32
+E	1	0	OC
+E	2	0	WB
+E	4	0	IS
+E	8	0	D
+E	9	0	D
+E	10	0	D
+E	11	0	D
+S	0	0	WB
+L	0	2	Completed / Writeback
+S	1	0	X_MEM
+L	1	2	unit=X_MEM acc=1
+S	4	0	OC
+L	4	2	Operand Collector ready
+S	8	0	IS
+L	8	2	Issued to INT
+S	8	3	LANES_32
+L	8	2	active=32/32 live=32/32 mask=0xffffffff
+S	9	0	SCH
+L	9	2	In ibuffer / scheduler wait
+S	10	0	IS
+L	10	2	Issued to INT
+S	10	3	LANES_32
+L	10	2	active=32/32 live=32/32 mask=0xffffffff
+S	11	0	SCH
+L	11	2	In ibuffer / scheduler wait
+R	2	0	0
+C	1
+I	12	15	0
+L	12	0	[W00 32/32] 0x258 mov.u32 %r11, %ctaid.x
+L	12	1	pc=0x258 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r38 in=-\nsrc=pipeline_microbench.sm_70.ptx:169\nptx=mov.u32 %r11, %ctaid.x
+I	13	16	0
+L	13	0	[W00 32/32] 0x260 mul.lo.s32 %r2, %r11, %r1
+L	13	1	pc=0x260 op=INT space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r29 in=r38,r28\nsrc=pipeline_microbench.sm_70.ptx:170\nptx=mul.lo.s32 %r2, %r11, %r1
+I	14	13	1
+L	14	0	[W01 32/32] 0x258 mov.u32 %r11, %ctaid.x
+L	14	1	pc=0x258 op=ALU space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r38 in=-\nsrc=pipeline_microbench.sm_70.ptx:169\nptx=mov.u32 %r11, %ctaid.x
+I	15	14	1
+L	15	0	[W01 32/32] 0x260 mul.lo.s32 %r2, %r11, %r1
+L	15	1	pc=0x260 op=INT space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r29 in=r38,r28\nsrc=pipeline_microbench.sm_70.ptx:170\nptx=mul.lo.s32 %r2, %r11, %r1
+E	0	0	WB
+E	1	0	X_MEM
+E	1	3	LANES_32
+E	3	0	OC
+E	7	0	IS
+E	9	0	SCH
+E	11	0	SCH
+S	1	0	WB
+L	1	2	Completed / Writeback
+S	3	0	X_MEM
+L	3	2	unit=X_MEM acc=1
+S	7	0	OC
+L	7	2	Operand Collector ready
+S	9	0	IS
+L	9	2	Issued to INT
+S	9	3	LANES_32
+L	9	2	active=32/32 live=32/32 mask=0xffffffff
+S	11	0	IS
+L	11	2	Issued to INT
+S	11	3	LANES_32
+L	11	2	active=32/32 live=32/32 mask=0xffffffff
+S	12	0	D
+S	13	0	D
+S	14	0	D
+S	15	0	D
+R	0	1	0
+C	1
+E	1	0	WB
+E	3	0	X_MEM
+E	3	3	LANES_32
+E	4	0	OC
+E	5	0	IS
+E	8	0	IS
+E	10	0	IS
+E	12	0	D
+E	13	0	D
+E	14	0	D
+E	15	0	D
+S	3	0	WB
+L	3	2	Completed / Writeback
+S	4	0	X_MEM
+L	4	2	unit=X_MEM acc=1
+S	5	0	OC
+L	5	2	Operand Collector ready
+S	8	0	OC
+L	8	2	Operand Collector ready
+S	10	0	OC
+L	10	2	Operand Collector ready
+S	12	0	IS
+L	12	2	Issued to INT
+S	12	3	LANES_32
+L	12	2	active=32/32 live=32/32 mask=0xffffffff
+S	13	0	SCH
+L	13	2	In ibuffer / scheduler wait
+S	14	0	IS
+L	14	2	Issued to INT
+S	14	3	LANES_32
+L	14	2	active=32/32 live=32/32 mask=0xffffffff
+S	15	0	SCH
+L	15	2	In ibuffer / scheduler wait
+R	1	2	0
+C	1
+E	3	0	WB
+E	4	0	X_MEM
+E	4	3	LANES_32
+E	5	0	OC
+E	8	0	OC
+E	9	0	IS
+E	10	0	OC
+E	11	0	IS
+S	4	0	WB
+L	4	2	Completed / Writeback
+S	5	0	X_MEM
+L	5	2	unit=X_MEM acc=1
+S	8	0	X_ALU
+L	8	2	unit=X_ALU acc=0
+S	9	0	OC
+L	9	2	Operand Collector ready
+S	10	0	X_ALU
+L	10	2	unit=X_ALU acc=0
+S	11	0	OC
+L	11	2	Operand Collector ready
+S	13	1	STL_ALU
+L	13	2	DEP_SCOREBOARD:SP_INT (r28:uid11:seq12:SP_INT,r38:uid13:seq15:SP_INT), DEP_SCOREBOARD:SP_INT (r38:uid13:seq15:SP_INT)
+S	15	1	STL_ALU
+L	15	2	DEP_SCOREBOARD:SP_INT (r28:uid12:seq10:SP_INT,r38:uid14:seq13:SP_INT), DEP_SCOREBOARD:SP_INT (r38:uid14:seq13:SP_INT)
+W	8	0	0
+W	10	2	0
+R	3	3	0
+C	1
+E	4	0	WB
+E	5	0	X_MEM
+E	5	3	LANES_32
+E	6	0	IS
+E	7	0	OC
+E	9	0	OC
+E	11	0	OC
+E	12	0	IS
+E	14	0	IS
+S	5	0	WB
+L	5	2	Completed / Writeback
+S	6	0	OC
+L	6	2	Operand Collector ready
+S	7	0	X_MEM
+L	7	2	unit=X_MEM acc=1
+S	9	0	X_ALU
+L	9	2	unit=X_ALU acc=0
+S	11	0	X_ALU
+L	11	2	unit=X_ALU acc=0
+S	12	0	OC
+L	12	2	Operand Collector ready
+S	14	0	OC
+L	14	2	Operand Collector ready
+R	4	4	0
+C	1
+E	5	0	WB
+E	6	0	OC
+E	7	0	X_MEM
+E	7	3	LANES_32
+E	12	0	OC
+E	14	0	OC
+S	6	0	X_MEM
+L	6	2	unit=X_MEM acc=1
+S	7	0	WB
+L	7	2	Completed / Writeback
+S	12	0	X_ALU
+L	12	2	unit=X_ALU acc=0
+S	14	0	X_ALU
+L	14	2	unit=X_ALU acc=0
+R	5	5	0
+C	1
+E	6	0	X_MEM
+E	6	3	LANES_32
+E	7	0	WB
+E	8	0	X_ALU
+E	8	3	LANES_32
+E	10	0	X_ALU
+E	10	3	LANES_32
+S	6	0	WB
+L	6	2	Completed / Writeback
+S	8	0	WB
+L	8	2	Completed / Writeback
+S	10	0	WB
+L	10	2	Completed / Writeback
+R	7	6	0
+C	1
+E	6	0	WB
+E	8	0	WB
+E	9	0	X_ALU
+E	9	3	LANES_32
+E	10	0	WB
+E	11	0	X_ALU
+E	11	3	LANES_32
+S	9	0	WB
+L	9	2	Completed / Writeback
+S	11	0	WB
+L	11	2	Completed / Writeback
+R	6	7	0
+R	8	8	0
+R	10	9	0
+C	1
+I	16	19	0
+L	16	0	[W00 32/32] 0x268 mov.u32 %r3, %tid.x
+L	16	1	pc=0x268 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r30 in=-\nsrc=pipeline_microbench.sm_70.ptx:171\nptx=mov.u32 %r3, %tid.x
+I	17	20	0
+L	17	0	[W00 32/32] 0x270 add.s32 %r4, %r2, %r3
+L	17	1	pc=0x270 op=INT space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r31 in=r29,r30\nsrc=pipeline_microbench.sm_70.ptx:172\nptx=add.s32 %r4, %r2, %r3
+I	18	17	1
+L	18	0	[W01 32/32] 0x268 mov.u32 %r3, %tid.x
+L	18	1	pc=0x268 op=ALU space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r30 in=-\nsrc=pipeline_microbench.sm_70.ptx:171\nptx=mov.u32 %r3, %tid.x
+I	19	18	1
+L	19	0	[W01 32/32] 0x270 add.s32 %r4, %r2, %r3
+L	19	1	pc=0x270 op=INT space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r31 in=r29,r30\nsrc=pipeline_microbench.sm_70.ptx:172\nptx=add.s32 %r4, %r2, %r3
+E	9	0	WB
+E	11	0	WB
+E	12	0	X_ALU
+E	12	3	LANES_32
+E	13	0	SCH
+E	13	1	STL_ALU
+E	14	0	X_ALU
+E	14	3	LANES_32
+E	15	0	SCH
+E	15	1	STL_ALU
+S	12	0	WB
+L	12	2	Completed / Writeback
+S	13	0	IS
+L	13	2	Issued to INT
+S	13	3	LANES_32
+L	13	2	active=32/32 live=32/32 mask=0xffffffff
+S	14	0	WB
+L	14	2	Completed / Writeback
+S	15	0	IS
+L	15	2	Issued to INT
+S	15	3	LANES_32
+L	15	2	active=32/32 live=32/32 mask=0xffffffff
+S	16	0	D
+S	17	0	D
+S	18	0	D
+S	19	0	D
+R	9	10	0
+R	11	11	0
+C	1
+E	12	0	WB
+E	14	0	WB
+E	16	0	D
+E	17	0	D
+E	18	0	D
+E	19	0	D
+S	16	0	IS
+L	16	2	Issued to INT
+S	16	3	LANES_32
+L	16	2	active=32/32 live=32/32 mask=0xffffffff
+S	17	0	SCH
+L	17	2	In ibuffer / scheduler wait
+S	18	0	IS
+L	18	2	Issued to INT
+S	18	3	LANES_32
+L	18	2	active=32/32 live=32/32 mask=0xffffffff
+S	19	0	SCH
+L	19	2	In ibuffer / scheduler wait
+R	12	12	0
+R	14	13	0
+C	1
+E	13	0	IS
+E	15	0	IS
+S	13	0	OC
+L	13	2	Operand Collector ready
+S	15	0	OC
+L	15	2	Operand Collector ready
+S	17	1	STL_ALU
+L	17	2	DEP_SCOREBOARD:SP_INT (r29:uid16:seq16:SP_INT,r30:uid17:seq19:SP_INT), DEP_SCOREBOARD:SP_INT (r29:uid16:seq16:SP_INT)
+S	19	1	STL_ALU
+L	19	2	DEP_SCOREBOARD:SP_INT (r29:uid15:seq14:SP_INT,r30:uid18:seq17:SP_INT), DEP_SCOREBOARD:SP_INT (r29:uid15:seq14:SP_INT)
+C	1
+E	13	0	OC
+E	15	0	OC
+E	16	0	IS
+E	18	0	IS
+S	13	0	X_ALU
+L	13	2	unit=X_ALU acc=0
+S	15	0	X_ALU
+L	15	2	unit=X_ALU acc=0
+S	16	0	OC
+L	16	2	Operand Collector ready
+S	18	0	OC
+L	18	2	Operand Collector ready
+W	13	9	0
+W	13	12	0
+W	15	11	0
+W	15	14	0
+C	2
+E	16	0	OC
+E	18	0	OC
+S	16	0	X_ALU
+L	16	2	unit=X_ALU acc=0
+S	18	0	X_ALU
+L	18	2	unit=X_ALU acc=0
+C	3
+E	16	0	X_ALU
+E	16	3	LANES_32
+E	18	0	X_ALU
+E	18	3	LANES_32
+S	16	0	WB
+L	16	2	Completed / Writeback
+S	18	0	WB
+L	18	2	Completed / Writeback
+C	1
+I	20	23	0
+L	20	0	[W00 32/32] 0x278 setp.lt.s32 %p1, %r10, 1
+L	20	1	pc=0x278 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r2 in=r37\nsrc=pipeline_microbench.sm_70.ptx:174\nptx=setp.lt.s32 %p1, %r10, 1
+I	21	24	0
+L	21	0	[W00 32/32] 0x280 mov.f32 %f19, 0f00000000
+L	21	1	pc=0x280 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r26 in=-\nsrc=pipeline_microbench.sm_70.ptx:175\nptx=mov.f32 %f19, 0f00000000
+I	22	21	1
+L	22	0	[W01 32/32] 0x278 setp.lt.s32 %p1, %r10, 1
+L	22	1	pc=0x278 op=ALU space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r2 in=r37\nsrc=pipeline_microbench.sm_70.ptx:174\nptx=setp.lt.s32 %p1, %r10, 1
+I	23	22	1
+L	23	0	[W01 32/32] 0x280 mov.f32 %f19, 0f00000000
+L	23	1	pc=0x280 op=ALU space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r26 in=-\nsrc=pipeline_microbench.sm_70.ptx:175\nptx=mov.f32 %f19, 0f00000000
+E	13	0	X_ALU
+E	13	3	LANES_32
+E	15	0	X_ALU
+E	15	3	LANES_32
+E	16	0	WB
+E	17	0	SCH
+E	17	1	STL_ALU
+E	18	0	WB
+E	19	0	SCH
+E	19	1	STL_ALU
+S	13	0	WB
+L	13	2	Completed / Writeback
+S	15	0	WB
+L	15	2	Completed / Writeback
+S	17	0	IS
+L	17	2	Issued to INT
+S	17	3	LANES_32
+L	17	2	active=32/32 live=32/32 mask=0xffffffff
+S	19	0	IS
+L	19	2	Issued to INT
+S	19	3	LANES_32
+L	19	2	active=32/32 live=32/32 mask=0xffffffff
+S	20	0	D
+S	21	0	D
+S	22	0	D
+S	23	0	D
+R	16	14	0
+R	18	15	0
+C	1
+E	13	0	WB
+E	15	0	WB
+E	20	0	D
+E	21	0	D
+E	22	0	D
+E	23	0	D
+S	20	0	IS
+L	20	2	Issued to INT
+S	20	3	LANES_32
+L	20	2	active=32/32 live=32/32 mask=0xffffffff
+S	21	0	SCH
+L	21	2	In ibuffer / scheduler wait
+S	22	0	IS
+L	22	2	Issued to INT
+S	22	3	LANES_32
+L	22	2	active=32/32 live=32/32 mask=0xffffffff
+S	23	0	SCH
+L	23	2	In ibuffer / scheduler wait
+R	13	16	0
+R	15	17	0
+C	1
+I	24	27	0
+L	24	0	[W00 32/32] 0x288 mov.f32 %f17, %f19
+L	24	1	pc=0x288 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r24 in=r26\nsrc=pipeline_microbench.sm_70.ptx:176\nptx=mov.f32 %f17, %f19
+I	25	28	0
+L	25	0	[W00 32/32] 0x290 @%p1 bra $L__BB1_3
+L	25	1	pc=0x290 op=BRANCH space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=- in=r2\nsrc=pipeline_microbench.sm_70.ptx:177\nptx=@%p1 bra $L__BB1_3
+I	26	25	1
+L	26	0	[W01 32/32] 0x288 mov.f32 %f17, %f19
+L	26	1	pc=0x288 op=ALU space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r24 in=r26\nsrc=pipeline_microbench.sm_70.ptx:176\nptx=mov.f32 %f17, %f19
+I	27	26	1
+L	27	0	[W01 32/32] 0x290 @%p1 bra $L__BB1_3
+L	27	1	pc=0x290 op=BRANCH space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=- in=r2\nsrc=pipeline_microbench.sm_70.ptx:177\nptx=@%p1 bra $L__BB1_3
+E	17	0	IS
+E	19	0	IS
+E	21	0	SCH
+E	23	0	SCH
+S	17	0	OC
+L	17	2	Operand Collector ready
+S	19	0	OC
+L	19	2	Operand Collector ready
+S	21	0	IS
+L	21	2	Issued to INT
+S	21	3	LANES_32
+L	21	2	active=32/32 live=32/32 mask=0xffffffff
+S	23	0	IS
+L	23	2	Issued to INT
+S	23	3	LANES_32
+L	23	2	active=32/32 live=32/32 mask=0xffffffff
+S	24	0	D
+S	25	0	D
+S	26	0	D
+S	27	0	D
+C	1
+E	17	0	OC
+E	19	0	OC
+E	20	0	IS
+E	22	0	IS
+E	24	0	D
+E	25	0	D
+E	26	0	D
+E	27	0	D
+S	17	0	X_ALU
+L	17	2	unit=X_ALU acc=0
+S	19	0	X_ALU
+L	19	2	unit=X_ALU acc=0
+S	20	0	OC
+L	20	2	Operand Collector ready
+S	22	0	OC
+L	22	2	Operand Collector ready
+S	24	0	SCH
+L	24	2	In ibuffer / scheduler wait
+S	24	1	STL_ALU
+L	24	2	DEP_SCOREBOARD:SP_INT (r26:uid23:seq24:SP_INT)
+S	25	0	SCH
+L	25	2	In ibuffer / scheduler wait
+S	26	0	SCH
+L	26	2	In ibuffer / scheduler wait
+S	26	1	STL_ALU
+L	26	2	DEP_SCOREBOARD:SP_INT (r26:uid24:seq22:SP_INT)
+S	27	0	SCH
+L	27	2	In ibuffer / scheduler wait
+W	17	13	0
+W	17	16	0
+W	19	15	0
+W	19	18	0
+C	2
+E	20	0	OC
+E	21	0	IS
+E	22	0	OC
+E	23	0	IS
+S	20	0	X_ALU
+L	20	2	unit=X_ALU acc=0
+S	21	0	OC
+L	21	2	Operand Collector ready
+S	22	0	X_ALU
+L	22	2	unit=X_ALU acc=0
+S	23	0	OC
+L	23	2	Operand Collector ready
+W	20	5	0
+W	22	7	0
+C	2
+E	21	0	OC
+E	23	0	OC
+S	21	0	X_ALU
+L	21	2	unit=X_ALU acc=0
+S	23	0	X_ALU
+L	23	2	unit=X_ALU acc=0
+C	1
+E	20	0	X_ALU
+E	20	3	LANES_32
+E	22	0	X_ALU
+E	22	3	LANES_32
+S	20	0	WB
+L	20	2	Completed / Writeback
+S	22	0	WB
+L	22	2	Completed / Writeback
+C	1
+E	17	0	X_ALU
+E	17	3	LANES_32
+E	19	0	X_ALU
+E	19	3	LANES_32
+E	20	0	WB
+E	22	0	WB
+S	17	0	WB
+L	17	2	Completed / Writeback
+S	19	0	WB
+L	19	2	Completed / Writeback
+R	20	18	0
+R	22	19	0
+C	1
+E	17	0	WB
+E	19	0	WB
+E	21	0	X_ALU
+E	21	3	LANES_32
+E	23	0	X_ALU
+E	23	3	LANES_32
+E	24	0	SCH
+E	24	1	STL_ALU
+E	26	0	SCH
+E	26	1	STL_ALU
+S	21	0	WB
+L	21	2	Completed / Writeback
+S	23	0	WB
+L	23	2	Completed / Writeback
+S	24	0	IS
+L	24	2	Issued to INT
+S	24	3	LANES_32
+L	24	2	active=32/32 live=32/32 mask=0xffffffff
+S	26	0	IS
+L	26	2	Issued to INT
+S	26	3	LANES_32
+L	26	2	active=32/32 live=32/32 mask=0xffffffff
+R	17	20	0
+R	19	21	0
+C	1
+I	28	31	0
+L	28	0	[W00 32/32] 0x298 mul.wide.s32 %rd12, %r4, 4
+L	28	1	pc=0x298 op=INT space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r59 in=r31\nsrc=pipeline_microbench.sm_70.ptx:179\nptx=mul.wide.s32 %rd12, %r4, 4
+I	29	32	0
+L	29	0	[W00 32/32] 0x2a0 add.s64 %rd17, %rd1, %rd12
+L	29	1	pc=0x2a0 op=INT space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r64 in=r48,r59\nsrc=pipeline_microbench.sm_70.ptx:180\nptx=add.s64 %rd17, %rd1, %rd12
+I	30	29	1
+L	30	0	[W01 32/32] 0x298 mul.wide.s32 %rd12, %r4, 4
+L	30	1	pc=0x298 op=INT space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r59 in=r31\nsrc=pipeline_microbench.sm_70.ptx:179\nptx=mul.wide.s32 %rd12, %r4, 4
+I	31	30	1
+L	31	0	[W01 32/32] 0x2a0 add.s64 %rd17, %rd1, %rd12
+L	31	1	pc=0x2a0 op=INT space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r64 in=r48,r59\nsrc=pipeline_microbench.sm_70.ptx:180\nptx=add.s64 %rd17, %rd1, %rd12
+E	21	0	WB
+E	23	0	WB
+E	25	0	SCH
+E	27	0	SCH
+S	25	0	IS
+L	25	2	Issued to INT
+S	25	3	LANES_32
+L	25	2	active=32/32 live=32/32 mask=0xffffffff
+S	27	0	IS
+L	27	2	Issued to INT
+S	27	3	LANES_32
+L	27	2	active=32/32 live=32/32 mask=0xffffffff
+S	28	0	D
+S	29	0	D
+S	30	0	D
+S	31	0	D
+R	21	22	0
+R	23	23	0
+C	1
+E	24	0	IS
+E	26	0	IS
+E	28	0	D
+E	29	0	D
+E	30	0	D
+E	31	0	D
+S	24	0	OC
+L	24	2	Operand Collector ready
+S	26	0	OC
+L	26	2	Operand Collector ready
+S	28	0	IS
+L	28	2	Issued to INT
+S	28	3	LANES_32
+L	28	2	active=32/32 live=32/32 mask=0xffffffff
+S	29	0	SCH
+L	29	2	In ibuffer / scheduler wait
+S	30	0	IS
+L	30	2	Issued to INT
+S	30	3	LANES_32
+L	30	2	active=32/32 live=32/32 mask=0xffffffff
+S	31	0	SCH
+L	31	2	In ibuffer / scheduler wait
+C	1
+E	24	0	OC
+E	25	0	IS
+E	26	0	OC
+E	27	0	IS
+S	24	0	X_ALU
+L	24	2	unit=X_ALU acc=0
+S	25	0	OC
+L	25	2	Operand Collector ready
+S	26	0	X_ALU
+L	26	2	unit=X_ALU acc=0
+S	27	0	OC
+L	27	2	Operand Collector ready
+S	29	1	STL_ALU
+L	29	2	DEP_SCOREBOARD:SP_INT (r59:uid29:seq31:SP_INT)
+S	31	1	STL_ALU
+L	31	2	DEP_SCOREBOARD:SP_INT (r59:uid30:seq29:SP_INT)
+W	24	21	0
+W	26	23	0
+C	1
+E	25	0	OC
+E	27	0	OC
+E	28	0	IS
+E	30	0	IS
+S	25	0	X_ALU
+L	25	2	unit=X_ALU acc=0
+S	27	0	X_ALU
+L	27	2	unit=X_ALU acc=0
+S	28	0	OC
+L	28	2	Operand Collector ready
+S	30	0	OC
+L	30	2	Operand Collector ready
+W	25	20	0
+W	27	22	0
+C	1
+E	28	0	OC
+E	30	0	OC
+S	28	0	X_ALU
+L	28	2	unit=X_ALU acc=0
+S	30	0	X_ALU
+L	30	2	unit=X_ALU acc=0
+W	28	17	0
+W	30	19	0
+C	1
+E	24	0	X_ALU
+E	24	3	LANES_32
+E	26	0	X_ALU
+E	26	3	LANES_32
+S	24	0	WB
+L	24	2	Completed / Writeback
+S	26	0	WB
+L	26	2	Completed / Writeback
+C	1
+E	24	0	WB
+E	25	0	X_ALU
+E	25	3	LANES_32
+E	26	0	WB
+E	27	0	X_ALU
+E	27	3	LANES_32
+S	25	0	WB
+L	25	2	Completed / Writeback
+S	27	0	WB
+L	27	2	Completed / Writeback
+R	24	24	0
+R	26	25	0
+C	1
+E	25	0	WB
+E	27	0	WB
+R	25	26	0
+R	27	27	0
+C	3
+I	32	35	0
+L	32	0	[W00 32/32] 0x2a8 mul.wide.s32 %rd3, %r1, 4
+L	32	1	pc=0x2a8 op=INT space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r50 in=r28\nsrc=pipeline_microbench.sm_70.ptx:181\nptx=mul.wide.s32 %rd3, %r1, 4
+I	33	36	0
+L	33	0	[W00 32/32] 0x2b0 mov.f32 %f17, 0f00000000
+L	33	1	pc=0x2b0 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r24 in=-\nsrc=pipeline_microbench.sm_70.ptx:182\nptx=mov.f32 %f17, 0f00000000
+I	34	33	1
+L	34	0	[W01 32/32] 0x2a8 mul.wide.s32 %rd3, %r1, 4
+L	34	1	pc=0x2a8 op=INT space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r50 in=r28\nsrc=pipeline_microbench.sm_70.ptx:181\nptx=mul.wide.s32 %rd3, %r1, 4
+I	35	34	1
+L	35	0	[W01 32/32] 0x2b0 mov.f32 %f17, 0f00000000
+L	35	1	pc=0x2b0 op=ALU space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r24 in=-\nsrc=pipeline_microbench.sm_70.ptx:182\nptx=mov.f32 %f17, 0f00000000
+E	28	0	X_ALU
+E	28	3	LANES_32
+E	29	0	SCH
+E	29	1	STL_ALU
+E	30	0	X_ALU
+E	30	3	LANES_32
+E	31	0	SCH
+E	31	1	STL_ALU
+S	28	0	WB
+L	28	2	Completed / Writeback
+S	29	0	IS
+L	29	2	Issued to INT
+S	29	3	LANES_32
+L	29	2	active=32/32 live=32/32 mask=0xffffffff
+S	30	0	WB
+L	30	2	Completed / Writeback
+S	31	0	IS
+L	31	2	Issued to INT
+S	31	3	LANES_32
+L	31	2	active=32/32 live=32/32 mask=0xffffffff
+S	32	0	D
+S	33	0	D
+S	34	0	D
+S	35	0	D
+C	1
+E	28	0	WB
+E	30	0	WB
+E	32	0	D
+E	33	0	D
+E	34	0	D
+E	35	0	D
+S	32	0	IS
+L	32	2	Issued to INT
+S	32	3	LANES_32
+L	32	2	active=32/32 live=32/32 mask=0xffffffff
+S	33	0	SCH
+L	33	2	In ibuffer / scheduler wait
+S	34	0	IS
+L	34	2	Issued to INT
+S	34	3	LANES_32
+L	34	2	active=32/32 live=32/32 mask=0xffffffff
+S	35	0	SCH
+L	35	2	In ibuffer / scheduler wait
+R	28	28	0
+R	30	29	0
+C	1
+I	36	39	0
+L	36	0	[W00 32/32] 0x2b8 mov.u32 %r18, 0
+L	36	1	pc=0x2b8 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r45 in=-\nsrc=pipeline_microbench.sm_70.ptx:183\nptx=mov.u32 %r18, 0
+I	37	40	0
+L	37	0	[W00 32/32] 0x2c0 ld.global.nc.f32 %f9, [%rd17]
+L	37	1	pc=0x2c0 op=LD space=GLOBAL sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r16 in=r64\nsrc=pipeline_microbench.sm_70.ptx:188\nptx=ld.global.nc.f32 %f9, [%rd17]
+I	38	37	1
+L	38	0	[W01 32/32] 0x2b8 mov.u32 %r18, 0
+L	38	1	pc=0x2b8 op=ALU space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r45 in=-\nsrc=pipeline_microbench.sm_70.ptx:183\nptx=mov.u32 %r18, 0
+I	39	38	1
+L	39	0	[W01 32/32] 0x2c0 ld.global.nc.f32 %f9, [%rd17]
+L	39	1	pc=0x2c0 op=LD space=GLOBAL sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r16 in=r64\nsrc=pipeline_microbench.sm_70.ptx:188\nptx=ld.global.nc.f32 %f9, [%rd17]
+E	29	0	IS
+E	31	0	IS
+E	33	0	SCH
+E	35	0	SCH
+S	29	0	OC
+L	29	2	Operand Collector ready
+S	31	0	OC
+L	31	2	Operand Collector ready
+S	33	0	IS
+L	33	2	Issued to INT
+S	33	3	LANES_32
+L	33	2	active=32/32 live=32/32 mask=0xffffffff
+S	35	0	IS
+L	35	2	Issued to INT
+S	35	3	LANES_32
+L	35	2	active=32/32 live=32/32 mask=0xffffffff
+S	36	0	D
+S	37	0	D
+S	38	0	D
+S	39	0	D
+C	1
+E	29	0	OC
+E	31	0	OC
+E	32	0	IS
+E	34	0	IS
+E	36	0	D
+E	37	0	D
+E	38	0	D
+E	39	0	D
+S	29	0	X_ALU
+L	29	2	unit=X_ALU acc=0
+S	31	0	X_ALU
+L	31	2	unit=X_ALU acc=0
+S	32	0	OC
+L	32	2	Operand Collector ready
+S	34	0	OC
+L	34	2	Operand Collector ready
+S	36	0	IS
+L	36	2	Issued to INT
+S	36	3	LANES_32
+L	36	2	active=32/32 live=32/32 mask=0xffffffff
+S	37	0	SCH
+L	37	2	In ibuffer / scheduler wait
+S	38	0	IS
+L	38	2	Issued to INT
+S	38	3	LANES_32
+L	38	2	active=32/32 live=32/32 mask=0xffffffff
+S	39	0	SCH
+L	39	2	In ibuffer / scheduler wait
+W	29	8	0
+W	29	28	0
+W	31	10	0
+W	31	30	0
+C	1
+S	37	1	STL_ALU
+L	37	2	DEP_SCOREBOARD:SP_INT (r64:uid31:seq32:SP_INT)
+S	39	1	STL_ALU
+L	39	2	DEP_SCOREBOARD:SP_INT (r64:uid32:seq30:SP_INT)
+C	1
+E	32	0	OC
+E	34	0	OC
+E	36	0	IS
+E	38	0	IS
+S	32	0	X_ALU
+L	32	2	unit=X_ALU acc=0
+S	34	0	X_ALU
+L	34	2	unit=X_ALU acc=0
+S	36	0	OC
+L	36	2	Operand Collector ready
+S	38	0	OC
+L	38	2	Operand Collector ready
+W	32	9	0
+W	34	11	0
+C	2
+E	33	0	IS
+E	35	0	IS
+E	36	0	OC
+E	38	0	OC
+S	33	0	OC
+L	33	2	Operand Collector ready
+S	35	0	OC
+L	35	2	Operand Collector ready
+S	36	0	X_ALU
+L	36	2	unit=X_ALU acc=0
+S	38	0	X_ALU
+L	38	2	unit=X_ALU acc=0
+C	2
+I	40	43	0
+L	40	0	[W00 32/32] 0x2c8 mov.f32 %f10, 0f3F666666
+L	40	1	pc=0x2c8 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r17 in=-\nsrc=pipeline_microbench.sm_70.ptx:190\nptx=mov.f32 %f10, 0f3F666666
+I	41	44	0
+L	41	0	[W00 32/32] 0x2d0 fma.rn.f32 %f17, %f17, %f10, %f9
+L	41	1	pc=0x2d0 op=SP space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r24 in=r24,r17,r16\nsrc=pipeline_microbench.sm_70.ptx:191\nptx=fma.rn.f32 %f17, %f17, %f10, %f9
+I	42	41	1
+L	42	0	[W01 32/32] 0x2c8 mov.f32 %f10, 0f3F666666
+L	42	1	pc=0x2c8 op=ALU space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r17 in=-\nsrc=pipeline_microbench.sm_70.ptx:190\nptx=mov.f32 %f10, 0f3F666666
+I	43	42	1
+L	43	0	[W01 32/32] 0x2d0 fma.rn.f32 %f17, %f17, %f10, %f9
+L	43	1	pc=0x2d0 op=SP space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r24 in=r24,r17,r16\nsrc=pipeline_microbench.sm_70.ptx:191\nptx=fma.rn.f32 %f17, %f17, %f10, %f9
+E	29	0	X_ALU
+E	29	3	LANES_32
+E	31	0	X_ALU
+E	31	3	LANES_32
+E	33	0	OC
+E	35	0	OC
+E	37	0	SCH
+E	37	1	STL_ALU
+E	39	0	SCH
+E	39	1	STL_ALU
+S	29	0	WB
+L	29	2	Completed / Writeback
+S	31	0	WB
+L	31	2	Completed / Writeback
+S	33	0	X_ALU
+L	33	2	unit=X_ALU acc=0
+S	35	0	X_ALU
+L	35	2	unit=X_ALU acc=0
+S	37	0	IS
+L	37	2	Issued to MEM
+S	37	3	LANES_32
+L	37	2	active=32/32 live=32/32 mask=0xffffffff
+S	39	0	IS
+L	39	2	Issued to MEM
+S	39	3	LANES_32
+L	39	2	active=32/32 live=32/32 mask=0xffffffff
+S	40	0	D
+S	41	0	D
+S	42	0	D
+S	43	0	D
+C	1
+E	29	0	WB
+E	31	0	WB
+E	36	0	X_ALU
+E	36	3	LANES_32
+E	38	0	X_ALU
+E	38	3	LANES_32
+E	40	0	D
+E	41	0	D
+E	42	0	D
+E	43	0	D
+S	36	0	WB
+L	36	2	Completed / Writeback
+S	38	0	WB
+L	38	2	Completed / Writeback
+S	40	0	IS
+L	40	2	Issued to INT
+S	40	3	LANES_32
+L	40	2	active=32/32 live=32/32 mask=0xffffffff
+S	41	0	SCH
+L	41	2	In ibuffer / scheduler wait
+S	42	0	IS
+L	42	2	Issued to INT
+S	42	3	LANES_32
+L	42	2	active=32/32 live=32/32 mask=0xffffffff
+S	43	0	SCH
+L	43	2	In ibuffer / scheduler wait
+R	29	30	0
+R	31	31	0
+C	1
+E	32	0	X_ALU
+E	32	3	LANES_32
+E	34	0	X_ALU
+E	34	3	LANES_32
+E	36	0	WB
+E	37	0	IS
+E	38	0	WB
+E	39	0	IS
+E	40	0	IS
+E	42	0	IS
+S	32	0	WB
+L	32	2	Completed / Writeback
+S	34	0	WB
+L	34	2	Completed / Writeback
+S	37	0	OC
+L	37	2	Operand Collector ready
+S	39	0	OC
+L	39	2	Operand Collector ready
+S	40	0	OC
+L	40	2	Operand Collector ready
+S	41	1	STL_GMEM
+L	41	2	DEP_SCOREBOARD:MEM_GLOBAL (r16:uid39:seq40:MEM_GLOBAL,r17:uid42:seq43:SP_INT,r24:uid36:seq36:SP_INT)
+S	42	0	OC
+L	42	2	Operand Collector ready
+S	43	1	STL_GMEM
+L	43	2	DEP_SCOREBOARD:MEM_GLOBAL (r16:uid40:seq38:MEM_GLOBAL,r17:uid41:seq41:SP_INT,r24:uid35:seq34:SP_INT)
+R	36	32	0
+R	38	33	0
+C	1
+E	32	0	WB
+E	33	0	X_ALU
+E	33	3	LANES_32
+E	34	0	WB
+E	35	0	X_ALU
+E	35	3	LANES_32
+E	37	0	OC
+E	40	0	OC
+E	42	0	OC
+S	33	0	WB
+L	33	2	Completed / Writeback
+S	35	0	WB
+L	35	2	Completed / Writeback
+S	37	0	X_MEM
+L	37	2	unit=X_MEM acc=4
+S	40	0	X_ALU
+L	40	2	unit=X_ALU acc=0
+S	42	0	X_ALU
+L	42	2	unit=X_ALU acc=0
+W	37	29	0
+R	32	34	0
+R	34	35	0
+C	1
+E	33	0	WB
+E	35	0	WB
+E	39	0	OC
+S	37	2	L1_LATQ
+L	37	2	reqs=4 hit=0 miss=4 hres=0 byp=0 addrs=0xc00000060,0xc00000040,0xc00000020,0xc00000000
+S	39	0	X_MEM
+L	39	2	unit=X_MEM acc=4
+W	39	31	0
+R	33	36	0
+R	35	37	0
+C	1
+S	39	2	L1_LATQ
+L	39	2	reqs=4 hit=0 miss=4 hres=0 byp=0 addrs=0xc000000e0,0xc000000c0,0xc000000a0,0xc00000080
+C	1
+E	40	0	X_ALU
+E	40	3	LANES_32
+E	42	0	X_ALU
+E	42	3	LANES_32
+S	40	0	WB
+L	40	2	Completed / Writeback
+S	42	0	WB
+L	42	2	Completed / Writeback
+C	1
+E	40	0	WB
+E	42	0	WB
+R	40	38	0
+R	42	39	0
+C	17
+E	37	2	L1_LATQ
+S	37	2	DRAM_MISS
+L	37	2	reqs=4 hit=0 miss=4 hres=0 byp=0 addrs=0xc00000060,0xc00000040,0xc00000020,0xc00000000
+C	1
+E	39	2	L1_LATQ
+S	39	2	DRAM_MISS
+L	39	2	reqs=4 hit=0 miss=4 hres=0 byp=0 addrs=0xc000000e0,0xc000000c0,0xc000000a0,0xc00000080
+C	171
+I	44	45	0
+L	44	0	[W00 32/32] 0x2d8 add.s64 %rd17, %rd17, %rd3
+L	44	1	pc=0x2d8 op=INT space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r64 in=r64,r50\nsrc=pipeline_microbench.sm_70.ptx:193\nptx=add.s64 %rd17, %rd17, %rd3
+I	45	46	0
+L	45	0	[W00 32/32] 0x2e0 add.s32 %r18, %r18, 1
+L	45	1	pc=0x2e0 op=INT space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r45 in=r45\nsrc=pipeline_microbench.sm_70.ptx:195\nptx=add.s32 %r18, %r18, 1
+I	46	58	0
+L	46	0	[W00 32/32] 0x2d8 add.s64 %rd17, %rd17, %rd3
+L	46	1	pc=0x2d8 op=INT space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r64 in=r64,r50\nsrc=pipeline_microbench.sm_70.ptx:193\nptx=add.s64 %rd17, %rd17, %rd3
+E	37	0	X_MEM
+E	37	3	LANES_32
+E	41	0	SCH
+E	41	1	STL_GMEM
+S	37	0	WB
+L	37	2	Completed / Writeback
+S	41	0	IS
+L	41	2	Issued to SP
+S	41	3	LANES_32
+L	41	2	active=32/32 live=32/32 mask=0xffffffff
+S	44	0	D
+S	45	0	D
+S	46	0	F
+C	1
+E	37	0	WB
+E	37	2	DRAM_MISS
+E	44	0	D
+E	45	0	D
+S	44	0	IS
+L	44	2	Issued to INT
+S	44	3	LANES_32
+L	44	2	active=32/32 live=32/32 mask=0xffffffff
+S	45	0	SCH
+L	45	2	In ibuffer / scheduler wait
+R	37	40	0
+C	1
+I	47	47	0
+L	47	0	[W00 32/32] 0x2e8 setp.lt.s32 %p2, %r18, %r10
+L	47	1	pc=0x2e8 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r3 in=r45,r37\nsrc=pipeline_microbench.sm_70.ptx:197\nptx=setp.lt.s32 %p2, %r18, %r10
+I	48	48	0
+L	48	0	[W00 32/32] 0x2f0 @%p2 bra $L__BB1_2
+L	48	1	pc=0x2f0 op=BRANCH space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=- in=r3\nsrc=pipeline_microbench.sm_70.ptx:198\nptx=@%p2 bra $L__BB1_2
+E	41	0	IS
+E	45	0	SCH
+S	41	0	OC
+L	41	2	Operand Collector ready
+S	45	0	IS
+L	45	2	Issued to INT
+S	45	3	LANES_32
+L	45	2	active=32/32 live=32/32 mask=0xffffffff
+S	47	0	D
+S	48	0	D
+C	1
+E	41	0	OC
+E	44	0	IS
+E	47	0	D
+E	48	0	D
+S	41	0	X_FP
+L	41	2	unit=X_FP acc=0
+S	44	0	OC
+L	44	2	Operand Collector ready
+S	47	0	SCH
+L	47	2	In ibuffer / scheduler wait
+S	47	1	STL_ALU
+L	47	2	DEP_SCOREBOARD:SP_INT (r45:uid45:seq46:SP_INT)
+S	48	0	SCH
+L	48	2	In ibuffer / scheduler wait
+W	41	33	0
+W	41	37	0
+W	41	40	0
+C	1
+I	49	49	1
+L	49	0	[W01 32/32] 0x2d8 add.s64 %rd17, %rd17, %rd3
+L	49	1	pc=0x2d8 op=INT space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r64 in=r64,r50\nsrc=pipeline_microbench.sm_70.ptx:193\nptx=add.s64 %rd17, %rd17, %rd3
+I	50	50	1
+L	50	0	[W01 32/32] 0x2e0 add.s32 %r18, %r18, 1
+L	50	1	pc=0x2e0 op=INT space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r45 in=r45\nsrc=pipeline_microbench.sm_70.ptx:195\nptx=add.s32 %r18, %r18, 1
+I	51	64	1
+L	51	0	[W01 32/32] 0x2d8 add.s64 %rd17, %rd17, %rd3
+L	51	1	pc=0x2d8 op=INT space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r64 in=r64,r50\nsrc=pipeline_microbench.sm_70.ptx:193\nptx=add.s64 %rd17, %rd17, %rd3
+E	39	0	X_MEM
+E	39	3	LANES_32
+E	43	0	SCH
+E	43	1	STL_GMEM
+E	44	0	OC
+E	45	0	IS
+S	39	0	WB
+L	39	2	Completed / Writeback
+S	43	0	IS
+L	43	2	Issued to SP
+S	43	3	LANES_32
+L	43	2	active=32/32 live=32/32 mask=0xffffffff
+S	44	0	X_ALU
+L	44	2	unit=X_ALU acc=0
+S	45	0	OC
+L	45	2	Operand Collector ready
+S	49	0	D
+S	50	0	D
+S	51	0	F
+W	44	29	0
+W	44	32	0
+C	1
+E	39	0	WB
+E	39	2	DRAM_MISS
+E	49	0	D
+E	50	0	D
+S	49	0	IS
+L	49	2	Issued to INT
+S	49	3	LANES_32
+L	49	2	active=32/32 live=32/32 mask=0xffffffff
+S	50	0	SCH
+L	50	2	In ibuffer / scheduler wait
+R	39	41	0
+C	1
+I	52	51	1
+L	52	0	[W01 32/32] 0x2e8 setp.lt.s32 %p2, %r18, %r10
+L	52	1	pc=0x2e8 op=ALU space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r3 in=r45,r37\nsrc=pipeline_microbench.sm_70.ptx:197\nptx=setp.lt.s32 %p2, %r18, %r10
+I	53	52	1
+L	53	0	[W01 32/32] 0x2f0 @%p2 bra $L__BB1_2
+L	53	1	pc=0x2f0 op=BRANCH space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=- in=r3\nsrc=pipeline_microbench.sm_70.ptx:198\nptx=@%p2 bra $L__BB1_2
+E	43	0	IS
+E	45	0	OC
+E	50	0	SCH
+S	43	0	OC
+L	43	2	Operand Collector ready
+S	45	0	X_ALU
+L	45	2	unit=X_ALU acc=0
+S	50	0	IS
+L	50	2	Issued to INT
+S	50	3	LANES_32
+L	50	2	active=32/32 live=32/32 mask=0xffffffff
+S	52	0	D
+S	53	0	D
+W	45	36	0
+C	1
+E	43	0	OC
+E	49	0	IS
+E	52	0	D
+E	53	0	D
+S	43	0	X_FP
+L	43	2	unit=X_FP acc=0
+S	49	0	OC
+L	49	2	Operand Collector ready
+S	52	0	SCH
+L	52	2	In ibuffer / scheduler wait
+S	52	1	STL_ALU
+L	52	2	DEP_SCOREBOARD:SP_INT (r45:uid48:seq50:SP_INT)
+S	53	0	SCH
+L	53	2	In ibuffer / scheduler wait
+W	43	35	0
+W	43	39	0
+W	43	42	0
+C	1
+E	49	0	OC
+E	50	0	IS
+S	49	0	X_ALU
+L	49	2	unit=X_ALU acc=0
+S	50	0	OC
+L	50	2	Operand Collector ready
+W	49	31	0
+W	49	34	0
+C	2
+E	41	0	X_FP
+E	41	3	LANES_32
+E	44	0	X_ALU
+E	44	3	LANES_32
+E	50	0	OC
+S	41	0	WB
+L	41	2	Completed / Writeback
+S	44	0	WB
+L	44	2	Completed / Writeback
+S	50	0	X_ALU
+L	50	2	unit=X_ALU acc=0
+W	50	38	0
+C	1
+E	41	0	WB
+E	44	0	WB
+R	41	42	0
+R	44	43	0
+C	1
+E	45	0	X_ALU
+E	45	3	LANES_32
+E	47	0	SCH
+E	47	1	STL_ALU
+S	45	0	WB
+L	45	2	Completed / Writeback
+S	47	0	IS
+L	47	2	Issued to INT
+S	47	3	LANES_32
+L	47	2	active=32/32 live=32/32 mask=0xffffffff
+C	1
+E	45	0	WB
+S	48	1	STL_ALU
+L	48	2	DEP_SCOREBOARD:SP_INT (r3:uid49:seq47:SP_INT)
+R	45	44	0
+C	1
+E	43	0	X_FP
+E	43	3	LANES_32
+E	47	0	IS
+E	49	0	X_ALU
+E	49	3	LANES_32
+S	43	0	WB
+L	43	2	Completed / Writeback
+S	47	0	OC
+L	47	2	Operand Collector ready
+S	49	0	WB
+L	49	2	Completed / Writeback
+C	1
+E	43	0	WB
+E	47	0	OC
+E	49	0	WB
+S	47	0	X_ALU
+L	47	2	unit=X_ALU acc=0
+W	47	5	0
+W	47	45	0
+R	43	45	0
+R	49	46	0
+C	1
+E	50	0	X_ALU
+E	50	3	LANES_32
+E	52	0	SCH
+E	52	1	STL_ALU
+S	50	0	WB
+L	50	2	Completed / Writeback
+S	52	0	IS
+L	52	2	Issued to INT
+S	52	3	LANES_32
+L	52	2	active=32/32 live=32/32 mask=0xffffffff
+C	1
+E	50	0	WB
+S	53	1	STL_ALU
+L	53	2	DEP_SCOREBOARD:SP_INT (r3:uid50:seq51:SP_INT)
+R	50	47	0
+C	1
+I	54	53	0
+L	54	0	[W00 32/32] 0x2f8 @%p1 bra $L__BB1_6
+L	54	1	pc=0x2f8 op=BRANCH space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=- in=r2\nsrc=pipeline_microbench.sm_70.ptx:202\nptx=@%p1 bra $L__BB1_6
+I	55	54	0
+L	55	0	[W00 32/32] 0x300 setp.leu.f32 %p4, %f17, 0fF149F2CA
+L	55	1	pc=0x300 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r5 in=r24\nsrc=pipeline_microbench.sm_70.ptx:205\nptx=setp.leu.f32 %p4, %f17, 0fF149F2CA
+E	47	0	X_ALU
+E	47	3	LANES_32
+E	48	0	SCH
+E	48	1	STL_ALU
+E	52	0	IS
+S	47	0	WB
+L	47	2	Completed / Writeback
+S	48	0	IS
+L	48	2	Issued to INT
+S	48	3	LANES_32
+L	48	2	active=32/32 live=32/32 mask=0xffffffff
+S	52	0	OC
+L	52	2	Operand Collector ready
+S	54	0	D
+L	54	2	Flushed: FLUSH
+S	55	0	D
+L	55	2	Flushed: FLUSH
+C	1
+I	56	55	0
+L	56	0	[W00 32/32] 0x2c0 ld.global.nc.f32 %f9, [%rd17]
+L	56	1	pc=0x2c0 op=LD space=GLOBAL sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r16 in=r64\nsrc=pipeline_microbench.sm_70.ptx:188\nptx=ld.global.nc.f32 %f9, [%rd17]
+I	57	56	0
+L	57	0	[W00 32/32] 0x2c8 mov.f32 %f10, 0f3F666666
+L	57	1	pc=0x2c8 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r17 in=-\nsrc=pipeline_microbench.sm_70.ptx:190\nptx=mov.f32 %f10, 0f3F666666
+E	47	0	WB
+E	48	0	IS
+E	52	0	OC
+E	54	0	D
+E	55	0	D
+S	48	0	OC
+L	48	2	Operand Collector ready
+S	52	0	X_ALU
+L	52	2	unit=X_ALU acc=0
+S	56	0	D
+S	57	0	D
+W	52	7	0
+W	52	50	0
+R	47	48	0
+R	54	0	1
+R	55	0	1
+C	1
+E	48	0	OC
+E	56	0	D
+E	57	0	D
+S	48	0	X_ALU
+L	48	2	unit=X_ALU acc=0
+S	56	0	IS
+L	56	2	Issued to MEM
+S	56	3	LANES_32
+L	56	2	active=32/32 live=32/32 mask=0xffffffff
+S	57	0	SCH
+L	57	2	In ibuffer / scheduler wait
+W	48	47	0
+C	1
+I	58	57	0
+L	58	0	[W00 32/32] 0x2d0 fma.rn.f32 %f17, %f17, %f10, %f9
+L	58	1	pc=0x2d0 op=SP space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r24 in=r24,r17,r16\nsrc=pipeline_microbench.sm_70.ptx:191\nptx=fma.rn.f32 %f17, %f17, %f10, %f9
+E	46	0	F
+E	57	0	SCH
+S	46	0	D
+S	57	0	IS
+L	57	2	Issued to INT
+S	57	3	LANES_32
+L	57	2	active=32/32 live=32/32 mask=0xffffffff
+S	58	0	D
+C	1
+I	59	59	1
+L	59	0	[W01 32/32] 0x2f8 @%p1 bra $L__BB1_6
+L	59	1	pc=0x2f8 op=BRANCH space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=- in=r2\nsrc=pipeline_microbench.sm_70.ptx:202\nptx=@%p1 bra $L__BB1_6
+I	60	60	1
+L	60	0	[W01 32/32] 0x300 setp.leu.f32 %p4, %f17, 0fF149F2CA
+L	60	1	pc=0x300 op=ALU space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r5 in=r24\nsrc=pipeline_microbench.sm_70.ptx:205\nptx=setp.leu.f32 %p4, %f17, 0fF149F2CA
+E	46	0	D
+E	52	0	X_ALU
+E	52	3	LANES_32
+E	53	0	SCH
+E	53	1	STL_ALU
+E	56	0	IS
+E	57	0	IS
+E	58	0	D
+S	46	0	SCH
+L	46	2	In ibuffer / scheduler wait
+S	52	0	WB
+L	52	2	Completed / Writeback
+S	53	0	IS
+L	53	2	Issued to INT
+S	53	3	LANES_32
+L	53	2	active=32/32 live=32/32 mask=0xffffffff
+S	56	0	OC
+L	56	2	Operand Collector ready
+S	57	0	OC
+L	57	2	Operand Collector ready
+S	58	0	SCH
+L	58	2	In ibuffer / scheduler wait
+S	58	1	STL_GMEM
+L	58	2	DEP_SCOREBOARD:MEM_GLOBAL (r16:uid52:seq55:MEM_GLOBAL,r17:uid53:seq56:SP_INT), DEP_SCOREBOARD:MEM_GLOBAL (r16:uid52:seq55:MEM_GLOBAL)
+S	59	0	D
+L	59	2	Flushed: FLUSH
+S	60	0	D
+L	60	2	Flushed: FLUSH
+C	1
+I	61	61	1
+L	61	0	[W01 32/32] 0x2c0 ld.global.nc.f32 %f9, [%rd17]
+L	61	1	pc=0x2c0 op=LD space=GLOBAL sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r16 in=r64\nsrc=pipeline_microbench.sm_70.ptx:188\nptx=ld.global.nc.f32 %f9, [%rd17]
+I	62	62	1
+L	62	0	[W01 32/32] 0x2c8 mov.f32 %f10, 0f3F666666
+L	62	1	pc=0x2c8 op=ALU space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r17 in=-\nsrc=pipeline_microbench.sm_70.ptx:190\nptx=mov.f32 %f10, 0f3F666666
+E	48	0	X_ALU
+E	48	3	LANES_32
+E	52	0	WB
+E	53	0	IS
+E	56	0	OC
+E	57	0	OC
+E	59	0	D
+E	60	0	D
+S	48	0	WB
+L	48	2	Completed / Writeback
+S	53	0	OC
+L	53	2	Operand Collector ready
+S	56	0	X_MEM
+L	56	2	unit=X_MEM acc=4
+S	57	0	X_ALU
+L	57	2	unit=X_ALU acc=0
+S	61	0	D
+S	62	0	D
+W	56	46	0
+R	52	49	0
+R	59	0	1
+R	60	0	1
+C	1
+E	48	0	WB
+E	53	0	OC
+E	61	0	D
+E	62	0	D
+S	53	0	X_ALU
+L	53	2	unit=X_ALU acc=0
+S	56	2	L1_LATQ
+L	56	2	reqs=4 hit=0 miss=4 hres=0 byp=0 addrs=0xc00000160,0xc00000140,0xc00000120,0xc00000100
+S	61	0	IS
+L	61	2	Issued to MEM
+S	61	3	LANES_32
+L	61	2	active=32/32 live=32/32 mask=0xffffffff
+S	62	0	SCH
+L	62	2	In ibuffer / scheduler wait
+W	53	52	0
+R	48	50	0
+C	1
+I	63	63	1
+L	63	0	[W01 32/32] 0x2d0 fma.rn.f32 %f17, %f17, %f10, %f9
+L	63	1	pc=0x2d0 op=SP space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r24 in=r24,r17,r16\nsrc=pipeline_microbench.sm_70.ptx:191\nptx=fma.rn.f32 %f17, %f17, %f10, %f9
+E	51	0	F
+E	62	0	SCH
+S	51	0	D
+S	62	0	IS
+L	62	2	Issued to INT
+S	62	3	LANES_32
+L	62	2	active=32/32 live=32/32 mask=0xffffffff
+S	63	0	D
+C	1
+E	51	0	D
+E	57	0	X_ALU
+E	57	3	LANES_32
+E	61	0	IS
+E	62	0	IS
+E	63	0	D
+S	51	0	SCH
+L	51	2	In ibuffer / scheduler wait
+S	57	0	WB
+L	57	2	Completed / Writeback
+S	61	0	OC
+L	61	2	Operand Collector ready
+S	62	0	OC
+L	62	2	Operand Collector ready
+S	63	0	SCH
+L	63	2	In ibuffer / scheduler wait
+S	63	1	STL_GMEM
+L	63	2	DEP_SCOREBOARD:MEM_GLOBAL (r16:uid55:seq61:MEM_GLOBAL,r17:uid56:seq62:SP_INT), DEP_SCOREBOARD:MEM_GLOBAL (r16:uid55:seq61:MEM_GLOBAL)
+C	1
+E	53	0	X_ALU
+E	53	3	LANES_32
+E	57	0	WB
+E	61	0	OC
+E	62	0	OC
+S	53	0	WB
+L	53	2	Completed / Writeback
+S	61	0	X_MEM
+L	61	2	unit=X_MEM acc=4
+S	62	0	X_ALU
+L	62	2	unit=X_ALU acc=0
+W	61	51	0
+R	57	51	0
+C	1
+E	53	0	WB
+S	61	2	L1_LATQ
+L	61	2	reqs=4 hit=0 miss=4 hres=0 byp=0 addrs=0xc000001e0,0xc000001c0,0xc000001a0,0xc00000180
+R	53	52	0
+C	2
+E	62	0	X_ALU
+E	62	3	LANES_32
+S	62	0	WB
+L	62	2	Completed / Writeback
+C	1
+E	62	0	WB
+R	62	53	0
+C	13
+E	56	2	L1_LATQ
+S	56	2	DRAM_MISS
+L	56	2	reqs=4 hit=0 miss=4 hres=0 byp=0 addrs=0xc00000160,0xc00000140,0xc00000120,0xc00000100
+C	4
+E	61	2	L1_LATQ
+S	61	2	DRAM_MISS
+L	61	2	reqs=4 hit=0 miss=4 hres=0 byp=0 addrs=0xc000001e0,0xc000001c0,0xc000001a0,0xc00000180
+C	168
+E	56	0	X_MEM
+E	56	3	LANES_32
+E	58	0	SCH
+E	58	1	STL_GMEM
+S	56	0	WB
+L	56	2	Completed / Writeback
+S	58	0	IS
+L	58	2	Issued to SP
+S	58	3	LANES_32
+L	58	2	active=32/32 live=32/32 mask=0xffffffff
+C	1
+I	64	65	0
+L	64	0	[W00 32/32] 0x2e0 add.s32 %r18, %r18, 1
+L	64	1	pc=0x2e0 op=INT space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r45 in=r45\nsrc=pipeline_microbench.sm_70.ptx:195\nptx=add.s32 %r18, %r18, 1
+I	65	66	0
+L	65	0	[W00 32/32] 0x2e8 setp.lt.s32 %p2, %r18, %r10
+L	65	1	pc=0x2e8 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r3 in=r45,r37\nsrc=pipeline_microbench.sm_70.ptx:197\nptx=setp.lt.s32 %p2, %r18, %r10
+E	46	0	SCH
+E	56	0	WB
+E	56	2	DRAM_MISS
+S	46	0	IS
+L	46	2	Issued to INT
+S	46	3	LANES_32
+L	46	2	active=32/32 live=32/32 mask=0xffffffff
+S	64	0	D
+S	65	0	D
+R	56	54	0
+C	1
+E	58	0	IS
+E	64	0	D
+E	65	0	D
+S	58	0	OC
+L	58	2	Operand Collector ready
+S	64	0	IS
+L	64	2	Issued to INT
+S	64	3	LANES_32
+L	64	2	active=32/32 live=32/32 mask=0xffffffff
+S	65	0	SCH
+L	65	2	In ibuffer / scheduler wait
+C	1
+E	46	0	IS
+E	58	0	OC
+S	46	0	OC
+L	46	2	Operand Collector ready
+S	58	0	X_FP
+L	58	2	unit=X_FP acc=0
+S	65	1	STL_ALU
+L	65	2	DEP_SCOREBOARD:SP_INT (r45:uid59:seq65:SP_INT)
+W	58	41	0
+W	58	56	0
+W	58	57	0
+C	1
+E	46	0	OC
+E	61	0	X_MEM
+E	61	3	LANES_32
+E	63	0	SCH
+E	63	1	STL_GMEM
+E	64	0	IS
+S	46	0	X_ALU
+L	46	2	unit=X_ALU acc=0
+S	61	0	WB
+L	61	2	Completed / Writeback
+S	63	0	IS
+L	63	2	Issued to SP
+S	63	3	LANES_32
+L	63	2	active=32/32 live=32/32 mask=0xffffffff
+S	64	0	OC
+L	64	2	Operand Collector ready
+W	46	32	0
+W	46	44	0
+C	1
+I	66	67	1
+L	66	0	[W01 32/32] 0x2e0 add.s32 %r18, %r18, 1
+L	66	1	pc=0x2e0 op=INT space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r45 in=r45\nsrc=pipeline_microbench.sm_70.ptx:195\nptx=add.s32 %r18, %r18, 1
+I	67	68	1
+L	67	0	[W01 32/32] 0x2e8 setp.lt.s32 %p2, %r18, %r10
+L	67	1	pc=0x2e8 op=ALU space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r3 in=r45,r37\nsrc=pipeline_microbench.sm_70.ptx:197\nptx=setp.lt.s32 %p2, %r18, %r10
+E	51	0	SCH
+E	61	0	WB
+E	61	2	DRAM_MISS
+S	51	0	IS
+L	51	2	Issued to INT
+S	51	3	LANES_32
+L	51	2	active=32/32 live=32/32 mask=0xffffffff
+S	66	0	D
+S	67	0	D
+R	61	55	0
+C	1
+E	63	0	IS
+E	64	0	OC
+E	66	0	D
+E	67	0	D
+S	63	0	OC
+L	63	2	Operand Collector ready
+S	64	0	X_ALU
+L	64	2	unit=X_ALU acc=0
+S	66	0	IS
+L	66	2	Issued to INT
+S	66	3	LANES_32
+L	66	2	active=32/32 live=32/32 mask=0xffffffff
+S	67	0	SCH
+L	67	2	In ibuffer / scheduler wait
+W	64	45	0
+C	1
+E	51	0	IS
+E	63	0	OC
+S	51	0	OC
+L	51	2	Operand Collector ready
+S	63	0	X_FP
+L	63	2	unit=X_FP acc=0
+S	67	1	STL_ALU
+L	67	2	DEP_SCOREBOARD:SP_INT (r45:uid62:seq67:SP_INT)
+W	63	43	0
+W	63	61	0
+W	63	62	0
+C	1
+E	51	0	OC
+E	66	0	IS
+S	51	0	X_ALU
+L	51	2	unit=X_ALU acc=0
+S	66	0	OC
+L	66	2	Operand Collector ready
+W	51	34	0
+W	51	49	0
+C	2
+E	46	0	X_ALU
+E	46	3	LANES_32
+E	58	0	X_FP
+E	58	3	LANES_32
+E	66	0	OC
+S	46	0	WB
+L	46	2	Completed / Writeback
+S	58	0	WB
+L	58	2	Completed / Writeback
+S	66	0	X_ALU
+L	66	2	unit=X_ALU acc=0
+W	66	50	0
+C	1
+E	46	0	WB
+E	58	0	WB
+R	46	56	0
+R	58	57	0
+C	1
+I	68	69	0
+L	68	0	[W00 32/32] 0x2f0 @%p2 bra $L__BB1_2
+L	68	1	pc=0x2f0 op=BRANCH space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=- in=r3\nsrc=pipeline_microbench.sm_70.ptx:198\nptx=@%p2 bra $L__BB1_2
+I	69	70	0
+L	69	0	[W00 32/32] 0x2f8 @%p1 bra $L__BB1_6
+L	69	1	pc=0x2f8 op=BRANCH space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=- in=r2\nsrc=pipeline_microbench.sm_70.ptx:202\nptx=@%p1 bra $L__BB1_6
+E	64	0	X_ALU
+E	64	3	LANES_32
+E	65	0	SCH
+E	65	1	STL_ALU
+S	64	0	WB
+L	64	2	Completed / Writeback
+S	65	0	IS
+L	65	2	Issued to INT
+S	65	3	LANES_32
+L	65	2	active=32/32 live=32/32 mask=0xffffffff
+S	68	0	D
+S	69	0	D
+L	69	2	Flushed: FLUSH
+C	1
+E	64	0	WB
+E	68	0	D
+S	68	0	SCH
+L	68	2	In ibuffer / scheduler wait
+S	68	1	STL_ALU
+L	68	2	DEP_SCOREBOARD:SP_INT (r3:uid63:seq66:SP_INT)
+R	64	58	0
+C	1
+E	51	0	X_ALU
+E	51	3	LANES_32
+E	63	0	X_FP
+E	63	3	LANES_32
+E	65	0	IS
+S	51	0	WB
+L	51	2	Completed / Writeback
+S	63	0	WB
+L	63	2	Completed / Writeback
+S	65	0	OC
+L	65	2	Operand Collector ready
+C	1
+E	51	0	WB
+E	63	0	WB
+E	65	0	OC
+S	65	0	X_ALU
+L	65	2	unit=X_ALU acc=0
+W	65	5	0
+W	65	64	0
+R	51	59	0
+R	63	60	0
+C	1
+I	70	71	1
+L	70	0	[W01 32/32] 0x2f0 @%p2 bra $L__BB1_2
+L	70	1	pc=0x2f0 op=BRANCH space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=- in=r3\nsrc=pipeline_microbench.sm_70.ptx:198\nptx=@%p2 bra $L__BB1_2
+I	71	72	1
+L	71	0	[W01 32/32] 0x2f8 @%p1 bra $L__BB1_6
+L	71	1	pc=0x2f8 op=BRANCH space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=- in=r2\nsrc=pipeline_microbench.sm_70.ptx:202\nptx=@%p1 bra $L__BB1_6
+E	66	0	X_ALU
+E	66	3	LANES_32
+E	67	0	SCH
+E	67	1	STL_ALU
+S	66	0	WB
+L	66	2	Completed / Writeback
+S	67	0	IS
+L	67	2	Issued to INT
+S	67	3	LANES_32
+L	67	2	active=32/32 live=32/32 mask=0xffffffff
+S	70	0	D
+S	71	0	D
+L	71	2	Flushed: FLUSH
+C	1
+E	66	0	WB
+E	70	0	D
+S	70	0	SCH
+L	70	2	In ibuffer / scheduler wait
+S	70	1	STL_ALU
+L	70	2	DEP_SCOREBOARD:SP_INT (r3:uid64:seq68:SP_INT)
+R	66	61	0
+C	1
+E	65	0	X_ALU
+E	65	3	LANES_32
+E	67	0	IS
+E	68	0	SCH
+E	68	1	STL_ALU
+S	65	0	WB
+L	65	2	Completed / Writeback
+S	67	0	OC
+L	67	2	Operand Collector ready
+S	68	0	IS
+L	68	2	Issued to INT
+S	68	3	LANES_32
+L	68	2	active=32/32 live=32/32 mask=0xffffffff
+C	1
+I	72	73	0
+L	72	0	[W00 32/32] 0x2c0 ld.global.nc.f32 %f9, [%rd17]
+L	72	1	pc=0x2c0 op=LD space=GLOBAL sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r16 in=r64\nsrc=pipeline_microbench.sm_70.ptx:188\nptx=ld.global.nc.f32 %f9, [%rd17]
+I	73	74	0
+L	73	0	[W00 32/32] 0x2c8 mov.f32 %f10, 0f3F666666
+L	73	1	pc=0x2c8 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r17 in=-\nsrc=pipeline_microbench.sm_70.ptx:190\nptx=mov.f32 %f10, 0f3F666666
+E	65	0	WB
+E	67	0	OC
+E	68	0	IS
+E	69	0	D
+S	67	0	X_ALU
+L	67	2	unit=X_ALU acc=0
+S	68	0	OC
+L	68	2	Operand Collector ready
+S	72	0	D
+S	73	0	D
+W	67	7	0
+W	67	66	0
+R	65	62	0
+R	69	0	1
+C	1
+E	68	0	OC
+E	72	0	D
+E	73	0	D
+S	68	0	X_ALU
+L	68	2	unit=X_ALU acc=0
+S	72	0	IS
+L	72	2	Issued to MEM
+S	72	3	LANES_32
+L	72	2	active=32/32 live=32/32 mask=0xffffffff
+S	73	0	SCH
+L	73	2	In ibuffer / scheduler wait
+W	68	65	0
+C	1
+I	74	75	0
+L	74	0	[W00 32/32] 0x2d0 fma.rn.f32 %f17, %f17, %f10, %f9
+L	74	1	pc=0x2d0 op=SP space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r24 in=r24,r17,r16\nsrc=pipeline_microbench.sm_70.ptx:191\nptx=fma.rn.f32 %f17, %f17, %f10, %f9
+I	75	76	0
+L	75	0	[W00 32/32] 0x2d8 add.s64 %rd17, %rd17, %rd3
+L	75	1	pc=0x2d8 op=INT space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r64 in=r64,r50\nsrc=pipeline_microbench.sm_70.ptx:193\nptx=add.s64 %rd17, %rd17, %rd3
+E	73	0	SCH
+S	73	0	IS
+L	73	2	Issued to INT
+S	73	3	LANES_32
+L	73	2	active=32/32 live=32/32 mask=0xffffffff
+S	74	0	D
+S	75	0	D
+C	1
+E	67	0	X_ALU
+E	67	3	LANES_32
+E	70	0	SCH
+E	70	1	STL_ALU
+E	72	0	IS
+E	73	0	IS
+E	74	0	D
+E	75	0	D
+S	67	0	WB
+L	67	2	Completed / Writeback
+S	70	0	IS
+L	70	2	Issued to INT
+S	70	3	LANES_32
+L	70	2	active=32/32 live=32/32 mask=0xffffffff
+S	72	0	OC
+L	72	2	Operand Collector ready
+S	73	0	OC
+L	73	2	Operand Collector ready
+S	74	0	SCH
+L	74	2	In ibuffer / scheduler wait
+S	74	1	STL_GMEM
+L	74	2	DEP_SCOREBOARD:MEM_GLOBAL (r16:uid66:seq73:MEM_GLOBAL,r17:uid67:seq74:SP_INT), DEP_SCOREBOARD:MEM_GLOBAL (r16:uid66:seq73:MEM_GLOBAL)
+S	75	0	SCH
+L	75	2	In ibuffer / scheduler wait
+C	1
+I	76	77	1
+L	76	0	[W01 32/32] 0x2c0 ld.global.nc.f32 %f9, [%rd17]
+L	76	1	pc=0x2c0 op=LD space=GLOBAL sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r16 in=r64\nsrc=pipeline_microbench.sm_70.ptx:188\nptx=ld.global.nc.f32 %f9, [%rd17]
+I	77	78	1
+L	77	0	[W01 32/32] 0x2c8 mov.f32 %f10, 0f3F666666
+L	77	1	pc=0x2c8 op=ALU space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r17 in=-\nsrc=pipeline_microbench.sm_70.ptx:190\nptx=mov.f32 %f10, 0f3F666666
+E	67	0	WB
+E	68	0	X_ALU
+E	68	3	LANES_32
+E	70	0	IS
+E	71	0	D
+E	72	0	OC
+E	73	0	OC
+S	68	0	WB
+L	68	2	Completed / Writeback
+S	70	0	OC
+L	70	2	Operand Collector ready
+S	72	0	X_MEM
+L	72	2	unit=X_MEM acc=4
+S	73	0	X_ALU
+L	73	2	unit=X_ALU acc=0
+S	76	0	D
+S	77	0	D
+W	72	46	0
+R	67	63	0
+R	71	0	1
+C	1
+E	68	0	WB
+E	70	0	OC
+E	76	0	D
+E	77	0	D
+S	70	0	X_ALU
+L	70	2	unit=X_ALU acc=0
+S	72	2	L1_LATQ
+L	72	2	reqs=4 hit=0 miss=4 hres=0 byp=0 addrs=0xc00000260,0xc00000240,0xc00000220,0xc00000200
+S	76	0	IS
+L	76	2	Issued to MEM
+S	76	3	LANES_32
+L	76	2	active=32/32 live=32/32 mask=0xffffffff
+S	77	0	SCH
+L	77	2	In ibuffer / scheduler wait
+W	70	67	0
+R	68	64	0
+C	1
+I	78	79	1
+L	78	0	[W01 32/32] 0x2d0 fma.rn.f32 %f17, %f17, %f10, %f9
+L	78	1	pc=0x2d0 op=SP space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r24 in=r24,r17,r16\nsrc=pipeline_microbench.sm_70.ptx:191\nptx=fma.rn.f32 %f17, %f17, %f10, %f9
+I	79	80	1
+L	79	0	[W01 32/32] 0x2d8 add.s64 %rd17, %rd17, %rd3
+L	79	1	pc=0x2d8 op=INT space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r64 in=r64,r50\nsrc=pipeline_microbench.sm_70.ptx:193\nptx=add.s64 %rd17, %rd17, %rd3
+E	77	0	SCH
+S	77	0	IS
+L	77	2	Issued to INT
+S	77	3	LANES_32
+L	77	2	active=32/32 live=32/32 mask=0xffffffff
+S	78	0	D
+S	79	0	D
+C	1
+E	73	0	X_ALU
+E	73	3	LANES_32
+E	76	0	IS
+E	77	0	IS
+E	78	0	D
+E	79	0	D
+S	73	0	WB
+L	73	2	Completed / Writeback
+S	76	0	OC
+L	76	2	Operand Collector ready
+S	77	0	OC
+L	77	2	Operand Collector ready
+S	78	0	SCH
+L	78	2	In ibuffer / scheduler wait
+S	78	1	STL_GMEM
+L	78	2	DEP_SCOREBOARD:MEM_GLOBAL (r16:uid69:seq77:MEM_GLOBAL,r17:uid70:seq78:SP_INT), DEP_SCOREBOARD:MEM_GLOBAL (r16:uid69:seq77:MEM_GLOBAL)
+S	79	0	SCH
+L	79	2	In ibuffer / scheduler wait
+C	1
+E	70	0	X_ALU
+E	70	3	LANES_32
+E	73	0	WB
+E	76	0	OC
+E	77	0	OC
+S	70	0	WB
+L	70	2	Completed / Writeback
+S	76	0	X_MEM
+L	76	2	unit=X_MEM acc=4
+S	77	0	X_ALU
+L	77	2	unit=X_ALU acc=0
+W	76	51	0
+R	73	65	0
+C	1
+E	70	0	WB
+S	76	2	L1_LATQ
+L	76	2	reqs=4 hit=0 miss=4 hres=0 byp=0 addrs=0xc000002e0,0xc000002c0,0xc000002a0,0xc00000280
+R	70	66	0
+C	2
+E	77	0	X_ALU
+E	77	3	LANES_32
+S	77	0	WB
+L	77	2	Completed / Writeback
+C	1
+E	77	0	WB
+R	77	67	0
+C	13
+E	72	2	L1_LATQ
+S	72	2	DRAM_MISS
+L	72	2	reqs=4 hit=0 miss=4 hres=0 byp=0 addrs=0xc00000260,0xc00000240,0xc00000220,0xc00000200
+C	4
+E	76	2	L1_LATQ
+S	76	2	DRAM_MISS
+L	76	2	reqs=4 hit=0 miss=4 hres=0 byp=0 addrs=0xc000002e0,0xc000002c0,0xc000002a0,0xc00000280
+C	168
+E	72	0	X_MEM
+E	72	3	LANES_32
+E	74	0	SCH
+E	74	1	STL_GMEM
+S	72	0	WB
+L	72	2	Completed / Writeback
+S	74	0	IS
+L	74	2	Issued to SP
+S	74	3	LANES_32
+L	74	2	active=32/32 live=32/32 mask=0xffffffff
+C	1
+I	80	81	0
+L	80	0	[W00 32/32] 0x2e0 add.s32 %r18, %r18, 1
+L	80	1	pc=0x2e0 op=INT space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r45 in=r45\nsrc=pipeline_microbench.sm_70.ptx:195\nptx=add.s32 %r18, %r18, 1
+I	81	82	0
+L	81	0	[W00 32/32] 0x2e8 setp.lt.s32 %p2, %r18, %r10
+L	81	1	pc=0x2e8 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r3 in=r45,r37\nsrc=pipeline_microbench.sm_70.ptx:197\nptx=setp.lt.s32 %p2, %r18, %r10
+E	72	0	WB
+E	72	2	DRAM_MISS
+E	75	0	SCH
+S	75	0	IS
+L	75	2	Issued to INT
+S	75	3	LANES_32
+L	75	2	active=32/32 live=32/32 mask=0xffffffff
+S	80	0	D
+S	81	0	D
+R	72	68	0
+C	1
+E	74	0	IS
+E	80	0	D
+E	81	0	D
+S	74	0	OC
+L	74	2	Operand Collector ready
+S	80	0	IS
+L	80	2	Issued to INT
+S	80	3	LANES_32
+L	80	2	active=32/32 live=32/32 mask=0xffffffff
+S	81	0	SCH
+L	81	2	In ibuffer / scheduler wait
+C	1
+E	74	0	OC
+E	75	0	IS
+S	74	0	X_FP
+L	74	2	unit=X_FP acc=0
+S	75	0	OC
+L	75	2	Operand Collector ready
+S	81	1	STL_ALU
+L	81	2	DEP_SCOREBOARD:SP_INT (r45:uid73:seq81:SP_INT)
+W	74	58	0
+W	74	72	0
+W	74	73	0
+C	1
+E	75	0	OC
+E	76	0	X_MEM
+E	76	3	LANES_32
+E	78	0	SCH
+E	78	1	STL_GMEM
+E	80	0	IS
+S	75	0	X_ALU
+L	75	2	unit=X_ALU acc=0
+S	76	0	WB
+L	76	2	Completed / Writeback
+S	78	0	IS
+L	78	2	Issued to SP
+S	78	3	LANES_32
+L	78	2	active=32/32 live=32/32 mask=0xffffffff
+S	80	0	OC
+L	80	2	Operand Collector ready
+W	75	32	0
+W	75	46	0
+C	1
+I	82	83	1
+L	82	0	[W01 32/32] 0x2e0 add.s32 %r18, %r18, 1
+L	82	1	pc=0x2e0 op=INT space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r45 in=r45\nsrc=pipeline_microbench.sm_70.ptx:195\nptx=add.s32 %r18, %r18, 1
+I	83	84	1
+L	83	0	[W01 32/32] 0x2e8 setp.lt.s32 %p2, %r18, %r10
+L	83	1	pc=0x2e8 op=ALU space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r3 in=r45,r37\nsrc=pipeline_microbench.sm_70.ptx:197\nptx=setp.lt.s32 %p2, %r18, %r10
+E	76	0	WB
+E	76	2	DRAM_MISS
+E	79	0	SCH
+S	79	0	IS
+L	79	2	Issued to INT
+S	79	3	LANES_32
+L	79	2	active=32/32 live=32/32 mask=0xffffffff
+S	82	0	D
+S	83	0	D
+R	76	69	0
+C	1
+E	78	0	IS
+E	80	0	OC
+E	82	0	D
+E	83	0	D
+S	78	0	OC
+L	78	2	Operand Collector ready
+S	80	0	X_ALU
+L	80	2	unit=X_ALU acc=0
+S	82	0	IS
+L	82	2	Issued to INT
+S	82	3	LANES_32
+L	82	2	active=32/32 live=32/32 mask=0xffffffff
+S	83	0	SCH
+L	83	2	In ibuffer / scheduler wait
+W	80	64	0
+C	1
+E	78	0	OC
+E	79	0	IS
+S	78	0	X_FP
+L	78	2	unit=X_FP acc=0
+S	79	0	OC
+L	79	2	Operand Collector ready
+S	83	1	STL_ALU
+L	83	2	DEP_SCOREBOARD:SP_INT (r45:uid76:seq83:SP_INT)
+W	78	63	0
+W	78	76	0
+W	78	77	0
+C	1
+E	79	0	OC
+E	82	0	IS
+S	79	0	X_ALU
+L	79	2	unit=X_ALU acc=0
+S	82	0	OC
+L	82	2	Operand Collector ready
+W	79	34	0
+W	79	51	0
+C	2
+E	74	0	X_FP
+E	74	3	LANES_32
+E	75	0	X_ALU
+E	75	3	LANES_32
+E	82	0	OC
+S	74	0	WB
+L	74	2	Completed / Writeback
+S	75	0	WB
+L	75	2	Completed / Writeback
+S	82	0	X_ALU
+L	82	2	unit=X_ALU acc=0
+W	82	66	0
+C	1
+E	74	0	WB
+E	75	0	WB
+R	74	70	0
+R	75	71	0
+C	1
+I	84	85	0
+L	84	0	[W00 32/32] 0x2f0 @%p2 bra $L__BB1_2
+L	84	1	pc=0x2f0 op=BRANCH space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=- in=r3\nsrc=pipeline_microbench.sm_70.ptx:198\nptx=@%p2 bra $L__BB1_2
+I	85	86	0
+L	85	0	[W00 32/32] 0x2f8 @%p1 bra $L__BB1_6
+L	85	1	pc=0x2f8 op=BRANCH space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=- in=r2\nsrc=pipeline_microbench.sm_70.ptx:202\nptx=@%p1 bra $L__BB1_6
+E	80	0	X_ALU
+E	80	3	LANES_32
+E	81	0	SCH
+E	81	1	STL_ALU
+S	80	0	WB
+L	80	2	Completed / Writeback
+S	81	0	IS
+L	81	2	Issued to INT
+S	81	3	LANES_32
+L	81	2	active=32/32 live=32/32 mask=0xffffffff
+S	84	0	D
+S	85	0	D
+L	85	2	Flushed: FLUSH
+C	1
+E	80	0	WB
+E	84	0	D
+S	84	0	SCH
+L	84	2	In ibuffer / scheduler wait
+S	84	1	STL_ALU
+L	84	2	DEP_SCOREBOARD:SP_INT (r3:uid77:seq82:SP_INT)
+R	80	72	0
+C	1
+E	78	0	X_FP
+E	78	3	LANES_32
+E	79	0	X_ALU
+E	79	3	LANES_32
+E	81	0	IS
+S	78	0	WB
+L	78	2	Completed / Writeback
+S	79	0	WB
+L	79	2	Completed / Writeback
+S	81	0	OC
+L	81	2	Operand Collector ready
+C	1
+E	78	0	WB
+E	79	0	WB
+E	81	0	OC
+S	81	0	X_ALU
+L	81	2	unit=X_ALU acc=0
+W	81	5	0
+W	81	80	0
+R	78	73	0
+R	79	74	0
+C	1
+I	86	87	1
+L	86	0	[W01 32/32] 0x2f0 @%p2 bra $L__BB1_2
+L	86	1	pc=0x2f0 op=BRANCH space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=- in=r3\nsrc=pipeline_microbench.sm_70.ptx:198\nptx=@%p2 bra $L__BB1_2
+I	87	88	1
+L	87	0	[W01 32/32] 0x2f8 @%p1 bra $L__BB1_6
+L	87	1	pc=0x2f8 op=BRANCH space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=- in=r2\nsrc=pipeline_microbench.sm_70.ptx:202\nptx=@%p1 bra $L__BB1_6
+E	82	0	X_ALU
+E	82	3	LANES_32
+E	83	0	SCH
+E	83	1	STL_ALU
+S	82	0	WB
+L	82	2	Completed / Writeback
+S	83	0	IS
+L	83	2	Issued to INT
+S	83	3	LANES_32
+L	83	2	active=32/32 live=32/32 mask=0xffffffff
+S	86	0	D
+S	87	0	D
+L	87	2	Flushed: FLUSH
+C	1
+E	82	0	WB
+E	86	0	D
+S	86	0	SCH
+L	86	2	In ibuffer / scheduler wait
+S	86	1	STL_ALU
+L	86	2	DEP_SCOREBOARD:SP_INT (r3:uid78:seq84:SP_INT)
+R	82	75	0
+C	1
+E	81	0	X_ALU
+E	81	3	LANES_32
+E	83	0	IS
+E	84	0	SCH
+E	84	1	STL_ALU
+S	81	0	WB
+L	81	2	Completed / Writeback
+S	83	0	OC
+L	83	2	Operand Collector ready
+S	84	0	IS
+L	84	2	Issued to INT
+S	84	3	LANES_32
+L	84	2	active=32/32 live=32/32 mask=0xffffffff
+C	1
+I	88	89	0
+L	88	0	[W00 32/32] 0x2c0 ld.global.nc.f32 %f9, [%rd17]
+L	88	1	pc=0x2c0 op=LD space=GLOBAL sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r16 in=r64\nsrc=pipeline_microbench.sm_70.ptx:188\nptx=ld.global.nc.f32 %f9, [%rd17]
+I	89	90	0
+L	89	0	[W00 32/32] 0x2c8 mov.f32 %f10, 0f3F666666
+L	89	1	pc=0x2c8 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r17 in=-\nsrc=pipeline_microbench.sm_70.ptx:190\nptx=mov.f32 %f10, 0f3F666666
+E	81	0	WB
+E	83	0	OC
+E	84	0	IS
+E	85	0	D
+S	83	0	X_ALU
+L	83	2	unit=X_ALU acc=0
+S	84	0	OC
+L	84	2	Operand Collector ready
+S	88	0	D
+S	89	0	D
+W	83	7	0
+W	83	82	0
+R	81	76	0
+R	85	0	1
+C	1
+E	84	0	OC
+E	88	0	D
+E	89	0	D
+S	84	0	X_ALU
+L	84	2	unit=X_ALU acc=0
+S	88	0	IS
+L	88	2	Issued to MEM
+S	88	3	LANES_32
+L	88	2	active=32/32 live=32/32 mask=0xffffffff
+S	89	0	SCH
+L	89	2	In ibuffer / scheduler wait
+W	84	81	0
+C	1
+I	90	91	0
+L	90	0	[W00 32/32] 0x2d0 fma.rn.f32 %f17, %f17, %f10, %f9
+L	90	1	pc=0x2d0 op=SP space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r24 in=r24,r17,r16\nsrc=pipeline_microbench.sm_70.ptx:191\nptx=fma.rn.f32 %f17, %f17, %f10, %f9
+I	91	92	0
+L	91	0	[W00 32/32] 0x2d8 add.s64 %rd17, %rd17, %rd3
+L	91	1	pc=0x2d8 op=INT space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r64 in=r64,r50\nsrc=pipeline_microbench.sm_70.ptx:193\nptx=add.s64 %rd17, %rd17, %rd3
+E	89	0	SCH
+S	89	0	IS
+L	89	2	Issued to INT
+S	89	3	LANES_32
+L	89	2	active=32/32 live=32/32 mask=0xffffffff
+S	90	0	D
+S	91	0	D
+C	1
+E	83	0	X_ALU
+E	83	3	LANES_32
+E	86	0	SCH
+E	86	1	STL_ALU
+E	88	0	IS
+E	89	0	IS
+E	90	0	D
+E	91	0	D
+S	83	0	WB
+L	83	2	Completed / Writeback
+S	86	0	IS
+L	86	2	Issued to INT
+S	86	3	LANES_32
+L	86	2	active=32/32 live=32/32 mask=0xffffffff
+S	88	0	OC
+L	88	2	Operand Collector ready
+S	89	0	OC
+L	89	2	Operand Collector ready
+S	90	0	SCH
+L	90	2	In ibuffer / scheduler wait
+S	90	1	STL_GMEM
+L	90	2	DEP_SCOREBOARD:MEM_GLOBAL (r16:uid80:seq89:MEM_GLOBAL,r17:uid81:seq90:SP_INT), DEP_SCOREBOARD:MEM_GLOBAL (r16:uid80:seq89:MEM_GLOBAL)
+S	91	0	SCH
+L	91	2	In ibuffer / scheduler wait
+C	1
+I	92	93	1
+L	92	0	[W01 32/32] 0x2c0 ld.global.nc.f32 %f9, [%rd17]
+L	92	1	pc=0x2c0 op=LD space=GLOBAL sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r16 in=r64\nsrc=pipeline_microbench.sm_70.ptx:188\nptx=ld.global.nc.f32 %f9, [%rd17]
+I	93	94	1
+L	93	0	[W01 32/32] 0x2c8 mov.f32 %f10, 0f3F666666
+L	93	1	pc=0x2c8 op=ALU space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r17 in=-\nsrc=pipeline_microbench.sm_70.ptx:190\nptx=mov.f32 %f10, 0f3F666666
+E	83	0	WB
+E	84	0	X_ALU
+E	84	3	LANES_32
+E	86	0	IS
+E	87	0	D
+E	88	0	OC
+E	89	0	OC
+S	84	0	WB
+L	84	2	Completed / Writeback
+S	86	0	OC
+L	86	2	Operand Collector ready
+S	88	0	X_MEM
+L	88	2	unit=X_MEM acc=4
+S	89	0	X_ALU
+L	89	2	unit=X_ALU acc=0
+S	92	0	D
+S	93	0	D
+W	88	75	0
+R	83	77	0
+R	87	0	1
+C	1
+E	84	0	WB
+E	86	0	OC
+E	92	0	D
+E	93	0	D
+S	86	0	X_ALU
+L	86	2	unit=X_ALU acc=0
+S	88	2	L1_LATQ
+L	88	2	reqs=4 hit=0 miss=4 hres=0 byp=0 addrs=0xc00000360,0xc00000340,0xc00000320,0xc00000300
+S	92	0	IS
+L	92	2	Issued to MEM
+S	92	3	LANES_32
+L	92	2	active=32/32 live=32/32 mask=0xffffffff
+S	93	0	SCH
+L	93	2	In ibuffer / scheduler wait
+W	86	83	0
+R	84	78	0
+C	1
+I	94	95	1
+L	94	0	[W01 32/32] 0x2d0 fma.rn.f32 %f17, %f17, %f10, %f9
+L	94	1	pc=0x2d0 op=SP space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r24 in=r24,r17,r16\nsrc=pipeline_microbench.sm_70.ptx:191\nptx=fma.rn.f32 %f17, %f17, %f10, %f9
+I	95	96	1
+L	95	0	[W01 32/32] 0x2d8 add.s64 %rd17, %rd17, %rd3
+L	95	1	pc=0x2d8 op=INT space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r64 in=r64,r50\nsrc=pipeline_microbench.sm_70.ptx:193\nptx=add.s64 %rd17, %rd17, %rd3
+E	93	0	SCH
+S	93	0	IS
+L	93	2	Issued to INT
+S	93	3	LANES_32
+L	93	2	active=32/32 live=32/32 mask=0xffffffff
+S	94	0	D
+S	95	0	D
+C	1
+E	89	0	X_ALU
+E	89	3	LANES_32
+E	92	0	IS
+E	93	0	IS
+E	94	0	D
+E	95	0	D
+S	89	0	WB
+L	89	2	Completed / Writeback
+S	92	0	OC
+L	92	2	Operand Collector ready
+S	93	0	OC
+L	93	2	Operand Collector ready
+S	94	0	SCH
+L	94	2	In ibuffer / scheduler wait
+S	94	1	STL_GMEM
+L	94	2	DEP_SCOREBOARD:MEM_GLOBAL (r16:uid83:seq93:MEM_GLOBAL,r17:uid84:seq94:SP_INT), DEP_SCOREBOARD:MEM_GLOBAL (r16:uid83:seq93:MEM_GLOBAL)
+S	95	0	SCH
+L	95	2	In ibuffer / scheduler wait
+C	1
+E	86	0	X_ALU
+E	86	3	LANES_32
+E	89	0	WB
+E	92	0	OC
+E	93	0	OC
+S	86	0	WB
+L	86	2	Completed / Writeback
+S	92	0	X_MEM
+L	92	2	unit=X_MEM acc=4
+S	93	0	X_ALU
+L	93	2	unit=X_ALU acc=0
+W	92	79	0
+R	89	79	0
+C	1
+E	86	0	WB
+S	92	2	L1_LATQ
+L	92	2	reqs=4 hit=0 miss=4 hres=0 byp=0 addrs=0xc000003e0,0xc000003c0,0xc000003a0,0xc00000380
+R	86	80	0
+C	2
+E	93	0	X_ALU
+E	93	3	LANES_32
+S	93	0	WB
+L	93	2	Completed / Writeback
+C	1
+E	93	0	WB
+R	93	81	0
+C	13
+E	88	2	L1_LATQ
+S	88	2	DRAM_MISS
+L	88	2	reqs=4 hit=0 miss=4 hres=0 byp=0 addrs=0xc00000360,0xc00000340,0xc00000320,0xc00000300
+C	4
+E	92	2	L1_LATQ
+S	92	2	DRAM_MISS
+L	92	2	reqs=4 hit=0 miss=4 hres=0 byp=0 addrs=0xc000003e0,0xc000003c0,0xc000003a0,0xc00000380
+C	168
+E	88	0	X_MEM
+E	88	3	LANES_32
+E	90	0	SCH
+E	90	1	STL_GMEM
+S	88	0	WB
+L	88	2	Completed / Writeback
+S	90	0	IS
+L	90	2	Issued to SP
+S	90	3	LANES_32
+L	90	2	active=32/32 live=32/32 mask=0xffffffff
+C	1
+I	96	97	0
+L	96	0	[W00 32/32] 0x2e0 add.s32 %r18, %r18, 1
+L	96	1	pc=0x2e0 op=INT space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r45 in=r45\nsrc=pipeline_microbench.sm_70.ptx:195\nptx=add.s32 %r18, %r18, 1
+I	97	98	0
+L	97	0	[W00 32/32] 0x2e8 setp.lt.s32 %p2, %r18, %r10
+L	97	1	pc=0x2e8 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r3 in=r45,r37\nsrc=pipeline_microbench.sm_70.ptx:197\nptx=setp.lt.s32 %p2, %r18, %r10
+E	88	0	WB
+E	88	2	DRAM_MISS
+E	91	0	SCH
+S	91	0	IS
+L	91	2	Issued to INT
+S	91	3	LANES_32
+L	91	2	active=32/32 live=32/32 mask=0xffffffff
+S	96	0	D
+S	97	0	D
+R	88	82	0
+C	1
+E	90	0	IS
+E	96	0	D
+E	97	0	D
+S	90	0	OC
+L	90	2	Operand Collector ready
+S	96	0	IS
+L	96	2	Issued to INT
+S	96	3	LANES_32
+L	96	2	active=32/32 live=32/32 mask=0xffffffff
+S	97	0	SCH
+L	97	2	In ibuffer / scheduler wait
+C	1
+E	90	0	OC
+E	91	0	IS
+S	90	0	X_FP
+L	90	2	unit=X_FP acc=0
+S	91	0	OC
+L	91	2	Operand Collector ready
+S	97	1	STL_ALU
+L	97	2	DEP_SCOREBOARD:SP_INT (r45:uid87:seq97:SP_INT)
+W	90	74	0
+W	90	88	0
+W	90	89	0
+C	1
+E	91	0	OC
+E	92	0	X_MEM
+E	92	3	LANES_32
+E	94	0	SCH
+E	94	1	STL_GMEM
+E	96	0	IS
+S	91	0	X_ALU
+L	91	2	unit=X_ALU acc=0
+S	92	0	WB
+L	92	2	Completed / Writeback
+S	94	0	IS
+L	94	2	Issued to SP
+S	94	3	LANES_32
+L	94	2	active=32/32 live=32/32 mask=0xffffffff
+S	96	0	OC
+L	96	2	Operand Collector ready
+W	91	32	0
+W	91	75	0
+C	1
+I	98	99	1
+L	98	0	[W01 32/32] 0x2e0 add.s32 %r18, %r18, 1
+L	98	1	pc=0x2e0 op=INT space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r45 in=r45\nsrc=pipeline_microbench.sm_70.ptx:195\nptx=add.s32 %r18, %r18, 1
+I	99	100	1
+L	99	0	[W01 32/32] 0x2e8 setp.lt.s32 %p2, %r18, %r10
+L	99	1	pc=0x2e8 op=ALU space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r3 in=r45,r37\nsrc=pipeline_microbench.sm_70.ptx:197\nptx=setp.lt.s32 %p2, %r18, %r10
+E	92	0	WB
+E	92	2	DRAM_MISS
+E	95	0	SCH
+S	95	0	IS
+L	95	2	Issued to INT
+S	95	3	LANES_32
+L	95	2	active=32/32 live=32/32 mask=0xffffffff
+S	98	0	D
+S	99	0	D
+R	92	83	0
+C	1
+E	94	0	IS
+E	96	0	OC
+E	98	0	D
+E	99	0	D
+S	94	0	OC
+L	94	2	Operand Collector ready
+S	96	0	X_ALU
+L	96	2	unit=X_ALU acc=0
+S	98	0	IS
+L	98	2	Issued to INT
+S	98	3	LANES_32
+L	98	2	active=32/32 live=32/32 mask=0xffffffff
+S	99	0	SCH
+L	99	2	In ibuffer / scheduler wait
+W	96	80	0
+C	1
+E	94	0	OC
+E	95	0	IS
+S	94	0	X_FP
+L	94	2	unit=X_FP acc=0
+S	95	0	OC
+L	95	2	Operand Collector ready
+S	99	1	STL_ALU
+L	99	2	DEP_SCOREBOARD:SP_INT (r45:uid90:seq99:SP_INT)
+W	94	78	0
+W	94	92	0
+W	94	93	0
+C	1
+E	95	0	OC
+E	98	0	IS
+S	95	0	X_ALU
+L	95	2	unit=X_ALU acc=0
+S	98	0	OC
+L	98	2	Operand Collector ready
+W	95	34	0
+W	95	79	0
+C	2
+E	90	0	X_FP
+E	90	3	LANES_32
+E	91	0	X_ALU
+E	91	3	LANES_32
+E	98	0	OC
+S	90	0	WB
+L	90	2	Completed / Writeback
+S	91	0	WB
+L	91	2	Completed / Writeback
+S	98	0	X_ALU
+L	98	2	unit=X_ALU acc=0
+W	98	82	0
+C	1
+E	90	0	WB
+E	91	0	WB
+R	90	84	0
+R	91	85	0
+C	1
+I	100	101	0
+L	100	0	[W00 32/32] 0x2f0 @%p2 bra $L__BB1_2
+L	100	1	pc=0x2f0 op=BRANCH space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=- in=r3\nsrc=pipeline_microbench.sm_70.ptx:198\nptx=@%p2 bra $L__BB1_2
+I	101	102	0
+L	101	0	[W00 32/32] 0x2f8 @%p1 bra $L__BB1_6
+L	101	1	pc=0x2f8 op=BRANCH space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=- in=r2\nsrc=pipeline_microbench.sm_70.ptx:202\nptx=@%p1 bra $L__BB1_6
+E	96	0	X_ALU
+E	96	3	LANES_32
+E	97	0	SCH
+E	97	1	STL_ALU
+S	96	0	WB
+L	96	2	Completed / Writeback
+S	97	0	IS
+L	97	2	Issued to INT
+S	97	3	LANES_32
+L	97	2	active=32/32 live=32/32 mask=0xffffffff
+S	100	0	D
+S	101	0	D
+L	101	2	Flushed: FLUSH
+C	1
+E	96	0	WB
+E	100	0	D
+S	100	0	SCH
+L	100	2	In ibuffer / scheduler wait
+S	100	1	STL_ALU
+L	100	2	DEP_SCOREBOARD:SP_INT (r3:uid91:seq98:SP_INT)
+R	96	86	0
+C	1
+E	94	0	X_FP
+E	94	3	LANES_32
+E	95	0	X_ALU
+E	95	3	LANES_32
+E	97	0	IS
+S	94	0	WB
+L	94	2	Completed / Writeback
+S	95	0	WB
+L	95	2	Completed / Writeback
+S	97	0	OC
+L	97	2	Operand Collector ready
+C	1
+E	94	0	WB
+E	95	0	WB
+E	97	0	OC
+S	97	0	X_ALU
+L	97	2	unit=X_ALU acc=0
+W	97	5	0
+W	97	96	0
+R	94	87	0
+R	95	88	0
+C	1
+I	102	103	1
+L	102	0	[W01 32/32] 0x2f0 @%p2 bra $L__BB1_2
+L	102	1	pc=0x2f0 op=BRANCH space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=- in=r3\nsrc=pipeline_microbench.sm_70.ptx:198\nptx=@%p2 bra $L__BB1_2
+I	103	104	1
+L	103	0	[W01 32/32] 0x2f8 @%p1 bra $L__BB1_6
+L	103	1	pc=0x2f8 op=BRANCH space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=- in=r2\nsrc=pipeline_microbench.sm_70.ptx:202\nptx=@%p1 bra $L__BB1_6
+E	98	0	X_ALU
+E	98	3	LANES_32
+E	99	0	SCH
+E	99	1	STL_ALU
+S	98	0	WB
+L	98	2	Completed / Writeback
+S	99	0	IS
+L	99	2	Issued to INT
+S	99	3	LANES_32
+L	99	2	active=32/32 live=32/32 mask=0xffffffff
+S	102	0	D
+S	103	0	D
+L	103	2	Flushed: FLUSH
+C	1
+E	98	0	WB
+E	102	0	D
+S	102	0	SCH
+L	102	2	In ibuffer / scheduler wait
+S	102	1	STL_ALU
+L	102	2	DEP_SCOREBOARD:SP_INT (r3:uid92:seq100:SP_INT)
+R	98	89	0
+C	1
+E	97	0	X_ALU
+E	97	3	LANES_32
+E	99	0	IS
+E	100	0	SCH
+E	100	1	STL_ALU
+S	97	0	WB
+L	97	2	Completed / Writeback
+S	99	0	OC
+L	99	2	Operand Collector ready
+S	100	0	IS
+L	100	2	Issued to INT
+S	100	3	LANES_32
+L	100	2	active=32/32 live=32/32 mask=0xffffffff
+C	1
+I	104	105	0
+L	104	0	[W00 32/32] 0x2c0 ld.global.nc.f32 %f9, [%rd17]
+L	104	1	pc=0x2c0 op=LD space=GLOBAL sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r16 in=r64\nsrc=pipeline_microbench.sm_70.ptx:188\nptx=ld.global.nc.f32 %f9, [%rd17]
+I	105	106	0
+L	105	0	[W00 32/32] 0x2c8 mov.f32 %f10, 0f3F666666
+L	105	1	pc=0x2c8 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r17 in=-\nsrc=pipeline_microbench.sm_70.ptx:190\nptx=mov.f32 %f10, 0f3F666666
+E	97	0	WB
+E	99	0	OC
+E	100	0	IS
+E	101	0	D
+S	99	0	X_ALU
+L	99	2	unit=X_ALU acc=0
+S	100	0	OC
+L	100	2	Operand Collector ready
+S	104	0	D
+S	105	0	D
+W	99	7	0
+W	99	98	0
+R	97	90	0
+R	101	0	1
+C	1
+E	100	0	OC
+E	104	0	D
+E	105	0	D
+S	100	0	X_ALU
+L	100	2	unit=X_ALU acc=0
+S	104	0	IS
+L	104	2	Issued to MEM
+S	104	3	LANES_32
+L	104	2	active=32/32 live=32/32 mask=0xffffffff
+S	105	0	SCH
+L	105	2	In ibuffer / scheduler wait
+W	100	97	0
+C	1
+I	106	107	0
+L	106	0	[W00 32/32] 0x2d0 fma.rn.f32 %f17, %f17, %f10, %f9
+L	106	1	pc=0x2d0 op=SP space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r24 in=r24,r17,r16\nsrc=pipeline_microbench.sm_70.ptx:191\nptx=fma.rn.f32 %f17, %f17, %f10, %f9
+I	107	108	0
+L	107	0	[W00 32/32] 0x2d8 add.s64 %rd17, %rd17, %rd3
+L	107	1	pc=0x2d8 op=INT space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r64 in=r64,r50\nsrc=pipeline_microbench.sm_70.ptx:193\nptx=add.s64 %rd17, %rd17, %rd3
+E	105	0	SCH
+S	105	0	IS
+L	105	2	Issued to INT
+S	105	3	LANES_32
+L	105	2	active=32/32 live=32/32 mask=0xffffffff
+S	106	0	D
+S	107	0	D
+C	1
+E	99	0	X_ALU
+E	99	3	LANES_32
+E	102	0	SCH
+E	102	1	STL_ALU
+E	104	0	IS
+E	105	0	IS
+E	106	0	D
+E	107	0	D
+S	99	0	WB
+L	99	2	Completed / Writeback
+S	102	0	IS
+L	102	2	Issued to INT
+S	102	3	LANES_32
+L	102	2	active=32/32 live=32/32 mask=0xffffffff
+S	104	0	OC
+L	104	2	Operand Collector ready
+S	105	0	OC
+L	105	2	Operand Collector ready
+S	106	0	SCH
+L	106	2	In ibuffer / scheduler wait
+S	106	1	STL_GMEM
+L	106	2	DEP_SCOREBOARD:MEM_GLOBAL (r16:uid94:seq105:MEM_GLOBAL,r17:uid95:seq106:SP_INT), DEP_SCOREBOARD:MEM_GLOBAL (r16:uid94:seq105:MEM_GLOBAL)
+S	107	0	SCH
+L	107	2	In ibuffer / scheduler wait
+C	1
+I	108	109	1
+L	108	0	[W01 32/32] 0x2c0 ld.global.nc.f32 %f9, [%rd17]
+L	108	1	pc=0x2c0 op=LD space=GLOBAL sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r16 in=r64\nsrc=pipeline_microbench.sm_70.ptx:188\nptx=ld.global.nc.f32 %f9, [%rd17]
+I	109	110	1
+L	109	0	[W01 32/32] 0x2c8 mov.f32 %f10, 0f3F666666
+L	109	1	pc=0x2c8 op=ALU space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r17 in=-\nsrc=pipeline_microbench.sm_70.ptx:190\nptx=mov.f32 %f10, 0f3F666666
+E	99	0	WB
+E	100	0	X_ALU
+E	100	3	LANES_32
+E	102	0	IS
+E	103	0	D
+E	104	0	OC
+E	105	0	OC
+S	100	0	WB
+L	100	2	Completed / Writeback
+S	102	0	OC
+L	102	2	Operand Collector ready
+S	104	0	X_MEM
+L	104	2	unit=X_MEM acc=4
+S	105	0	X_ALU
+L	105	2	unit=X_ALU acc=0
+S	108	0	D
+S	109	0	D
+W	104	91	0
+R	99	91	0
+R	103	0	1
+C	1
+E	100	0	WB
+E	102	0	OC
+E	108	0	D
+E	109	0	D
+S	102	0	X_ALU
+L	102	2	unit=X_ALU acc=0
+S	104	2	L1_LATQ
+L	104	2	reqs=4 hit=0 miss=4 hres=0 byp=0 addrs=0xc00000460,0xc00000440,0xc00000420,0xc00000400
+S	108	0	IS
+L	108	2	Issued to MEM
+S	108	3	LANES_32
+L	108	2	active=32/32 live=32/32 mask=0xffffffff
+S	109	0	SCH
+L	109	2	In ibuffer / scheduler wait
+W	102	99	0
+R	100	92	0
+C	1
+I	110	111	1
+L	110	0	[W01 32/32] 0x2d0 fma.rn.f32 %f17, %f17, %f10, %f9
+L	110	1	pc=0x2d0 op=SP space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r24 in=r24,r17,r16\nsrc=pipeline_microbench.sm_70.ptx:191\nptx=fma.rn.f32 %f17, %f17, %f10, %f9
+I	111	112	1
+L	111	0	[W01 32/32] 0x2d8 add.s64 %rd17, %rd17, %rd3
+L	111	1	pc=0x2d8 op=INT space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r64 in=r64,r50\nsrc=pipeline_microbench.sm_70.ptx:193\nptx=add.s64 %rd17, %rd17, %rd3
+E	109	0	SCH
+S	109	0	IS
+L	109	2	Issued to INT
+S	109	3	LANES_32
+L	109	2	active=32/32 live=32/32 mask=0xffffffff
+S	110	0	D
+S	111	0	D
+C	1
+E	105	0	X_ALU
+E	105	3	LANES_32
+E	108	0	IS
+E	109	0	IS
+E	110	0	D
+E	111	0	D
+S	105	0	WB
+L	105	2	Completed / Writeback
+S	108	0	OC
+L	108	2	Operand Collector ready
+S	109	0	OC
+L	109	2	Operand Collector ready
+S	110	0	SCH
+L	110	2	In ibuffer / scheduler wait
+S	110	1	STL_GMEM
+L	110	2	DEP_SCOREBOARD:MEM_GLOBAL (r16:uid97:seq109:MEM_GLOBAL,r17:uid98:seq110:SP_INT), DEP_SCOREBOARD:MEM_GLOBAL (r16:uid97:seq109:MEM_GLOBAL)
+S	111	0	SCH
+L	111	2	In ibuffer / scheduler wait
+C	1
+E	102	0	X_ALU
+E	102	3	LANES_32
+E	105	0	WB
+E	108	0	OC
+E	109	0	OC
+S	102	0	WB
+L	102	2	Completed / Writeback
+S	108	0	X_MEM
+L	108	2	unit=X_MEM acc=4
+S	109	0	X_ALU
+L	109	2	unit=X_ALU acc=0
+W	108	95	0
+R	105	93	0
+C	1
+E	102	0	WB
+S	108	2	L1_LATQ
+L	108	2	reqs=4 hit=0 miss=4 hres=0 byp=0 addrs=0xc000004e0,0xc000004c0,0xc000004a0,0xc00000480
+R	102	94	0
+C	2
+E	109	0	X_ALU
+E	109	3	LANES_32
+S	109	0	WB
+L	109	2	Completed / Writeback
+C	1
+E	109	0	WB
+R	109	95	0
+C	13
+E	104	2	L1_LATQ
+S	104	2	DRAM_MISS
+L	104	2	reqs=4 hit=0 miss=4 hres=0 byp=0 addrs=0xc00000460,0xc00000440,0xc00000420,0xc00000400
+C	4
+E	108	2	L1_LATQ
+S	108	2	DRAM_MISS
+L	108	2	reqs=4 hit=0 miss=4 hres=0 byp=0 addrs=0xc000004e0,0xc000004c0,0xc000004a0,0xc00000480
+C	168
+E	104	0	X_MEM
+E	104	3	LANES_32
+E	106	0	SCH
+E	106	1	STL_GMEM
+S	104	0	WB
+L	104	2	Completed / Writeback
+S	106	0	IS
+L	106	2	Issued to SP
+S	106	3	LANES_32
+L	106	2	active=32/32 live=32/32 mask=0xffffffff
+C	1
+I	112	113	0
+L	112	0	[W00 32/32] 0x2e0 add.s32 %r18, %r18, 1
+L	112	1	pc=0x2e0 op=INT space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r45 in=r45\nsrc=pipeline_microbench.sm_70.ptx:195\nptx=add.s32 %r18, %r18, 1
+I	113	114	0
+L	113	0	[W00 32/32] 0x2e8 setp.lt.s32 %p2, %r18, %r10
+L	113	1	pc=0x2e8 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r3 in=r45,r37\nsrc=pipeline_microbench.sm_70.ptx:197\nptx=setp.lt.s32 %p2, %r18, %r10
+E	104	0	WB
+E	104	2	DRAM_MISS
+E	107	0	SCH
+S	107	0	IS
+L	107	2	Issued to INT
+S	107	3	LANES_32
+L	107	2	active=32/32 live=32/32 mask=0xffffffff
+S	112	0	D
+S	113	0	D
+R	104	96	0
+C	1
+E	106	0	IS
+E	112	0	D
+E	113	0	D
+S	106	0	OC
+L	106	2	Operand Collector ready
+S	112	0	IS
+L	112	2	Issued to INT
+S	112	3	LANES_32
+L	112	2	active=32/32 live=32/32 mask=0xffffffff
+S	113	0	SCH
+L	113	2	In ibuffer / scheduler wait
+C	1
+E	106	0	OC
+E	107	0	IS
+S	106	0	X_FP
+L	106	2	unit=X_FP acc=0
+S	107	0	OC
+L	107	2	Operand Collector ready
+S	113	1	STL_ALU
+L	113	2	DEP_SCOREBOARD:SP_INT (r45:uid101:seq113:SP_INT)
+W	106	90	0
+W	106	104	0
+W	106	105	0
+C	1
+E	107	0	OC
+E	108	0	X_MEM
+E	108	3	LANES_32
+E	110	0	SCH
+E	110	1	STL_GMEM
+E	112	0	IS
+S	107	0	X_ALU
+L	107	2	unit=X_ALU acc=0
+S	108	0	WB
+L	108	2	Completed / Writeback
+S	110	0	IS
+L	110	2	Issued to SP
+S	110	3	LANES_32
+L	110	2	active=32/32 live=32/32 mask=0xffffffff
+S	112	0	OC
+L	112	2	Operand Collector ready
+W	107	32	0
+W	107	91	0
+C	1
+I	114	115	1
+L	114	0	[W01 32/32] 0x2e0 add.s32 %r18, %r18, 1
+L	114	1	pc=0x2e0 op=INT space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r45 in=r45\nsrc=pipeline_microbench.sm_70.ptx:195\nptx=add.s32 %r18, %r18, 1
+I	115	116	1
+L	115	0	[W01 32/32] 0x2e8 setp.lt.s32 %p2, %r18, %r10
+L	115	1	pc=0x2e8 op=ALU space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r3 in=r45,r37\nsrc=pipeline_microbench.sm_70.ptx:197\nptx=setp.lt.s32 %p2, %r18, %r10
+E	108	0	WB
+E	108	2	DRAM_MISS
+E	111	0	SCH
+S	111	0	IS
+L	111	2	Issued to INT
+S	111	3	LANES_32
+L	111	2	active=32/32 live=32/32 mask=0xffffffff
+S	114	0	D
+S	115	0	D
+R	108	97	0
+C	1
+E	110	0	IS
+E	112	0	OC
+E	114	0	D
+E	115	0	D
+S	110	0	OC
+L	110	2	Operand Collector ready
+S	112	0	X_ALU
+L	112	2	unit=X_ALU acc=0
+S	114	0	IS
+L	114	2	Issued to INT
+S	114	3	LANES_32
+L	114	2	active=32/32 live=32/32 mask=0xffffffff
+S	115	0	SCH
+L	115	2	In ibuffer / scheduler wait
+W	112	96	0
+C	1
+E	110	0	OC
+E	111	0	IS
+S	110	0	X_FP
+L	110	2	unit=X_FP acc=0
+S	111	0	OC
+L	111	2	Operand Collector ready
+S	115	1	STL_ALU
+L	115	2	DEP_SCOREBOARD:SP_INT (r45:uid104:seq115:SP_INT)
+W	110	94	0
+W	110	108	0
+W	110	109	0
+C	1
+E	111	0	OC
+E	114	0	IS
+S	111	0	X_ALU
+L	111	2	unit=X_ALU acc=0
+S	114	0	OC
+L	114	2	Operand Collector ready
+W	111	34	0
+W	111	95	0
+C	2
+E	106	0	X_FP
+E	106	3	LANES_32
+E	107	0	X_ALU
+E	107	3	LANES_32
+E	114	0	OC
+S	106	0	WB
+L	106	2	Completed / Writeback
+S	107	0	WB
+L	107	2	Completed / Writeback
+S	114	0	X_ALU
+L	114	2	unit=X_ALU acc=0
+W	114	98	0
+C	1
+E	106	0	WB
+E	107	0	WB
+R	106	98	0
+R	107	99	0
+C	1
+I	116	117	0
+L	116	0	[W00 32/32] 0x2f0 @%p2 bra $L__BB1_2
+L	116	1	pc=0x2f0 op=BRANCH space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=- in=r3\nsrc=pipeline_microbench.sm_70.ptx:198\nptx=@%p2 bra $L__BB1_2
+I	117	118	0
+L	117	0	[W00 32/32] 0x2f8 @%p1 bra $L__BB1_6
+L	117	1	pc=0x2f8 op=BRANCH space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=- in=r2\nsrc=pipeline_microbench.sm_70.ptx:202\nptx=@%p1 bra $L__BB1_6
+E	112	0	X_ALU
+E	112	3	LANES_32
+E	113	0	SCH
+E	113	1	STL_ALU
+S	112	0	WB
+L	112	2	Completed / Writeback
+S	113	0	IS
+L	113	2	Issued to INT
+S	113	3	LANES_32
+L	113	2	active=32/32 live=32/32 mask=0xffffffff
+S	116	0	D
+S	117	0	D
+L	117	2	Flushed: FLUSH
+C	1
+E	112	0	WB
+E	116	0	D
+S	116	0	SCH
+L	116	2	In ibuffer / scheduler wait
+S	116	1	STL_ALU
+L	116	2	DEP_SCOREBOARD:SP_INT (r3:uid105:seq114:SP_INT)
+R	112	100	0
+C	1
+E	110	0	X_FP
+E	110	3	LANES_32
+E	111	0	X_ALU
+E	111	3	LANES_32
+E	113	0	IS
+S	110	0	WB
+L	110	2	Completed / Writeback
+S	111	0	WB
+L	111	2	Completed / Writeback
+S	113	0	OC
+L	113	2	Operand Collector ready
+C	1
+E	110	0	WB
+E	111	0	WB
+E	113	0	OC
+S	113	0	X_ALU
+L	113	2	unit=X_ALU acc=0
+W	113	5	0
+W	113	112	0
+R	110	101	0
+R	111	102	0
+C	1
+I	118	119	1
+L	118	0	[W01 32/32] 0x2f0 @%p2 bra $L__BB1_2
+L	118	1	pc=0x2f0 op=BRANCH space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=- in=r3\nsrc=pipeline_microbench.sm_70.ptx:198\nptx=@%p2 bra $L__BB1_2
+I	119	120	1
+L	119	0	[W01 32/32] 0x2f8 @%p1 bra $L__BB1_6
+L	119	1	pc=0x2f8 op=BRANCH space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=- in=r2\nsrc=pipeline_microbench.sm_70.ptx:202\nptx=@%p1 bra $L__BB1_6
+E	114	0	X_ALU
+E	114	3	LANES_32
+E	115	0	SCH
+E	115	1	STL_ALU
+S	114	0	WB
+L	114	2	Completed / Writeback
+S	115	0	IS
+L	115	2	Issued to INT
+S	115	3	LANES_32
+L	115	2	active=32/32 live=32/32 mask=0xffffffff
+S	118	0	D
+S	119	0	D
+L	119	2	Flushed: FLUSH
+C	1
+E	114	0	WB
+E	118	0	D
+S	118	0	SCH
+L	118	2	In ibuffer / scheduler wait
+S	118	1	STL_ALU
+L	118	2	DEP_SCOREBOARD:SP_INT (r3:uid106:seq116:SP_INT)
+R	114	103	0
+C	1
+E	113	0	X_ALU
+E	113	3	LANES_32
+E	115	0	IS
+E	116	0	SCH
+E	116	1	STL_ALU
+S	113	0	WB
+L	113	2	Completed / Writeback
+S	115	0	OC
+L	115	2	Operand Collector ready
+S	116	0	IS
+L	116	2	Issued to INT
+S	116	3	LANES_32
+L	116	2	active=32/32 live=32/32 mask=0xffffffff
+C	1
+I	120	121	0
+L	120	0	[W00 32/32] 0x2c0 ld.global.nc.f32 %f9, [%rd17]
+L	120	1	pc=0x2c0 op=LD space=GLOBAL sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r16 in=r64\nsrc=pipeline_microbench.sm_70.ptx:188\nptx=ld.global.nc.f32 %f9, [%rd17]
+I	121	122	0
+L	121	0	[W00 32/32] 0x2c8 mov.f32 %f10, 0f3F666666
+L	121	1	pc=0x2c8 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r17 in=-\nsrc=pipeline_microbench.sm_70.ptx:190\nptx=mov.f32 %f10, 0f3F666666
+E	113	0	WB
+E	115	0	OC
+E	116	0	IS
+E	117	0	D
+S	115	0	X_ALU
+L	115	2	unit=X_ALU acc=0
+S	116	0	OC
+L	116	2	Operand Collector ready
+S	120	0	D
+S	121	0	D
+W	115	7	0
+W	115	114	0
+R	113	104	0
+R	117	0	1
+C	1
+E	116	0	OC
+E	120	0	D
+E	121	0	D
+S	116	0	X_ALU
+L	116	2	unit=X_ALU acc=0
+S	120	0	IS
+L	120	2	Issued to MEM
+S	120	3	LANES_32
+L	120	2	active=32/32 live=32/32 mask=0xffffffff
+S	121	0	SCH
+L	121	2	In ibuffer / scheduler wait
+W	116	113	0
+C	1
+I	122	123	0
+L	122	0	[W00 32/32] 0x2d0 fma.rn.f32 %f17, %f17, %f10, %f9
+L	122	1	pc=0x2d0 op=SP space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r24 in=r24,r17,r16\nsrc=pipeline_microbench.sm_70.ptx:191\nptx=fma.rn.f32 %f17, %f17, %f10, %f9
+I	123	124	0
+L	123	0	[W00 32/32] 0x2d8 add.s64 %rd17, %rd17, %rd3
+L	123	1	pc=0x2d8 op=INT space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r64 in=r64,r50\nsrc=pipeline_microbench.sm_70.ptx:193\nptx=add.s64 %rd17, %rd17, %rd3
+E	121	0	SCH
+S	121	0	IS
+L	121	2	Issued to INT
+S	121	3	LANES_32
+L	121	2	active=32/32 live=32/32 mask=0xffffffff
+S	122	0	D
+S	123	0	D
+C	1
+E	115	0	X_ALU
+E	115	3	LANES_32
+E	118	0	SCH
+E	118	1	STL_ALU
+E	120	0	IS
+E	121	0	IS
+E	122	0	D
+E	123	0	D
+S	115	0	WB
+L	115	2	Completed / Writeback
+S	118	0	IS
+L	118	2	Issued to INT
+S	118	3	LANES_32
+L	118	2	active=32/32 live=32/32 mask=0xffffffff
+S	120	0	OC
+L	120	2	Operand Collector ready
+S	121	0	OC
+L	121	2	Operand Collector ready
+S	122	0	SCH
+L	122	2	In ibuffer / scheduler wait
+S	122	1	STL_GMEM
+L	122	2	DEP_SCOREBOARD:MEM_GLOBAL (r16:uid108:seq121:MEM_GLOBAL,r17:uid109:seq122:SP_INT)
+S	123	0	SCH
+L	123	2	In ibuffer / scheduler wait
+C	1
+I	124	125	1
+L	124	0	[W01 32/32] 0x2c0 ld.global.nc.f32 %f9, [%rd17]
+L	124	1	pc=0x2c0 op=LD space=GLOBAL sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r16 in=r64\nsrc=pipeline_microbench.sm_70.ptx:188\nptx=ld.global.nc.f32 %f9, [%rd17]
+I	125	126	1
+L	125	0	[W01 32/32] 0x2c8 mov.f32 %f10, 0f3F666666
+L	125	1	pc=0x2c8 op=ALU space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r17 in=-\nsrc=pipeline_microbench.sm_70.ptx:190\nptx=mov.f32 %f10, 0f3F666666
+E	115	0	WB
+E	116	0	X_ALU
+E	116	3	LANES_32
+E	118	0	IS
+E	119	0	D
+E	120	0	OC
+E	121	0	OC
+S	116	0	WB
+L	116	2	Completed / Writeback
+S	118	0	OC
+L	118	2	Operand Collector ready
+S	120	0	X_MEM
+L	120	2	unit=X_MEM acc=4
+S	121	0	X_ALU
+L	121	2	unit=X_ALU acc=0
+S	124	0	D
+S	125	0	D
+W	120	107	0
+R	115	105	0
+R	119	0	1
+C	1
+E	116	0	WB
+E	118	0	OC
+E	124	0	D
+E	125	0	D
+S	118	0	X_ALU
+L	118	2	unit=X_ALU acc=0
+S	120	2	L1_LATQ
+L	120	2	reqs=4 hit=0 miss=4 hres=0 byp=0 addrs=0xc00000560,0xc00000540,0xc00000520,0xc00000500
+S	124	0	IS
+L	124	2	Issued to MEM
+S	124	3	LANES_32
+L	124	2	active=32/32 live=32/32 mask=0xffffffff
+S	125	0	SCH
+L	125	2	In ibuffer / scheduler wait
+W	118	115	0
+R	116	106	0
+C	1
+I	126	127	1
+L	126	0	[W01 32/32] 0x2d0 fma.rn.f32 %f17, %f17, %f10, %f9
+L	126	1	pc=0x2d0 op=SP space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r24 in=r24,r17,r16\nsrc=pipeline_microbench.sm_70.ptx:191\nptx=fma.rn.f32 %f17, %f17, %f10, %f9
+I	127	128	1
+L	127	0	[W01 32/32] 0x2d8 add.s64 %rd17, %rd17, %rd3
+L	127	1	pc=0x2d8 op=INT space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r64 in=r64,r50\nsrc=pipeline_microbench.sm_70.ptx:193\nptx=add.s64 %rd17, %rd17, %rd3
+E	125	0	SCH
+S	125	0	IS
+L	125	2	Issued to INT
+S	125	3	LANES_32
+L	125	2	active=32/32 live=32/32 mask=0xffffffff
+S	126	0	D
+S	127	0	D
+C	1
+E	121	0	X_ALU
+E	121	3	LANES_32
+E	124	0	IS
+E	125	0	IS
+E	126	0	D
+E	127	0	D
+S	121	0	WB
+L	121	2	Completed / Writeback
+S	124	0	OC
+L	124	2	Operand Collector ready
+S	125	0	OC
+L	125	2	Operand Collector ready
+S	126	0	SCH
+L	126	2	In ibuffer / scheduler wait
+S	126	1	STL_GMEM
+L	126	2	DEP_SCOREBOARD:MEM_GLOBAL (r16:uid111:seq125:MEM_GLOBAL,r17:uid112:seq126:SP_INT)
+S	127	0	SCH
+L	127	2	In ibuffer / scheduler wait
+C	1
+E	118	0	X_ALU
+E	118	3	LANES_32
+E	121	0	WB
+E	124	0	OC
+E	125	0	OC
+S	118	0	WB
+L	118	2	Completed / Writeback
+S	124	0	X_MEM
+L	124	2	unit=X_MEM acc=4
+S	125	0	X_ALU
+L	125	2	unit=X_ALU acc=0
+W	124	111	0
+R	121	107	0
+C	1
+E	118	0	WB
+S	124	2	L1_LATQ
+L	124	2	reqs=4 hit=0 miss=4 hres=0 byp=0 addrs=0xc000005e0,0xc000005c0,0xc000005a0,0xc00000580
+R	118	108	0
+C	2
+E	125	0	X_ALU
+E	125	3	LANES_32
+S	125	0	WB
+L	125	2	Completed / Writeback
+C	1
+E	125	0	WB
+R	125	109	0
+C	13
+E	120	2	L1_LATQ
+S	120	2	DRAM_MISS
+L	120	2	reqs=4 hit=0 miss=4 hres=0 byp=0 addrs=0xc00000560,0xc00000540,0xc00000520,0xc00000500
+C	4
+E	124	2	L1_LATQ
+S	124	2	DRAM_MISS
+L	124	2	reqs=4 hit=0 miss=4 hres=0 byp=0 addrs=0xc000005e0,0xc000005c0,0xc000005a0,0xc00000580
+C	168
+E	120	0	X_MEM
+E	120	3	LANES_32
+E	122	0	SCH
+E	122	1	STL_GMEM
+S	120	0	WB
+L	120	2	Completed / Writeback
+S	122	0	IS
+L	122	2	Issued to SP
+S	122	3	LANES_32
+L	122	2	active=32/32 live=32/32 mask=0xffffffff
+C	1
+I	128	129	0
+L	128	0	[W00 32/32] 0x2e0 add.s32 %r18, %r18, 1
+L	128	1	pc=0x2e0 op=INT space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r45 in=r45\nsrc=pipeline_microbench.sm_70.ptx:195\nptx=add.s32 %r18, %r18, 1
+I	129	130	0
+L	129	0	[W00 32/32] 0x2e8 setp.lt.s32 %p2, %r18, %r10
+L	129	1	pc=0x2e8 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r3 in=r45,r37\nsrc=pipeline_microbench.sm_70.ptx:197\nptx=setp.lt.s32 %p2, %r18, %r10
+E	120	0	WB
+E	120	2	DRAM_MISS
+E	123	0	SCH
+S	123	0	IS
+L	123	2	Issued to INT
+S	123	3	LANES_32
+L	123	2	active=32/32 live=32/32 mask=0xffffffff
+S	128	0	D
+S	129	0	D
+R	120	110	0
+C	1
+E	122	0	IS
+E	128	0	D
+E	129	0	D
+S	122	0	OC
+L	122	2	Operand Collector ready
+S	128	0	IS
+L	128	2	Issued to INT
+S	128	3	LANES_32
+L	128	2	active=32/32 live=32/32 mask=0xffffffff
+S	129	0	SCH
+L	129	2	In ibuffer / scheduler wait
+C	1
+E	122	0	OC
+E	123	0	IS
+S	122	0	X_FP
+L	122	2	unit=X_FP acc=0
+S	123	0	OC
+L	123	2	Operand Collector ready
+S	129	1	STL_ALU
+L	129	2	DEP_SCOREBOARD:SP_INT (r45:uid115:seq129:SP_INT)
+W	122	106	0
+W	122	120	0
+W	122	121	0
+C	1
+E	123	0	OC
+E	124	0	X_MEM
+E	124	3	LANES_32
+E	126	0	SCH
+E	126	1	STL_GMEM
+E	128	0	IS
+S	123	0	X_ALU
+L	123	2	unit=X_ALU acc=0
+S	124	0	WB
+L	124	2	Completed / Writeback
+S	126	0	IS
+L	126	2	Issued to SP
+S	126	3	LANES_32
+L	126	2	active=32/32 live=32/32 mask=0xffffffff
+S	128	0	OC
+L	128	2	Operand Collector ready
+W	123	32	0
+W	123	107	0
+C	1
+I	130	131	1
+L	130	0	[W01 32/32] 0x2e0 add.s32 %r18, %r18, 1
+L	130	1	pc=0x2e0 op=INT space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r45 in=r45\nsrc=pipeline_microbench.sm_70.ptx:195\nptx=add.s32 %r18, %r18, 1
+I	131	132	1
+L	131	0	[W01 32/32] 0x2e8 setp.lt.s32 %p2, %r18, %r10
+L	131	1	pc=0x2e8 op=ALU space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r3 in=r45,r37\nsrc=pipeline_microbench.sm_70.ptx:197\nptx=setp.lt.s32 %p2, %r18, %r10
+E	124	0	WB
+E	124	2	DRAM_MISS
+E	127	0	SCH
+S	127	0	IS
+L	127	2	Issued to INT
+S	127	3	LANES_32
+L	127	2	active=32/32 live=32/32 mask=0xffffffff
+S	130	0	D
+S	131	0	D
+R	124	111	0
+C	1
+E	126	0	IS
+E	128	0	OC
+E	130	0	D
+E	131	0	D
+S	126	0	OC
+L	126	2	Operand Collector ready
+S	128	0	X_ALU
+L	128	2	unit=X_ALU acc=0
+S	130	0	IS
+L	130	2	Issued to INT
+S	130	3	LANES_32
+L	130	2	active=32/32 live=32/32 mask=0xffffffff
+S	131	0	SCH
+L	131	2	In ibuffer / scheduler wait
+W	128	112	0
+C	1
+E	126	0	OC
+E	127	0	IS
+S	126	0	X_FP
+L	126	2	unit=X_FP acc=0
+S	127	0	OC
+L	127	2	Operand Collector ready
+S	131	1	STL_ALU
+L	131	2	DEP_SCOREBOARD:SP_INT (r45:uid118:seq131:SP_INT)
+W	126	110	0
+W	126	124	0
+W	126	125	0
+C	1
+E	127	0	OC
+E	130	0	IS
+S	127	0	X_ALU
+L	127	2	unit=X_ALU acc=0
+S	130	0	OC
+L	130	2	Operand Collector ready
+W	127	34	0
+W	127	111	0
+C	2
+E	122	0	X_FP
+E	122	3	LANES_32
+E	123	0	X_ALU
+E	123	3	LANES_32
+E	130	0	OC
+S	122	0	WB
+L	122	2	Completed / Writeback
+S	123	0	WB
+L	123	2	Completed / Writeback
+S	130	0	X_ALU
+L	130	2	unit=X_ALU acc=0
+W	130	114	0
+C	1
+E	122	0	WB
+E	123	0	WB
+R	122	112	0
+R	123	113	0
+C	1
+I	132	133	0
+L	132	0	[W00 32/32] 0x2f0 @%p2 bra $L__BB1_2
+L	132	1	pc=0x2f0 op=BRANCH space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=- in=r3\nsrc=pipeline_microbench.sm_70.ptx:198\nptx=@%p2 bra $L__BB1_2
+I	133	134	0
+L	133	0	[W00 32/32] 0x2f8 @%p1 bra $L__BB1_6
+L	133	1	pc=0x2f8 op=BRANCH space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=- in=r2\nsrc=pipeline_microbench.sm_70.ptx:202\nptx=@%p1 bra $L__BB1_6
+E	128	0	X_ALU
+E	128	3	LANES_32
+E	129	0	SCH
+E	129	1	STL_ALU
+S	128	0	WB
+L	128	2	Completed / Writeback
+S	129	0	IS
+L	129	2	Issued to INT
+S	129	3	LANES_32
+L	129	2	active=32/32 live=32/32 mask=0xffffffff
+S	132	0	D
+S	133	0	D
+C	1
+E	128	0	WB
+E	132	0	D
+E	133	0	D
+S	132	0	SCH
+L	132	2	In ibuffer / scheduler wait
+S	132	1	STL_ALU
+L	132	2	DEP_SCOREBOARD:SP_INT (r3:uid119:seq130:SP_INT)
+S	133	0	SCH
+L	133	2	In ibuffer / scheduler wait
+R	128	114	0
+C	1
+E	126	0	X_FP
+E	126	3	LANES_32
+E	127	0	X_ALU
+E	127	3	LANES_32
+E	129	0	IS
+S	126	0	WB
+L	126	2	Completed / Writeback
+S	127	0	WB
+L	127	2	Completed / Writeback
+S	129	0	OC
+L	129	2	Operand Collector ready
+C	1
+E	126	0	WB
+E	127	0	WB
+E	129	0	OC
+S	129	0	X_ALU
+L	129	2	unit=X_ALU acc=0
+W	129	5	0
+W	129	128	0
+R	126	115	0
+R	127	116	0
+C	1
+I	134	135	1
+L	134	0	[W01 32/32] 0x2f0 @%p2 bra $L__BB1_2
+L	134	1	pc=0x2f0 op=BRANCH space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=- in=r3\nsrc=pipeline_microbench.sm_70.ptx:198\nptx=@%p2 bra $L__BB1_2
+I	135	136	1
+L	135	0	[W01 32/32] 0x2f8 @%p1 bra $L__BB1_6
+L	135	1	pc=0x2f8 op=BRANCH space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=- in=r2\nsrc=pipeline_microbench.sm_70.ptx:202\nptx=@%p1 bra $L__BB1_6
+E	130	0	X_ALU
+E	130	3	LANES_32
+E	131	0	SCH
+E	131	1	STL_ALU
+S	130	0	WB
+L	130	2	Completed / Writeback
+S	131	0	IS
+L	131	2	Issued to INT
+S	131	3	LANES_32
+L	131	2	active=32/32 live=32/32 mask=0xffffffff
+S	134	0	D
+S	135	0	D
+C	1
+E	130	0	WB
+E	134	0	D
+E	135	0	D
+S	134	0	SCH
+L	134	2	In ibuffer / scheduler wait
+S	134	1	STL_ALU
+L	134	2	DEP_SCOREBOARD:SP_INT (r3:uid120:seq132:SP_INT)
+S	135	0	SCH
+L	135	2	In ibuffer / scheduler wait
+R	130	117	0
+C	1
+E	129	0	X_ALU
+E	129	3	LANES_32
+E	131	0	IS
+E	132	0	SCH
+E	132	1	STL_ALU
+S	129	0	WB
+L	129	2	Completed / Writeback
+S	131	0	OC
+L	131	2	Operand Collector ready
+S	132	0	IS
+L	132	2	Issued to INT
+S	132	3	LANES_32
+L	132	2	active=32/32 live=32/32 mask=0xffffffff
+C	1
+I	136	137	0
+L	136	0	[W00 32/32] 0x300 setp.leu.f32 %p4, %f17, 0fF149F2CA
+L	136	1	pc=0x300 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r5 in=r24\nsrc=pipeline_microbench.sm_70.ptx:205\nptx=setp.leu.f32 %p4, %f17, 0fF149F2CA
+I	137	138	0
+L	137	0	[W00 32/32] 0x308 selp.u32 %r14, 1, 0, %p4
+L	137	1	pc=0x308 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r41 in=r5\nsrc=pipeline_microbench.sm_70.ptx:206\nptx=selp.u32 %r14, 1, 0, %p4
+E	129	0	WB
+E	131	0	OC
+E	132	0	IS
+E	133	0	SCH
+S	131	0	X_ALU
+L	131	2	unit=X_ALU acc=0
+S	132	0	OC
+L	132	2	Operand Collector ready
+S	133	0	IS
+L	133	2	Issued to INT
+S	133	3	LANES_32
+L	133	2	active=32/32 live=32/32 mask=0xffffffff
+S	136	0	D
+S	137	0	D
+W	131	7	0
+W	131	130	0
+R	129	118	0
+C	1
+E	132	0	OC
+E	133	0	IS
+E	136	0	D
+E	137	0	D
+S	132	0	X_ALU
+L	132	2	unit=X_ALU acc=0
+S	133	0	OC
+L	133	2	Operand Collector ready
+S	136	0	IS
+L	136	2	Issued to INT
+S	136	3	LANES_32
+L	136	2	active=32/32 live=32/32 mask=0xffffffff
+S	137	0	SCH
+L	137	2	In ibuffer / scheduler wait
+W	132	129	0
+C	1
+E	133	0	OC
+S	133	0	X_ALU
+L	133	2	unit=X_ALU acc=0
+S	137	1	STL_ALU
+L	137	2	DEP_SCOREBOARD:SP_INT (r5:uid123:seq137:SP_INT)
+W	133	20	0
+C	1
+E	131	0	X_ALU
+E	131	3	LANES_32
+E	134	0	SCH
+E	134	1	STL_ALU
+E	136	0	IS
+S	131	0	WB
+L	131	2	Completed / Writeback
+S	134	0	IS
+L	134	2	Issued to INT
+S	134	3	LANES_32
+L	134	2	active=32/32 live=32/32 mask=0xffffffff
+S	136	0	OC
+L	136	2	Operand Collector ready
+C	1
+I	138	139	1
+L	138	0	[W01 32/32] 0x300 setp.leu.f32 %p4, %f17, 0fF149F2CA
+L	138	1	pc=0x300 op=ALU space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r5 in=r24\nsrc=pipeline_microbench.sm_70.ptx:205\nptx=setp.leu.f32 %p4, %f17, 0fF149F2CA
+I	139	140	1
+L	139	0	[W01 32/32] 0x308 selp.u32 %r14, 1, 0, %p4
+L	139	1	pc=0x308 op=ALU space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r41 in=r5\nsrc=pipeline_microbench.sm_70.ptx:206\nptx=selp.u32 %r14, 1, 0, %p4
+E	131	0	WB
+E	132	0	X_ALU
+E	132	3	LANES_32
+E	134	0	IS
+E	135	0	SCH
+E	136	0	OC
+S	132	0	WB
+L	132	2	Completed / Writeback
+S	134	0	OC
+L	134	2	Operand Collector ready
+S	135	0	IS
+L	135	2	Issued to INT
+S	135	3	LANES_32
+L	135	2	active=32/32 live=32/32 mask=0xffffffff
+S	136	0	X_ALU
+L	136	2	unit=X_ALU acc=0
+S	138	0	D
+S	139	0	D
+W	136	122	0
+R	131	119	0
+C	1
+E	132	0	WB
+E	133	0	X_ALU
+E	133	3	LANES_32
+E	134	0	OC
+E	135	0	IS
+E	138	0	D
+E	139	0	D
+S	133	0	WB
+L	133	2	Completed / Writeback
+S	134	0	X_ALU
+L	134	2	unit=X_ALU acc=0
+S	135	0	OC
+L	135	2	Operand Collector ready
+S	138	0	IS
+L	138	2	Issued to INT
+S	138	3	LANES_32
+L	138	2	active=32/32 live=32/32 mask=0xffffffff
+S	139	0	SCH
+L	139	2	In ibuffer / scheduler wait
+W	134	131	0
+R	132	120	0
+C	1
+E	133	0	WB
+E	135	0	OC
+S	135	0	X_ALU
+L	135	2	unit=X_ALU acc=0
+S	139	1	STL_ALU
+L	139	2	DEP_SCOREBOARD:SP_INT (r5:uid126:seq139:SP_INT)
+W	135	22	0
+R	133	121	0
+C	1
+I	140	141	0
+L	140	0	[W00 32/32] 0x310 add.s32 %r15, %r3, %r9
+L	140	1	pc=0x310 op=INT space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r42 in=r30,r36\nsrc=pipeline_microbench.sm_70.ptx:208\nptx=add.s32 %r15, %r3, %r9
+I	141	142	0
+L	141	0	[W00 32/32] 0x318 add.s32 %r16, %r15, %r2
+L	141	1	pc=0x318 op=INT space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r43 in=r42,r29\nsrc=pipeline_microbench.sm_70.ptx:209\nptx=add.s32 %r16, %r15, %r2
+E	136	0	X_ALU
+E	136	3	LANES_32
+E	137	0	SCH
+E	137	1	STL_ALU
+E	138	0	IS
+S	136	0	WB
+L	136	2	Completed / Writeback
+S	137	0	IS
+L	137	2	Issued to INT
+S	137	3	LANES_32
+L	137	2	active=32/32 live=32/32 mask=0xffffffff
+S	138	0	OC
+L	138	2	Operand Collector ready
+S	140	0	D
+S	141	0	D
+C	1
+E	134	0	X_ALU
+E	134	3	LANES_32
+E	136	0	WB
+E	138	0	OC
+E	140	0	D
+E	141	0	D
+S	134	0	WB
+L	134	2	Completed / Writeback
+S	138	0	X_ALU
+L	138	2	unit=X_ALU acc=0
+S	140	0	IS
+L	140	2	Issued to INT
+S	140	3	LANES_32
+L	140	2	active=32/32 live=32/32 mask=0xffffffff
+S	141	0	SCH
+L	141	2	In ibuffer / scheduler wait
+W	138	126	0
+R	136	122	0
+C	1
+E	134	0	WB
+E	135	0	X_ALU
+E	135	3	LANES_32
+E	137	0	IS
+S	135	0	WB
+L	135	2	Completed / Writeback
+S	137	0	OC
+L	137	2	Operand Collector ready
+S	141	1	STL_ALU
+L	141	2	DEP_SCOREBOARD:SP_INT (r42:uid128:seq141:SP_INT)
+R	134	123	0
+C	1
+E	135	0	WB
+E	137	0	OC
+E	140	0	IS
+S	137	0	X_ALU
+L	137	2	unit=X_ALU acc=0
+S	140	0	OC
+L	140	2	Operand Collector ready
+W	137	136	0
+R	135	124	0
+C	1
+I	142	143	1
+L	142	0	[W01 32/32] 0x310 add.s32 %r15, %r3, %r9
+L	142	1	pc=0x310 op=INT space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r42 in=r30,r36\nsrc=pipeline_microbench.sm_70.ptx:208\nptx=add.s32 %r15, %r3, %r9
+I	143	144	1
+L	143	0	[W01 32/32] 0x318 add.s32 %r16, %r15, %r2
+L	143	1	pc=0x318 op=INT space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r43 in=r42,r29\nsrc=pipeline_microbench.sm_70.ptx:209\nptx=add.s32 %r16, %r15, %r2
+E	138	0	X_ALU
+E	138	3	LANES_32
+E	139	0	SCH
+E	139	1	STL_ALU
+E	140	0	OC
+S	138	0	WB
+L	138	2	Completed / Writeback
+S	139	0	IS
+L	139	2	Issued to INT
+S	139	3	LANES_32
+L	139	2	active=32/32 live=32/32 mask=0xffffffff
+S	140	0	X_ALU
+L	140	2	unit=X_ALU acc=0
+S	142	0	D
+S	143	0	D
+W	140	4	0
+W	140	16	0
+C	1
+E	138	0	WB
+E	142	0	D
+E	143	0	D
+S	142	0	IS
+L	142	2	Issued to INT
+S	142	3	LANES_32
+L	142	2	active=32/32 live=32/32 mask=0xffffffff
+S	143	0	SCH
+L	143	2	In ibuffer / scheduler wait
+R	138	125	0
+C	1
+E	137	0	X_ALU
+E	137	3	LANES_32
+E	139	0	IS
+S	137	0	WB
+L	137	2	Completed / Writeback
+S	139	0	OC
+L	139	2	Operand Collector ready
+S	143	1	STL_ALU
+L	143	2	DEP_SCOREBOARD:SP_INT (r42:uid130:seq143:SP_INT)
+C	1
+E	137	0	WB
+E	139	0	OC
+E	142	0	IS
+S	139	0	X_ALU
+L	139	2	unit=X_ALU acc=0
+S	142	0	OC
+L	142	2	Operand Collector ready
+W	139	138	0
+R	137	126	0
+C	1
+E	142	0	OC
+S	142	0	X_ALU
+L	142	2	unit=X_ALU acc=0
+W	142	6	0
+W	142	18	0
+C	2
+I	144	145	0
+L	144	0	[W00 32/32] 0x320 add.s32 %r17, %r16, %r14
+L	144	1	pc=0x320 op=INT space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r44 in=r43,r41\nsrc=pipeline_microbench.sm_70.ptx:210\nptx=add.s32 %r17, %r16, %r14
+I	145	146	0
+L	145	0	[W00 32/32] 0x328 mul.wide.s32 %rd13, %r17, 4
+L	145	1	pc=0x328 op=INT space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r60 in=r44\nsrc=pipeline_microbench.sm_70.ptx:211\nptx=mul.wide.s32 %rd13, %r17, 4
+E	139	0	X_ALU
+E	139	3	LANES_32
+E	140	0	X_ALU
+E	140	3	LANES_32
+E	141	0	SCH
+E	141	1	STL_ALU
+S	139	0	WB
+L	139	2	Completed / Writeback
+S	140	0	WB
+L	140	2	Completed / Writeback
+S	141	0	IS
+L	141	2	Issued to INT
+S	141	3	LANES_32
+L	141	2	active=32/32 live=32/32 mask=0xffffffff
+S	144	0	D
+S	145	0	D
+C	1
+E	139	0	WB
+E	140	0	WB
+E	144	0	D
+E	145	0	D
+S	144	0	SCH
+L	144	2	In ibuffer / scheduler wait
+S	144	1	STL_ALU
+L	144	2	DEP_SCOREBOARD:SP_INT (r43:uid131:seq142:SP_INT)
+S	145	0	SCH
+L	145	2	In ibuffer / scheduler wait
+R	139	127	0
+R	140	128	0
+C	1
+E	141	0	IS
+S	141	0	OC
+L	141	2	Operand Collector ready
+C	1
+E	141	0	OC
+S	141	0	X_ALU
+L	141	2	unit=X_ALU acc=0
+W	141	13	0
+W	141	140	0
+C	1
+I	146	147	1
+L	146	0	[W01 32/32] 0x320 add.s32 %r17, %r16, %r14
+L	146	1	pc=0x320 op=INT space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r44 in=r43,r41\nsrc=pipeline_microbench.sm_70.ptx:210\nptx=add.s32 %r17, %r16, %r14
+I	147	148	1
+L	147	0	[W01 32/32] 0x328 mul.wide.s32 %rd13, %r17, 4
+L	147	1	pc=0x328 op=INT space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r60 in=r44\nsrc=pipeline_microbench.sm_70.ptx:211\nptx=mul.wide.s32 %rd13, %r17, 4
+E	142	0	X_ALU
+E	142	3	LANES_32
+E	143	0	SCH
+E	143	1	STL_ALU
+S	142	0	WB
+L	142	2	Completed / Writeback
+S	143	0	IS
+L	143	2	Issued to INT
+S	143	3	LANES_32
+L	143	2	active=32/32 live=32/32 mask=0xffffffff
+S	146	0	D
+S	147	0	D
+C	1
+E	142	0	WB
+E	146	0	D
+E	147	0	D
+S	146	0	SCH
+L	146	2	In ibuffer / scheduler wait
+S	146	1	STL_ALU
+L	146	2	DEP_SCOREBOARD:SP_INT (r43:uid132:seq144:SP_INT)
+S	147	0	SCH
+L	147	2	In ibuffer / scheduler wait
+R	142	129	0
+C	1
+E	143	0	IS
+S	143	0	OC
+L	143	2	Operand Collector ready
+C	1
+E	143	0	OC
+S	143	0	X_ALU
+L	143	2	unit=X_ALU acc=0
+W	143	15	0
+W	143	142	0
+C	2
+E	141	0	X_ALU
+E	141	3	LANES_32
+E	144	0	SCH
+E	144	1	STL_ALU
+S	141	0	WB
+L	141	2	Completed / Writeback
+S	144	0	IS
+L	144	2	Issued to INT
+S	144	3	LANES_32
+L	144	2	active=32/32 live=32/32 mask=0xffffffff
+C	1
+E	141	0	WB
+S	145	1	STL_ALU
+L	145	2	DEP_SCOREBOARD:SP_INT (r44:uid133:seq145:SP_INT)
+R	141	130	0
+C	1
+E	144	0	IS
+S	144	0	OC
+L	144	2	Operand Collector ready
+C	1
+E	144	0	OC
+S	144	0	X_ALU
+L	144	2	unit=X_ALU acc=0
+W	144	137	0
+W	144	141	0
+C	1
+E	143	0	X_ALU
+E	143	3	LANES_32
+E	146	0	SCH
+E	146	1	STL_ALU
+S	143	0	WB
+L	143	2	Completed / Writeback
+S	146	0	IS
+L	146	2	Issued to INT
+S	146	3	LANES_32
+L	146	2	active=32/32 live=32/32 mask=0xffffffff
+C	1
+E	143	0	WB
+S	147	1	STL_ALU
+L	147	2	DEP_SCOREBOARD:SP_INT (r44:uid134:seq147:SP_INT)
+R	143	131	0
+C	1
+E	146	0	IS
+S	146	0	OC
+L	146	2	Operand Collector ready
+C	1
+E	146	0	OC
+S	146	0	X_ALU
+L	146	2	unit=X_ALU acc=0
+W	146	139	0
+W	146	143	0
+C	2
+I	148	149	0
+L	148	0	[W00 32/32] 0x330 add.s64 %rd18, %rd1, %rd13
+L	148	1	pc=0x330 op=INT space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r65 in=r48,r60\nsrc=pipeline_microbench.sm_70.ptx:212\nptx=add.s64 %rd18, %rd1, %rd13
+I	149	150	0
+L	149	0	[W00 32/32] 0x338 mul.wide.s32 %rd7, %r1, 4
+L	149	1	pc=0x338 op=INT space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r54 in=r28\nsrc=pipeline_microbench.sm_70.ptx:213\nptx=mul.wide.s32 %rd7, %r1, 4
+E	144	0	X_ALU
+E	144	3	LANES_32
+E	145	0	SCH
+E	145	1	STL_ALU
+S	144	0	WB
+L	144	2	Completed / Writeback
+S	145	0	IS
+L	145	2	Issued to INT
+S	145	3	LANES_32
+L	145	2	active=32/32 live=32/32 mask=0xffffffff
+S	148	0	D
+S	149	0	D
+C	1
+E	144	0	WB
+E	148	0	D
+E	149	0	D
+S	148	0	SCH
+L	148	2	In ibuffer / scheduler wait
+S	148	1	STL_ALU
+L	148	2	DEP_SCOREBOARD:SP_INT (r60:uid135:seq146:SP_INT)
+S	149	0	SCH
+L	149	2	In ibuffer / scheduler wait
+R	144	132	0
+C	1
+E	145	0	IS
+S	145	0	OC
+L	145	2	Operand Collector ready
+C	1
+E	145	0	OC
+S	145	0	X_ALU
+L	145	2	unit=X_ALU acc=0
+W	145	144	0
+C	1
+I	150	151	1
+L	150	0	[W01 32/32] 0x330 add.s64 %rd18, %rd1, %rd13
+L	150	1	pc=0x330 op=INT space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r65 in=r48,r60\nsrc=pipeline_microbench.sm_70.ptx:212\nptx=add.s64 %rd18, %rd1, %rd13
+I	151	152	1
+L	151	0	[W01 32/32] 0x338 mul.wide.s32 %rd7, %r1, 4
+L	151	1	pc=0x338 op=INT space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r54 in=r28\nsrc=pipeline_microbench.sm_70.ptx:213\nptx=mul.wide.s32 %rd7, %r1, 4
+E	146	0	X_ALU
+E	146	3	LANES_32
+E	147	0	SCH
+E	147	1	STL_ALU
+S	146	0	WB
+L	146	2	Completed / Writeback
+S	147	0	IS
+L	147	2	Issued to INT
+S	147	3	LANES_32
+L	147	2	active=32/32 live=32/32 mask=0xffffffff
+S	150	0	D
+S	151	0	D
+C	1
+E	146	0	WB
+E	150	0	D
+E	151	0	D
+S	150	0	SCH
+L	150	2	In ibuffer / scheduler wait
+S	150	1	STL_ALU
+L	150	2	DEP_SCOREBOARD:SP_INT (r60:uid136:seq148:SP_INT)
+S	151	0	SCH
+L	151	2	In ibuffer / scheduler wait
+R	146	133	0
+C	1
+E	147	0	IS
+S	147	0	OC
+L	147	2	Operand Collector ready
+C	1
+E	147	0	OC
+S	147	0	X_ALU
+L	147	2	unit=X_ALU acc=0
+W	147	146	0
+C	2
+E	145	0	X_ALU
+E	145	3	LANES_32
+E	148	0	SCH
+E	148	1	STL_ALU
+S	145	0	WB
+L	145	2	Completed / Writeback
+S	148	0	IS
+L	148	2	Issued to INT
+S	148	3	LANES_32
+L	148	2	active=32/32 live=32/32 mask=0xffffffff
+C	1
+I	152	153	0
+L	152	0	[W00 32/32] 0x340 mov.f32 %f19, 0f00000000
+L	152	1	pc=0x340 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r26 in=-\nsrc=pipeline_microbench.sm_70.ptx:214\nptx=mov.f32 %f19, 0f00000000
+I	153	154	0
+L	153	0	[W00 32/32] 0x348 mov.u32 %r19, 0
+L	153	1	pc=0x348 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r46 in=-\nsrc=pipeline_microbench.sm_70.ptx:215\nptx=mov.u32 %r19, 0
+E	145	0	WB
+E	149	0	SCH
+S	149	0	IS
+L	149	2	Issued to INT
+S	149	3	LANES_32
+L	149	2	active=32/32 live=32/32 mask=0xffffffff
+S	152	0	D
+S	153	0	D
+R	145	134	0
+C	1
+E	148	0	IS
+E	152	0	D
+E	153	0	D
+S	148	0	OC
+L	148	2	Operand Collector ready
+S	152	0	IS
+L	152	2	Issued to INT
+S	152	3	LANES_32
+L	152	2	active=32/32 live=32/32 mask=0xffffffff
+S	153	0	SCH
+L	153	2	In ibuffer / scheduler wait
+C	1
+I	154	155	0
+L	154	0	[W00 32/32] 0x350 ld.global.nc.f32 %f13, [%rd18]
+L	154	1	pc=0x350 op=LD space=GLOBAL sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r20 in=r65\nsrc=pipeline_microbench.sm_70.ptx:220\nptx=ld.global.nc.f32 %f13, [%rd18]
+I	155	156	0
+L	155	0	[W00 32/32] 0x358 mov.f32 %f14, 0f3F666666
+L	155	1	pc=0x358 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r21 in=-\nsrc=pipeline_microbench.sm_70.ptx:222\nptx=mov.f32 %f14, 0f3F666666
+I	156	173	0
+L	156	0	[W00 32/32] 0x350 ld.global.nc.f32 %f13, [%rd18]
+L	156	1	pc=0x350 op=LD space=GLOBAL sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r20 in=r65\nsrc=pipeline_microbench.sm_70.ptx:220\nptx=ld.global.nc.f32 %f13, [%rd18]
+E	148	0	OC
+E	149	0	IS
+E	153	0	SCH
+S	148	0	X_ALU
+L	148	2	unit=X_ALU acc=0
+S	149	0	OC
+L	149	2	Operand Collector ready
+S	153	0	IS
+L	153	2	Issued to INT
+S	153	3	LANES_32
+L	153	2	active=32/32 live=32/32 mask=0xffffffff
+S	154	0	D
+S	155	0	D
+S	156	0	F
+W	148	8	0
+W	148	145	0
+C	1
+E	147	0	X_ALU
+E	147	3	LANES_32
+E	150	0	SCH
+E	150	1	STL_ALU
+E	154	0	D
+E	155	0	D
+S	147	0	WB
+L	147	2	Completed / Writeback
+S	150	0	IS
+L	150	2	Issued to INT
+S	150	3	LANES_32
+L	150	2	active=32/32 live=32/32 mask=0xffffffff
+S	154	0	SCH
+L	154	2	In ibuffer / scheduler wait
+S	154	1	STL_ALU
+L	154	2	DEP_SCOREBOARD:SP_INT (r65:uid137:seq149:SP_INT)
+S	155	0	SCH
+L	155	2	In ibuffer / scheduler wait
+C	1
+I	157	157	1
+L	157	0	[W01 32/32] 0x340 mov.f32 %f19, 0f00000000
+L	157	1	pc=0x340 op=ALU space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r26 in=-\nsrc=pipeline_microbench.sm_70.ptx:214\nptx=mov.f32 %f19, 0f00000000
+I	158	158	1
+L	158	0	[W01 32/32] 0x348 mov.u32 %r19, 0
+L	158	1	pc=0x348 op=ALU space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r46 in=-\nsrc=pipeline_microbench.sm_70.ptx:215\nptx=mov.u32 %r19, 0
+E	147	0	WB
+E	149	0	OC
+E	151	0	SCH
+E	152	0	IS
+S	149	0	X_ALU
+L	149	2	unit=X_ALU acc=0
+S	151	0	IS
+L	151	2	Issued to INT
+S	151	3	LANES_32
+L	151	2	active=32/32 live=32/32 mask=0xffffffff
+S	152	0	OC
+L	152	2	Operand Collector ready
+S	157	0	D
+S	158	0	D
+W	149	9	0
+R	147	135	0
+C	1
+E	150	0	IS
+E	157	0	D
+E	158	0	D
+S	150	0	OC
+L	150	2	Operand Collector ready
+S	157	0	IS
+L	157	2	Issued to INT
+S	157	3	LANES_32
+L	157	2	active=32/32 live=32/32 mask=0xffffffff
+S	158	0	SCH
+L	158	2	In ibuffer / scheduler wait
+C	1
+I	159	159	1
+L	159	0	[W01 32/32] 0x350 ld.global.nc.f32 %f13, [%rd18]
+L	159	1	pc=0x350 op=LD space=GLOBAL sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r20 in=r65\nsrc=pipeline_microbench.sm_70.ptx:220\nptx=ld.global.nc.f32 %f13, [%rd18]
+I	160	160	1
+L	160	0	[W01 32/32] 0x358 mov.f32 %f14, 0f3F666666
+L	160	1	pc=0x358 op=ALU space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r21 in=-\nsrc=pipeline_microbench.sm_70.ptx:222\nptx=mov.f32 %f14, 0f3F666666
+I	161	177	1
+L	161	0	[W01 32/32] 0x350 ld.global.nc.f32 %f13, [%rd18]
+L	161	1	pc=0x350 op=LD space=GLOBAL sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r20 in=r65\nsrc=pipeline_microbench.sm_70.ptx:220\nptx=ld.global.nc.f32 %f13, [%rd18]
+E	150	0	OC
+E	151	0	IS
+E	152	0	OC
+E	153	0	IS
+E	158	0	SCH
+S	150	0	X_ALU
+L	150	2	unit=X_ALU acc=0
+S	151	0	OC
+L	151	2	Operand Collector ready
+S	152	0	X_ALU
+L	152	2	unit=X_ALU acc=0
+S	153	0	OC
+L	153	2	Operand Collector ready
+S	158	0	IS
+L	158	2	Issued to INT
+S	158	3	LANES_32
+L	158	2	active=32/32 live=32/32 mask=0xffffffff
+S	159	0	D
+S	160	0	D
+S	161	0	F
+W	150	10	0
+W	150	147	0
+C	1
+E	159	0	D
+E	160	0	D
+S	159	0	SCH
+L	159	2	In ibuffer / scheduler wait
+S	159	1	STL_ALU
+L	159	2	DEP_SCOREBOARD:SP_INT (r65:uid141:seq151:SP_INT)
+S	160	0	SCH
+L	160	2	In ibuffer / scheduler wait
+C	1
+E	148	0	X_ALU
+E	148	3	LANES_32
+E	151	0	OC
+E	153	0	OC
+E	154	0	SCH
+E	154	1	STL_ALU
+E	158	0	IS
+S	148	0	WB
+L	148	2	Completed / Writeback
+S	151	0	X_ALU
+L	151	2	unit=X_ALU acc=0
+S	153	0	X_ALU
+L	153	2	unit=X_ALU acc=0
+S	154	0	IS
+L	154	2	Issued to MEM
+S	154	3	LANES_32
+L	154	2	active=32/32 live=32/32 mask=0xffffffff
+S	158	0	OC
+L	158	2	Operand Collector ready
+W	151	11	0
+C	1
+I	162	161	0
+L	162	0	[W00 32/32] 0x360 fma.rn.f32 %f19, %f19, %f14, %f13
+L	162	1	pc=0x360 op=SP space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r26 in=r26,r21,r20\nsrc=pipeline_microbench.sm_70.ptx:223\nptx=fma.rn.f32 %f19, %f19, %f14, %f13
+I	163	162	0
+L	163	0	[W00 32/32] 0x368 add.s64 %rd18, %rd18, %rd7
+L	163	1	pc=0x368 op=INT space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r65 in=r65,r54\nsrc=pipeline_microbench.sm_70.ptx:225\nptx=add.s64 %rd18, %rd18, %rd7
+I	164	175	0
+L	164	0	[W00 32/32] 0x360 fma.rn.f32 %f19, %f19, %f14, %f13
+L	164	1	pc=0x360 op=SP space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r26 in=r26,r21,r20\nsrc=pipeline_microbench.sm_70.ptx:223\nptx=fma.rn.f32 %f19, %f19, %f14, %f13
+E	148	0	WB
+E	152	0	X_ALU
+E	152	3	LANES_32
+E	155	0	SCH
+S	152	0	WB
+L	152	2	Completed / Writeback
+S	155	0	IS
+L	155	2	Issued to INT
+S	155	3	LANES_32
+L	155	2	active=32/32 live=32/32 mask=0xffffffff
+S	162	0	D
+S	163	0	D
+S	164	0	F
+R	148	136	0
+C	1
+E	149	0	X_ALU
+E	149	3	LANES_32
+E	152	0	WB
+E	154	0	IS
+E	155	0	IS
+E	157	0	IS
+E	158	0	OC
+E	162	0	D
+E	163	0	D
+S	149	0	WB
+L	149	2	Completed / Writeback
+S	154	0	OC
+L	154	2	Operand Collector ready
+S	155	0	OC
+L	155	2	Operand Collector ready
+S	157	0	OC
+L	157	2	Operand Collector ready
+S	158	0	X_ALU
+L	158	2	unit=X_ALU acc=0
+S	162	0	SCH
+L	162	2	In ibuffer / scheduler wait
+S	162	1	STL_GMEM
+L	162	2	DEP_SCOREBOARD:MEM_GLOBAL (r20:uid145:seq155:MEM_GLOBAL,r21:uid146:seq156:SP_INT)
+S	163	0	SCH
+L	163	2	In ibuffer / scheduler wait
+R	152	137	0
+C	1
+E	149	0	WB
+E	153	0	X_ALU
+E	153	3	LANES_32
+E	154	0	OC
+E	155	0	OC
+S	153	0	WB
+L	153	2	Completed / Writeback
+S	154	0	X_MEM
+L	154	2	unit=X_MEM acc=4
+S	155	0	X_ALU
+L	155	2	unit=X_ALU acc=0
+W	154	148	0
+R	149	138	0
+C	1
+E	150	0	X_ALU
+E	150	3	LANES_32
+E	153	0	WB
+E	157	0	OC
+E	159	0	SCH
+E	159	1	STL_ALU
+S	150	0	WB
+L	150	2	Completed / Writeback
+S	154	2	L1_LATQ
+L	154	2	reqs=4 hit=4 miss=0 hres=0 byp=0 addrs=0xc00000060,0xc00000040,0xc00000020,0xc00000000
+S	157	0	X_ALU
+L	157	2	unit=X_ALU acc=0
+S	159	0	IS
+L	159	2	Issued to MEM
+S	159	3	LANES_32
+L	159	2	active=32/32 live=32/32 mask=0xffffffff
+R	153	139	0
+C	1
+I	165	163	1
+L	165	0	[W01 32/32] 0x360 fma.rn.f32 %f19, %f19, %f14, %f13
+L	165	1	pc=0x360 op=SP space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r26 in=r26,r21,r20\nsrc=pipeline_microbench.sm_70.ptx:223\nptx=fma.rn.f32 %f19, %f19, %f14, %f13
+I	166	164	1
+L	166	0	[W01 32/32] 0x368 add.s64 %rd18, %rd18, %rd7
+L	166	1	pc=0x368 op=INT space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r65 in=r65,r54\nsrc=pipeline_microbench.sm_70.ptx:225\nptx=add.s64 %rd18, %rd18, %rd7
+I	167	179	1
+L	167	0	[W01 32/32] 0x360 fma.rn.f32 %f19, %f19, %f14, %f13
+L	167	1	pc=0x360 op=SP space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r26 in=r26,r21,r20\nsrc=pipeline_microbench.sm_70.ptx:223\nptx=fma.rn.f32 %f19, %f19, %f14, %f13
+E	150	0	WB
+E	158	0	X_ALU
+E	158	3	LANES_32
+E	160	0	SCH
+S	158	0	WB
+L	158	2	Completed / Writeback
+S	160	0	IS
+L	160	2	Issued to INT
+S	160	3	LANES_32
+L	160	2	active=32/32 live=32/32 mask=0xffffffff
+S	165	0	D
+S	166	0	D
+S	167	0	F
+R	150	140	0
+C	1
+E	151	0	X_ALU
+E	151	3	LANES_32
+E	155	0	X_ALU
+E	155	3	LANES_32
+E	158	0	WB
+E	159	0	IS
+E	160	0	IS
+E	165	0	D
+E	166	0	D
+S	151	0	WB
+L	151	2	Completed / Writeback
+S	155	0	WB
+L	155	2	Completed / Writeback
+S	159	0	OC
+L	159	2	Operand Collector ready
+S	160	0	OC
+L	160	2	Operand Collector ready
+S	165	0	SCH
+L	165	2	In ibuffer / scheduler wait
+S	165	1	STL_GMEM
+L	165	2	DEP_SCOREBOARD:MEM_GLOBAL (r20:uid147:seq159:MEM_GLOBAL,r21:uid148:seq160:SP_INT,r26:uid143:seq157:SP_INT)
+S	166	0	SCH
+L	166	2	In ibuffer / scheduler wait
+R	158	141	0
+C	1
+E	151	0	WB
+E	155	0	WB
+E	157	0	X_ALU
+E	157	3	LANES_32
+E	159	0	OC
+E	160	0	OC
+S	157	0	WB
+L	157	2	Completed / Writeback
+S	159	0	X_MEM
+L	159	2	unit=X_MEM acc=4
+S	160	0	X_ALU
+L	160	2	unit=X_ALU acc=0
+W	159	150	0
+R	151	142	0
+R	155	143	0
+C	1
+E	157	0	WB
+S	159	2	L1_LATQ
+L	159	2	reqs=4 hit=4 miss=0 hres=0 byp=0 addrs=0xc000000e0,0xc000000c0,0xc000000a0,0xc00000080
+R	157	144	0
+C	2
+E	160	0	X_ALU
+E	160	3	LANES_32
+S	160	0	WB
+L	160	2	Completed / Writeback
+C	1
+E	160	0	WB
+R	160	145	0
+C	13
+E	154	0	X_MEM
+E	154	2	L1_LATQ
+E	154	3	LANES_32
+E	162	0	SCH
+E	162	1	STL_GMEM
+S	154	0	WB
+L	154	2	Completed / Writeback
+S	154	2	L1_HIT
+L	154	2	reqs=4 hit=4 miss=0 hres=0 byp=0 addrs=0xc00000060,0xc00000040,0xc00000020,0xc00000000
+S	162	0	IS
+L	162	2	Issued to SP
+S	162	3	LANES_32
+L	162	2	active=32/32 live=32/32 mask=0xffffffff
+C	1
+I	168	165	0
+L	168	0	[W00 32/32] 0x370 add.s32 %r19, %r19, 1
+L	168	1	pc=0x370 op=INT space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r46 in=r46\nsrc=pipeline_microbench.sm_70.ptx:227\nptx=add.s32 %r19, %r19, 1
+I	169	166	0
+L	169	0	[W00 32/32] 0x378 setp.lt.s32 %p5, %r19, %r10
+L	169	1	pc=0x378 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r6 in=r46,r37\nsrc=pipeline_microbench.sm_70.ptx:229\nptx=setp.lt.s32 %p5, %r19, %r10
+I	170	181	0
+L	170	0	[W00 32/32] 0x370 add.s32 %r19, %r19, 1
+L	170	1	pc=0x370 op=INT space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r46 in=r46\nsrc=pipeline_microbench.sm_70.ptx:227\nptx=add.s32 %r19, %r19, 1
+E	154	0	WB
+E	154	2	L1_HIT
+E	163	0	SCH
+S	163	0	IS
+L	163	2	Issued to INT
+S	163	3	LANES_32
+L	163	2	active=32/32 live=32/32 mask=0xffffffff
+S	168	0	D
+S	169	0	D
+S	170	0	F
+R	154	146	0
+C	1
+E	162	0	IS
+E	168	0	D
+E	169	0	D
+S	162	0	OC
+L	162	2	Operand Collector ready
+S	168	0	IS
+L	168	2	Issued to INT
+S	168	3	LANES_32
+L	168	2	active=32/32 live=32/32 mask=0xffffffff
+S	169	0	SCH
+L	169	2	In ibuffer / scheduler wait
+C	1
+E	162	0	OC
+E	163	0	IS
+S	162	0	X_FP
+L	162	2	unit=X_FP acc=0
+S	163	0	OC
+L	163	2	Operand Collector ready
+S	169	1	STL_ALU
+L	169	2	DEP_SCOREBOARD:SP_INT (r46:uid151:seq165:SP_INT)
+W	162	152	0
+W	162	154	0
+W	162	155	0
+W	162	156	0
+C	1
+E	159	0	X_MEM
+E	159	2	L1_LATQ
+E	159	3	LANES_32
+E	163	0	OC
+E	165	0	SCH
+E	165	1	STL_GMEM
+E	168	0	IS
+S	159	0	WB
+L	159	2	Completed / Writeback
+S	159	2	L1_HIT
+L	159	2	reqs=4 hit=4 miss=0 hres=0 byp=0 addrs=0xc000000e0,0xc000000c0,0xc000000a0,0xc00000080
+S	163	0	X_ALU
+L	163	2	unit=X_ALU acc=0
+S	165	0	IS
+L	165	2	Issued to SP
+S	165	3	LANES_32
+L	165	2	active=32/32 live=32/32 mask=0xffffffff
+S	168	0	OC
+L	168	2	Operand Collector ready
+W	163	148	0
+W	163	149	0
+C	1
+I	171	167	1
+L	171	0	[W01 32/32] 0x370 add.s32 %r19, %r19, 1
+L	171	1	pc=0x370 op=INT space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r46 in=r46\nsrc=pipeline_microbench.sm_70.ptx:227\nptx=add.s32 %r19, %r19, 1
+I	172	168	1
+L	172	0	[W01 32/32] 0x378 setp.lt.s32 %p5, %r19, %r10
+L	172	1	pc=0x378 op=ALU space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r6 in=r46,r37\nsrc=pipeline_microbench.sm_70.ptx:229\nptx=setp.lt.s32 %p5, %r19, %r10
+I	173	183	1
+L	173	0	[W01 32/32] 0x370 add.s32 %r19, %r19, 1
+L	173	1	pc=0x370 op=INT space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r46 in=r46\nsrc=pipeline_microbench.sm_70.ptx:227\nptx=add.s32 %r19, %r19, 1
+E	159	0	WB
+E	159	2	L1_HIT
+E	166	0	SCH
+S	166	0	IS
+L	166	2	Issued to INT
+S	166	3	LANES_32
+L	166	2	active=32/32 live=32/32 mask=0xffffffff
+S	171	0	D
+S	172	0	D
+S	173	0	F
+R	159	147	0
+C	1
+E	165	0	IS
+E	168	0	OC
+E	171	0	D
+E	172	0	D
+S	165	0	OC
+L	165	2	Operand Collector ready
+S	168	0	X_ALU
+L	168	2	unit=X_ALU acc=0
+S	171	0	IS
+L	171	2	Issued to INT
+S	171	3	LANES_32
+L	171	2	active=32/32 live=32/32 mask=0xffffffff
+S	172	0	SCH
+L	172	2	In ibuffer / scheduler wait
+W	168	153	0
+C	1
+E	165	0	OC
+E	166	0	IS
+S	165	0	X_FP
+L	165	2	unit=X_FP acc=0
+S	166	0	OC
+L	166	2	Operand Collector ready
+S	172	1	STL_ALU
+L	172	2	DEP_SCOREBOARD:SP_INT (r46:uid154:seq167:SP_INT)
+W	165	157	0
+W	165	159	0
+W	165	160	0
+W	165	161	0
+C	1
+E	166	0	OC
+E	171	0	IS
+S	166	0	X_ALU
+L	166	2	unit=X_ALU acc=0
+S	171	0	OC
+L	171	2	Operand Collector ready
+W	166	150	0
+W	166	151	0
+C	2
+E	162	0	X_FP
+E	162	3	LANES_32
+E	163	0	X_ALU
+E	163	3	LANES_32
+E	171	0	OC
+S	162	0	WB
+L	162	2	Completed / Writeback
+S	163	0	WB
+L	163	2	Completed / Writeback
+S	171	0	X_ALU
+L	171	2	unit=X_ALU acc=0
+W	171	158	0
+C	1
+E	162	0	WB
+E	163	0	WB
+R	162	148	0
+R	163	149	0
+C	1
+I	174	169	0
+L	174	0	[W00 32/32] 0x380 @%p5 bra $L__BB1_5
+L	174	1	pc=0x380 op=BRANCH space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=- in=r6\nsrc=pipeline_microbench.sm_70.ptx:230\nptx=@%p5 bra $L__BB1_5
+I	175	170	0
+L	175	0	[W00 32/32] 0x388 cvta.to.global.u64 %rd14, %rd10
+L	175	1	pc=0x388 op=ALU space=GLOBAL sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r61 in=r57\nsrc=pipeline_microbench.sm_70.ptx:234\nptx=cvta.to.global.u64 %rd14, %rd10
+I	176	185	0
+L	176	0	[W00 32/32] 0x380 @%p5 bra $L__BB1_5
+L	176	1	pc=0x380 op=BRANCH space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=- in=r6\nsrc=pipeline_microbench.sm_70.ptx:230\nptx=@%p5 bra $L__BB1_5
+E	168	0	X_ALU
+E	168	3	LANES_32
+E	169	0	SCH
+E	169	1	STL_ALU
+S	168	0	WB
+L	168	2	Completed / Writeback
+S	169	0	IS
+L	169	2	Issued to INT
+S	169	3	LANES_32
+L	169	2	active=32/32 live=32/32 mask=0xffffffff
+S	174	0	D
+S	175	0	D
+L	175	2	Flushed: FLUSH
+S	176	0	F
+C	1
+E	168	0	WB
+E	174	0	D
+S	174	0	SCH
+L	174	2	In ibuffer / scheduler wait
+S	174	1	STL_ALU
+L	174	2	DEP_SCOREBOARD:SP_INT (r6:uid155:seq166:SP_INT)
+R	168	150	0
+C	1
+E	165	0	X_FP
+E	165	3	LANES_32
+E	166	0	X_ALU
+E	166	3	LANES_32
+E	169	0	IS
+S	165	0	WB
+L	165	2	Completed / Writeback
+S	166	0	WB
+L	166	2	Completed / Writeback
+S	169	0	OC
+L	169	2	Operand Collector ready
+C	1
+E	165	0	WB
+E	166	0	WB
+E	169	0	OC
+S	169	0	X_ALU
+L	169	2	unit=X_ALU acc=0
+W	169	5	0
+W	169	168	0
+R	165	151	0
+R	166	152	0
+C	1
+I	177	171	1
+L	177	0	[W01 32/32] 0x380 @%p5 bra $L__BB1_5
+L	177	1	pc=0x380 op=BRANCH space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=- in=r6\nsrc=pipeline_microbench.sm_70.ptx:230\nptx=@%p5 bra $L__BB1_5
+I	178	172	1
+L	178	0	[W01 32/32] 0x388 cvta.to.global.u64 %rd14, %rd10
+L	178	1	pc=0x388 op=ALU space=GLOBAL sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r61 in=r57\nsrc=pipeline_microbench.sm_70.ptx:234\nptx=cvta.to.global.u64 %rd14, %rd10
+I	179	187	1
+L	179	0	[W01 32/32] 0x380 @%p5 bra $L__BB1_5
+L	179	1	pc=0x380 op=BRANCH space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=- in=r6\nsrc=pipeline_microbench.sm_70.ptx:230\nptx=@%p5 bra $L__BB1_5
+E	171	0	X_ALU
+E	171	3	LANES_32
+E	172	0	SCH
+E	172	1	STL_ALU
+S	171	0	WB
+L	171	2	Completed / Writeback
+S	172	0	IS
+L	172	2	Issued to INT
+S	172	3	LANES_32
+L	172	2	active=32/32 live=32/32 mask=0xffffffff
+S	177	0	D
+S	178	0	D
+L	178	2	Flushed: FLUSH
+S	179	0	F
+C	1
+E	171	0	WB
+E	177	0	D
+S	177	0	SCH
+L	177	2	In ibuffer / scheduler wait
+S	177	1	STL_ALU
+L	177	2	DEP_SCOREBOARD:SP_INT (r6:uid156:seq168:SP_INT)
+R	171	153	0
+C	1
+E	169	0	X_ALU
+E	169	3	LANES_32
+E	172	0	IS
+E	174	0	SCH
+E	174	1	STL_ALU
+S	169	0	WB
+L	169	2	Completed / Writeback
+S	172	0	OC
+L	172	2	Operand Collector ready
+S	174	0	IS
+L	174	2	Issued to INT
+S	174	3	LANES_32
+L	174	2	active=32/32 live=32/32 mask=0xffffffff
+C	1
+I	180	174	0
+L	180	0	[W00 32/32] 0x358 mov.f32 %f14, 0f3F666666
+L	180	1	pc=0x358 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r21 in=-\nsrc=pipeline_microbench.sm_70.ptx:222\nptx=mov.f32 %f14, 0f3F666666
+I	181	189	0
+L	181	0	[W00 32/32] 0x350 ld.global.nc.f32 %f13, [%rd18]
+L	181	1	pc=0x350 op=LD space=GLOBAL sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r20 in=r65\nsrc=pipeline_microbench.sm_70.ptx:220\nptx=ld.global.nc.f32 %f13, [%rd18]
+E	156	0	F
+E	169	0	WB
+E	172	0	OC
+E	174	0	IS
+E	175	0	D
+S	156	0	D
+S	172	0	X_ALU
+L	172	2	unit=X_ALU acc=0
+S	174	0	OC
+L	174	2	Operand Collector ready
+S	180	0	D
+S	181	0	F
+W	172	7	0
+W	172	171	0
+R	169	154	0
+R	175	0	1
+C	1
+E	156	0	D
+E	174	0	OC
+E	180	0	D
+S	156	0	IS
+L	156	2	Issued to MEM
+S	156	3	LANES_32
+L	156	2	active=32/32 live=32/32 mask=0xffffffff
+S	174	0	X_ALU
+L	174	2	unit=X_ALU acc=0
+S	180	0	SCH
+L	180	2	In ibuffer / scheduler wait
+W	174	169	0
+C	1
+I	182	176	0
+L	182	0	[W00 32/32] 0x368 add.s64 %rd18, %rd18, %rd7
+L	182	1	pc=0x368 op=INT space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r65 in=r65,r54\nsrc=pipeline_microbench.sm_70.ptx:225\nptx=add.s64 %rd18, %rd18, %rd7
+I	183	191	0
+L	183	0	[W00 32/32] 0x360 fma.rn.f32 %f19, %f19, %f14, %f13
+L	183	1	pc=0x360 op=SP space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r26 in=r26,r21,r20\nsrc=pipeline_microbench.sm_70.ptx:223\nptx=fma.rn.f32 %f19, %f19, %f14, %f13
+E	164	0	F
+E	180	0	SCH
+S	164	0	D
+S	180	0	IS
+L	180	2	Issued to INT
+S	180	3	LANES_32
+L	180	2	active=32/32 live=32/32 mask=0xffffffff
+S	182	0	D
+S	183	0	F
+C	1
+E	156	0	IS
+E	164	0	D
+E	172	0	X_ALU
+E	172	3	LANES_32
+E	177	0	SCH
+E	177	1	STL_ALU
+E	180	0	IS
+E	182	0	D
+S	156	0	OC
+L	156	2	Operand Collector ready
+S	164	0	SCH
+L	164	2	In ibuffer / scheduler wait
+S	164	1	STL_GMEM
+L	164	2	DEP_SCOREBOARD:MEM_GLOBAL (r20:uid158:seq173:MEM_GLOBAL,r21:uid159:seq174:SP_INT)
+S	172	0	WB
+L	172	2	Completed / Writeback
+S	177	0	IS
+L	177	2	Issued to INT
+S	177	3	LANES_32
+L	177	2	active=32/32 live=32/32 mask=0xffffffff
+S	180	0	OC
+L	180	2	Operand Collector ready
+S	182	0	SCH
+L	182	2	In ibuffer / scheduler wait
+C	1
+I	184	178	1
+L	184	0	[W01 32/32] 0x358 mov.f32 %f14, 0f3F666666
+L	184	1	pc=0x358 op=ALU space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r21 in=-\nsrc=pipeline_microbench.sm_70.ptx:222\nptx=mov.f32 %f14, 0f3F666666
+I	185	193	1
+L	185	0	[W01 32/32] 0x350 ld.global.nc.f32 %f13, [%rd18]
+L	185	1	pc=0x350 op=LD space=GLOBAL sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r20 in=r65\nsrc=pipeline_microbench.sm_70.ptx:220\nptx=ld.global.nc.f32 %f13, [%rd18]
+E	156	0	OC
+E	161	0	F
+E	172	0	WB
+E	174	0	X_ALU
+E	174	3	LANES_32
+E	177	0	IS
+E	178	0	D
+E	180	0	OC
+S	156	0	X_MEM
+L	156	2	unit=X_MEM acc=4
+S	161	0	D
+S	174	0	WB
+L	174	2	Completed / Writeback
+S	177	0	OC
+L	177	2	Operand Collector ready
+S	180	0	X_ALU
+L	180	2	unit=X_ALU acc=0
+S	184	0	D
+S	185	0	F
+W	156	148	0
+R	172	155	0
+R	178	0	1
+C	1
+E	161	0	D
+E	174	0	WB
+E	177	0	OC
+E	184	0	D
+S	156	2	L1_LATQ
+L	156	2	reqs=4 hit=4 miss=0 hres=0 byp=0 addrs=0xc00000160,0xc00000140,0xc00000120,0xc00000100
+S	161	0	IS
+L	161	2	Issued to MEM
+S	161	3	LANES_32
+L	161	2	active=32/32 live=32/32 mask=0xffffffff
+S	177	0	X_ALU
+L	177	2	unit=X_ALU acc=0
+S	184	0	SCH
+L	184	2	In ibuffer / scheduler wait
+W	177	172	0
+R	174	156	0
+C	1
+I	186	180	1
+L	186	0	[W01 32/32] 0x368 add.s64 %rd18, %rd18, %rd7
+L	186	1	pc=0x368 op=INT space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r65 in=r65,r54\nsrc=pipeline_microbench.sm_70.ptx:225\nptx=add.s64 %rd18, %rd18, %rd7
+I	187	195	1
+L	187	0	[W01 32/32] 0x360 fma.rn.f32 %f19, %f19, %f14, %f13
+L	187	1	pc=0x360 op=SP space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r26 in=r26,r21,r20\nsrc=pipeline_microbench.sm_70.ptx:223\nptx=fma.rn.f32 %f19, %f19, %f14, %f13
+E	167	0	F
+E	184	0	SCH
+S	167	0	D
+S	184	0	IS
+L	184	2	Issued to INT
+S	184	3	LANES_32
+L	184	2	active=32/32 live=32/32 mask=0xffffffff
+S	186	0	D
+S	187	0	F
+C	1
+E	161	0	IS
+E	167	0	D
+E	180	0	X_ALU
+E	180	3	LANES_32
+E	184	0	IS
+E	186	0	D
+S	161	0	OC
+L	161	2	Operand Collector ready
+S	167	0	SCH
+L	167	2	In ibuffer / scheduler wait
+S	167	1	STL_GMEM
+L	167	2	DEP_SCOREBOARD:MEM_GLOBAL (r20:uid161:seq177:MEM_GLOBAL,r21:uid162:seq178:SP_INT)
+S	180	0	WB
+L	180	2	Completed / Writeback
+S	184	0	OC
+L	184	2	Operand Collector ready
+S	186	0	SCH
+L	186	2	In ibuffer / scheduler wait
+C	1
+E	161	0	OC
+E	177	0	X_ALU
+E	177	3	LANES_32
+E	180	0	WB
+E	184	0	OC
+S	161	0	X_MEM
+L	161	2	unit=X_MEM acc=4
+S	177	0	WB
+L	177	2	Completed / Writeback
+S	184	0	X_ALU
+L	184	2	unit=X_ALU acc=0
+W	161	150	0
+R	180	157	0
+C	1
+E	177	0	WB
+S	161	2	L1_LATQ
+L	161	2	reqs=4 hit=4 miss=0 hres=0 byp=0 addrs=0xc000001e0,0xc000001c0,0xc000001a0,0xc00000180
+R	177	158	0
+C	2
+E	184	0	X_ALU
+E	184	3	LANES_32
+S	184	0	WB
+L	184	2	Completed / Writeback
+C	1
+E	184	0	WB
+R	184	159	0
+C	13
+E	156	0	X_MEM
+E	156	2	L1_LATQ
+E	156	3	LANES_32
+E	164	0	SCH
+E	164	1	STL_GMEM
+S	156	0	WB
+L	156	2	Completed / Writeback
+S	156	2	L1_HIT
+L	156	2	reqs=4 hit=4 miss=0 hres=0 byp=0 addrs=0xc00000160,0xc00000140,0xc00000120,0xc00000100
+S	164	0	IS
+L	164	2	Issued to SP
+S	164	3	LANES_32
+L	164	2	active=32/32 live=32/32 mask=0xffffffff
+C	1
+I	188	182	0
+L	188	0	[W00 32/32] 0x378 setp.lt.s32 %p5, %r19, %r10
+L	188	1	pc=0x378 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r6 in=r46,r37\nsrc=pipeline_microbench.sm_70.ptx:229\nptx=setp.lt.s32 %p5, %r19, %r10
+I	189	197	0
+L	189	0	[W00 32/32] 0x370 add.s32 %r19, %r19, 1
+L	189	1	pc=0x370 op=INT space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r46 in=r46\nsrc=pipeline_microbench.sm_70.ptx:227\nptx=add.s32 %r19, %r19, 1
+E	156	0	WB
+E	156	2	L1_HIT
+E	170	0	F
+E	182	0	SCH
+S	170	0	D
+S	182	0	IS
+L	182	2	Issued to INT
+S	182	3	LANES_32
+L	182	2	active=32/32 live=32/32 mask=0xffffffff
+S	188	0	D
+S	189	0	F
+R	156	160	0
+C	1
+E	164	0	IS
+E	170	0	D
+E	188	0	D
+S	164	0	OC
+L	164	2	Operand Collector ready
+S	170	0	IS
+L	170	2	Issued to INT
+S	170	3	LANES_32
+L	170	2	active=32/32 live=32/32 mask=0xffffffff
+S	188	0	SCH
+L	188	2	In ibuffer / scheduler wait
+C	1
+E	164	0	OC
+E	182	0	IS
+S	164	0	X_FP
+L	164	2	unit=X_FP acc=0
+S	182	0	OC
+L	182	2	Operand Collector ready
+S	188	1	STL_ALU
+L	188	2	DEP_SCOREBOARD:SP_INT (r46:uid165:seq181:SP_INT)
+W	164	155	0
+W	164	162	0
+W	164	156	0
+C	1
+E	161	0	X_MEM
+E	161	2	L1_LATQ
+E	161	3	LANES_32
+E	167	0	SCH
+E	167	1	STL_GMEM
+E	170	0	IS
+E	182	0	OC
+S	161	0	WB
+L	161	2	Completed / Writeback
+S	161	2	L1_HIT
+L	161	2	reqs=4 hit=4 miss=0 hres=0 byp=0 addrs=0xc000001e0,0xc000001c0,0xc000001a0,0xc00000180
+S	167	0	IS
+L	167	2	Issued to SP
+S	167	3	LANES_32
+L	167	2	active=32/32 live=32/32 mask=0xffffffff
+S	170	0	OC
+L	170	2	Operand Collector ready
+S	182	0	X_ALU
+L	182	2	unit=X_ALU acc=0
+W	182	149	0
+W	182	163	0
+C	1
+I	190	184	1
+L	190	0	[W01 32/32] 0x378 setp.lt.s32 %p5, %r19, %r10
+L	190	1	pc=0x378 op=ALU space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r6 in=r46,r37\nsrc=pipeline_microbench.sm_70.ptx:229\nptx=setp.lt.s32 %p5, %r19, %r10
+I	191	199	1
+L	191	0	[W01 32/32] 0x370 add.s32 %r19, %r19, 1
+L	191	1	pc=0x370 op=INT space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r46 in=r46\nsrc=pipeline_microbench.sm_70.ptx:227\nptx=add.s32 %r19, %r19, 1
+E	161	0	WB
+E	161	2	L1_HIT
+E	173	0	F
+E	186	0	SCH
+S	173	0	D
+S	186	0	IS
+L	186	2	Issued to INT
+S	186	3	LANES_32
+L	186	2	active=32/32 live=32/32 mask=0xffffffff
+S	190	0	D
+S	191	0	F
+R	161	161	0
+C	1
+E	167	0	IS
+E	170	0	OC
+E	173	0	D
+E	190	0	D
+S	167	0	OC
+L	167	2	Operand Collector ready
+S	170	0	X_ALU
+L	170	2	unit=X_ALU acc=0
+S	173	0	IS
+L	173	2	Issued to INT
+S	173	3	LANES_32
+L	173	2	active=32/32 live=32/32 mask=0xffffffff
+S	190	0	SCH
+L	190	2	In ibuffer / scheduler wait
+W	170	168	0
+C	1
+E	167	0	OC
+E	186	0	IS
+S	167	0	X_FP
+L	167	2	unit=X_FP acc=0
+S	186	0	OC
+L	186	2	Operand Collector ready
+S	190	1	STL_ALU
+L	190	2	DEP_SCOREBOARD:SP_INT (r46:uid168:seq183:SP_INT)
+W	167	160	0
+W	167	165	0
+W	167	161	0
+C	1
+E	173	0	IS
+E	186	0	OC
+S	173	0	OC
+L	173	2	Operand Collector ready
+S	186	0	X_ALU
+L	186	2	unit=X_ALU acc=0
+W	186	151	0
+W	186	166	0
+C	2
+E	164	0	X_FP
+E	164	3	LANES_32
+E	173	0	OC
+E	182	0	X_ALU
+E	182	3	LANES_32
+S	164	0	WB
+L	164	2	Completed / Writeback
+S	173	0	X_ALU
+L	173	2	unit=X_ALU acc=0
+S	182	0	WB
+L	182	2	Completed / Writeback
+W	173	171	0
+C	1
+E	164	0	WB
+E	182	0	WB
+R	164	162	0
+R	182	163	0
+C	1
+I	192	186	0
+L	192	0	[W00 32/32] 0x388 cvta.to.global.u64 %rd14, %rd10
+L	192	1	pc=0x388 op=ALU space=GLOBAL sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r61 in=r57\nsrc=pipeline_microbench.sm_70.ptx:234\nptx=cvta.to.global.u64 %rd14, %rd10
+I	193	201	0
+L	193	0	[W00 32/32] 0x380 @%p5 bra $L__BB1_5
+L	193	1	pc=0x380 op=BRANCH space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=- in=r6\nsrc=pipeline_microbench.sm_70.ptx:230\nptx=@%p5 bra $L__BB1_5
+E	170	0	X_ALU
+E	170	3	LANES_32
+E	176	0	F
+E	188	0	SCH
+E	188	1	STL_ALU
+S	170	0	WB
+L	170	2	Completed / Writeback
+S	176	0	D
+S	188	0	IS
+L	188	2	Issued to INT
+S	188	3	LANES_32
+L	188	2	active=32/32 live=32/32 mask=0xffffffff
+S	192	0	D
+L	192	2	Flushed: FLUSH
+S	193	0	F
+C	1
+E	170	0	WB
+E	176	0	D
+S	176	0	SCH
+L	176	2	In ibuffer / scheduler wait
+S	176	1	STL_ALU
+L	176	2	DEP_SCOREBOARD:SP_INT (r6:uid169:seq182:SP_INT)
+R	170	164	0
+C	1
+E	167	0	X_FP
+E	167	3	LANES_32
+E	186	0	X_ALU
+E	186	3	LANES_32
+E	188	0	IS
+S	167	0	WB
+L	167	2	Completed / Writeback
+S	186	0	WB
+L	186	2	Completed / Writeback
+S	188	0	OC
+L	188	2	Operand Collector ready
+C	1
+E	167	0	WB
+E	186	0	WB
+E	188	0	OC
+S	188	0	X_ALU
+L	188	2	unit=X_ALU acc=0
+W	188	5	0
+W	188	170	0
+R	167	165	0
+R	186	166	0
+C	1
+I	194	188	1
+L	194	0	[W01 32/32] 0x388 cvta.to.global.u64 %rd14, %rd10
+L	194	1	pc=0x388 op=ALU space=GLOBAL sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r61 in=r57\nsrc=pipeline_microbench.sm_70.ptx:234\nptx=cvta.to.global.u64 %rd14, %rd10
+I	195	203	1
+L	195	0	[W01 32/32] 0x380 @%p5 bra $L__BB1_5
+L	195	1	pc=0x380 op=BRANCH space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=- in=r6\nsrc=pipeline_microbench.sm_70.ptx:230\nptx=@%p5 bra $L__BB1_5
+E	173	0	X_ALU
+E	173	3	LANES_32
+E	179	0	F
+E	190	0	SCH
+E	190	1	STL_ALU
+S	173	0	WB
+L	173	2	Completed / Writeback
+S	179	0	D
+S	190	0	IS
+L	190	2	Issued to INT
+S	190	3	LANES_32
+L	190	2	active=32/32 live=32/32 mask=0xffffffff
+S	194	0	D
+L	194	2	Flushed: FLUSH
+S	195	0	F
+C	1
+E	173	0	WB
+E	179	0	D
+S	179	0	SCH
+L	179	2	In ibuffer / scheduler wait
+S	179	1	STL_ALU
+L	179	2	DEP_SCOREBOARD:SP_INT (r6:uid170:seq184:SP_INT)
+R	173	167	0
+C	1
+E	176	0	SCH
+E	176	1	STL_ALU
+E	188	0	X_ALU
+E	188	3	LANES_32
+E	190	0	IS
+S	176	0	IS
+L	176	2	Issued to INT
+S	176	3	LANES_32
+L	176	2	active=32/32 live=32/32 mask=0xffffffff
+S	188	0	WB
+L	188	2	Completed / Writeback
+S	190	0	OC
+L	190	2	Operand Collector ready
+C	1
+I	196	190	0
+L	196	0	[W00 32/32] 0x358 mov.f32 %f14, 0f3F666666
+L	196	1	pc=0x358 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r21 in=-\nsrc=pipeline_microbench.sm_70.ptx:222\nptx=mov.f32 %f14, 0f3F666666
+I	197	205	0
+L	197	0	[W00 32/32] 0x350 ld.global.nc.f32 %f13, [%rd18]
+L	197	1	pc=0x350 op=LD space=GLOBAL sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r20 in=r65\nsrc=pipeline_microbench.sm_70.ptx:220\nptx=ld.global.nc.f32 %f13, [%rd18]
+E	176	0	IS
+E	181	0	F
+E	188	0	WB
+E	190	0	OC
+E	192	0	D
+S	176	0	OC
+L	176	2	Operand Collector ready
+S	181	0	D
+S	190	0	X_ALU
+L	190	2	unit=X_ALU acc=0
+S	196	0	D
+S	197	0	F
+W	190	7	0
+W	190	173	0
+R	188	168	0
+R	192	0	1
+C	1
+E	176	0	OC
+E	181	0	D
+E	196	0	D
+S	176	0	X_ALU
+L	176	2	unit=X_ALU acc=0
+S	181	0	IS
+L	181	2	Issued to MEM
+S	181	3	LANES_32
+L	181	2	active=32/32 live=32/32 mask=0xffffffff
+S	196	0	SCH
+L	196	2	In ibuffer / scheduler wait
+W	176	169	0
+C	1
+I	198	192	0
+L	198	0	[W00 32/32] 0x368 add.s64 %rd18, %rd18, %rd7
+L	198	1	pc=0x368 op=INT space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r65 in=r65,r54\nsrc=pipeline_microbench.sm_70.ptx:225\nptx=add.s64 %rd18, %rd18, %rd7
+I	199	207	0
+L	199	0	[W00 32/32] 0x360 fma.rn.f32 %f19, %f19, %f14, %f13
+L	199	1	pc=0x360 op=SP space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r26 in=r26,r21,r20\nsrc=pipeline_microbench.sm_70.ptx:223\nptx=fma.rn.f32 %f19, %f19, %f14, %f13
+E	183	0	F
+E	196	0	SCH
+S	183	0	D
+S	196	0	IS
+L	196	2	Issued to INT
+S	196	3	LANES_32
+L	196	2	active=32/32 live=32/32 mask=0xffffffff
+S	198	0	D
+S	199	0	F
+C	1
+E	179	0	SCH
+E	179	1	STL_ALU
+E	181	0	IS
+E	183	0	D
+E	190	0	X_ALU
+E	190	3	LANES_32
+E	196	0	IS
+E	198	0	D
+S	179	0	IS
+L	179	2	Issued to INT
+S	179	3	LANES_32
+L	179	2	active=32/32 live=32/32 mask=0xffffffff
+S	181	0	OC
+L	181	2	Operand Collector ready
+S	183	0	SCH
+L	183	2	In ibuffer / scheduler wait
+S	183	1	STL_GMEM
+L	183	2	DEP_SCOREBOARD:MEM_GLOBAL (r20:uid172:seq189:MEM_GLOBAL,r21:uid173:seq190:SP_INT)
+S	190	0	WB
+L	190	2	Completed / Writeback
+S	196	0	OC
+L	196	2	Operand Collector ready
+S	198	0	SCH
+L	198	2	In ibuffer / scheduler wait
+C	1
+I	200	194	1
+L	200	0	[W01 32/32] 0x358 mov.f32 %f14, 0f3F666666
+L	200	1	pc=0x358 op=ALU space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r21 in=-\nsrc=pipeline_microbench.sm_70.ptx:222\nptx=mov.f32 %f14, 0f3F666666
+I	201	209	1
+L	201	0	[W01 32/32] 0x350 ld.global.nc.f32 %f13, [%rd18]
+L	201	1	pc=0x350 op=LD space=GLOBAL sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r20 in=r65\nsrc=pipeline_microbench.sm_70.ptx:220\nptx=ld.global.nc.f32 %f13, [%rd18]
+E	176	0	X_ALU
+E	176	3	LANES_32
+E	179	0	IS
+E	181	0	OC
+E	185	0	F
+E	190	0	WB
+E	194	0	D
+E	196	0	OC
+S	176	0	WB
+L	176	2	Completed / Writeback
+S	179	0	OC
+L	179	2	Operand Collector ready
+S	181	0	X_MEM
+L	181	2	unit=X_MEM acc=4
+S	185	0	D
+S	196	0	X_ALU
+L	196	2	unit=X_ALU acc=0
+S	200	0	D
+S	201	0	F
+W	181	163	0
+R	190	169	0
+R	194	0	1
+C	1
+E	176	0	WB
+E	179	0	OC
+E	185	0	D
+E	200	0	D
+S	179	0	X_ALU
+L	179	2	unit=X_ALU acc=0
+S	181	2	L1_LATQ
+L	181	2	reqs=4 hit=4 miss=0 hres=0 byp=0 addrs=0xc00000260,0xc00000240,0xc00000220,0xc00000200
+S	185	0	IS
+L	185	2	Issued to MEM
+S	185	3	LANES_32
+L	185	2	active=32/32 live=32/32 mask=0xffffffff
+S	200	0	SCH
+L	200	2	In ibuffer / scheduler wait
+W	179	172	0
+R	176	170	0
+C	1
+I	202	196	1
+L	202	0	[W01 32/32] 0x368 add.s64 %rd18, %rd18, %rd7
+L	202	1	pc=0x368 op=INT space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r65 in=r65,r54\nsrc=pipeline_microbench.sm_70.ptx:225\nptx=add.s64 %rd18, %rd18, %rd7
+I	203	211	1
+L	203	0	[W01 32/32] 0x360 fma.rn.f32 %f19, %f19, %f14, %f13
+L	203	1	pc=0x360 op=SP space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r26 in=r26,r21,r20\nsrc=pipeline_microbench.sm_70.ptx:223\nptx=fma.rn.f32 %f19, %f19, %f14, %f13
+E	187	0	F
+E	200	0	SCH
+S	187	0	D
+S	200	0	IS
+L	200	2	Issued to INT
+S	200	3	LANES_32
+L	200	2	active=32/32 live=32/32 mask=0xffffffff
+S	202	0	D
+S	203	0	F
+C	1
+E	185	0	IS
+E	187	0	D
+E	196	0	X_ALU
+E	196	3	LANES_32
+E	200	0	IS
+E	202	0	D
+S	185	0	OC
+L	185	2	Operand Collector ready
+S	187	0	SCH
+L	187	2	In ibuffer / scheduler wait
+S	187	1	STL_GMEM
+L	187	2	DEP_SCOREBOARD:MEM_GLOBAL (r20:uid175:seq193:MEM_GLOBAL,r21:uid176:seq194:SP_INT)
+S	196	0	WB
+L	196	2	Completed / Writeback
+S	200	0	OC
+L	200	2	Operand Collector ready
+S	202	0	SCH
+L	202	2	In ibuffer / scheduler wait
+C	1
+E	179	0	X_ALU
+E	179	3	LANES_32
+E	185	0	OC
+E	196	0	WB
+E	200	0	OC
+S	179	0	WB
+L	179	2	Completed / Writeback
+S	185	0	X_MEM
+L	185	2	unit=X_MEM acc=4
+S	200	0	X_ALU
+L	200	2	unit=X_ALU acc=0
+W	185	166	0
+R	196	171	0
+C	1
+E	179	0	WB
+S	185	2	L1_LATQ
+L	185	2	reqs=4 hit=4 miss=0 hres=0 byp=0 addrs=0xc000002e0,0xc000002c0,0xc000002a0,0xc00000280
+R	179	172	0
+C	2
+E	200	0	X_ALU
+E	200	3	LANES_32
+S	200	0	WB
+L	200	2	Completed / Writeback
+C	1
+E	200	0	WB
+R	200	173	0
+C	13
+E	181	0	X_MEM
+E	181	2	L1_LATQ
+E	181	3	LANES_32
+E	183	0	SCH
+E	183	1	STL_GMEM
+S	181	0	WB
+L	181	2	Completed / Writeback
+S	181	2	L1_HIT
+L	181	2	reqs=4 hit=4 miss=0 hres=0 byp=0 addrs=0xc00000260,0xc00000240,0xc00000220,0xc00000200
+S	183	0	IS
+L	183	2	Issued to SP
+S	183	3	LANES_32
+L	183	2	active=32/32 live=32/32 mask=0xffffffff
+C	1
+I	204	198	0
+L	204	0	[W00 32/32] 0x378 setp.lt.s32 %p5, %r19, %r10
+L	204	1	pc=0x378 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r6 in=r46,r37\nsrc=pipeline_microbench.sm_70.ptx:229\nptx=setp.lt.s32 %p5, %r19, %r10
+I	205	213	0
+L	205	0	[W00 32/32] 0x370 add.s32 %r19, %r19, 1
+L	205	1	pc=0x370 op=INT space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r46 in=r46\nsrc=pipeline_microbench.sm_70.ptx:227\nptx=add.s32 %r19, %r19, 1
+E	181	0	WB
+E	181	2	L1_HIT
+E	189	0	F
+E	198	0	SCH
+S	189	0	D
+S	198	0	IS
+L	198	2	Issued to INT
+S	198	3	LANES_32
+L	198	2	active=32/32 live=32/32 mask=0xffffffff
+S	204	0	D
+S	205	0	F
+R	181	174	0
+C	1
+E	183	0	IS
+E	189	0	D
+E	204	0	D
+S	183	0	OC
+L	183	2	Operand Collector ready
+S	189	0	IS
+L	189	2	Issued to INT
+S	189	3	LANES_32
+L	189	2	active=32/32 live=32/32 mask=0xffffffff
+S	204	0	SCH
+L	204	2	In ibuffer / scheduler wait
+C	1
+E	183	0	OC
+E	198	0	IS
+S	183	0	X_FP
+L	183	2	unit=X_FP acc=0
+S	198	0	OC
+L	198	2	Operand Collector ready
+S	204	1	STL_ALU
+L	204	2	DEP_SCOREBOARD:SP_INT (r46:uid179:seq197:SP_INT)
+W	183	180	0
+W	183	164	0
+W	183	181	0
+C	1
+E	185	0	X_MEM
+E	185	2	L1_LATQ
+E	185	3	LANES_32
+E	187	0	SCH
+E	187	1	STL_GMEM
+E	189	0	IS
+E	198	0	OC
+S	185	0	WB
+L	185	2	Completed / Writeback
+S	185	2	L1_HIT
+L	185	2	reqs=4 hit=4 miss=0 hres=0 byp=0 addrs=0xc000002e0,0xc000002c0,0xc000002a0,0xc00000280
+S	187	0	IS
+L	187	2	Issued to SP
+S	187	3	LANES_32
+L	187	2	active=32/32 live=32/32 mask=0xffffffff
+S	189	0	OC
+L	189	2	Operand Collector ready
+S	198	0	X_ALU
+L	198	2	unit=X_ALU acc=0
+W	198	149	0
+W	198	182	0
+C	1
+I	206	200	1
+L	206	0	[W01 32/32] 0x378 setp.lt.s32 %p5, %r19, %r10
+L	206	1	pc=0x378 op=ALU space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r6 in=r46,r37\nsrc=pipeline_microbench.sm_70.ptx:229\nptx=setp.lt.s32 %p5, %r19, %r10
+I	207	215	1
+L	207	0	[W01 32/32] 0x370 add.s32 %r19, %r19, 1
+L	207	1	pc=0x370 op=INT space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r46 in=r46\nsrc=pipeline_microbench.sm_70.ptx:227\nptx=add.s32 %r19, %r19, 1
+E	185	0	WB
+E	185	2	L1_HIT
+E	191	0	F
+E	202	0	SCH
+S	191	0	D
+S	202	0	IS
+L	202	2	Issued to INT
+S	202	3	LANES_32
+L	202	2	active=32/32 live=32/32 mask=0xffffffff
+S	206	0	D
+S	207	0	F
+R	185	175	0
+C	1
+E	187	0	IS
+E	189	0	OC
+E	191	0	D
+E	206	0	D
+S	187	0	OC
+L	187	2	Operand Collector ready
+S	189	0	X_ALU
+L	189	2	unit=X_ALU acc=0
+S	191	0	IS
+L	191	2	Issued to INT
+S	191	3	LANES_32
+L	191	2	active=32/32 live=32/32 mask=0xffffffff
+S	206	0	SCH
+L	206	2	In ibuffer / scheduler wait
+W	189	170	0
+C	1
+E	187	0	OC
+E	202	0	IS
+S	187	0	X_FP
+L	187	2	unit=X_FP acc=0
+S	202	0	OC
+L	202	2	Operand Collector ready
+S	206	1	STL_ALU
+L	206	2	DEP_SCOREBOARD:SP_INT (r46:uid182:seq199:SP_INT)
+W	187	184	0
+W	187	167	0
+W	187	185	0
+C	1
+E	191	0	IS
+E	202	0	OC
+S	191	0	OC
+L	191	2	Operand Collector ready
+S	202	0	X_ALU
+L	202	2	unit=X_ALU acc=0
+W	202	151	0
+W	202	186	0
+C	2
+E	183	0	X_FP
+E	183	3	LANES_32
+E	191	0	OC
+E	198	0	X_ALU
+E	198	3	LANES_32
+S	183	0	WB
+L	183	2	Completed / Writeback
+S	191	0	X_ALU
+L	191	2	unit=X_ALU acc=0
+S	198	0	WB
+L	198	2	Completed / Writeback
+W	191	173	0
+C	1
+E	183	0	WB
+E	198	0	WB
+R	183	176	0
+R	198	177	0
+C	1
+I	208	202	0
+L	208	0	[W00 32/32] 0x388 cvta.to.global.u64 %rd14, %rd10
+L	208	1	pc=0x388 op=ALU space=GLOBAL sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r61 in=r57\nsrc=pipeline_microbench.sm_70.ptx:234\nptx=cvta.to.global.u64 %rd14, %rd10
+I	209	217	0
+L	209	0	[W00 32/32] 0x380 @%p5 bra $L__BB1_5
+L	209	1	pc=0x380 op=BRANCH space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=- in=r6\nsrc=pipeline_microbench.sm_70.ptx:230\nptx=@%p5 bra $L__BB1_5
+E	189	0	X_ALU
+E	189	3	LANES_32
+E	193	0	F
+E	204	0	SCH
+E	204	1	STL_ALU
+S	189	0	WB
+L	189	2	Completed / Writeback
+S	193	0	D
+S	204	0	IS
+L	204	2	Issued to INT
+S	204	3	LANES_32
+L	204	2	active=32/32 live=32/32 mask=0xffffffff
+S	208	0	D
+L	208	2	Flushed: FLUSH
+S	209	0	F
+C	1
+E	189	0	WB
+E	193	0	D
+S	193	0	SCH
+L	193	2	In ibuffer / scheduler wait
+S	193	1	STL_ALU
+L	193	2	DEP_SCOREBOARD:SP_INT (r6:uid183:seq198:SP_INT)
+R	189	178	0
+C	1
+E	187	0	X_FP
+E	187	3	LANES_32
+E	202	0	X_ALU
+E	202	3	LANES_32
+E	204	0	IS
+S	187	0	WB
+L	187	2	Completed / Writeback
+S	202	0	WB
+L	202	2	Completed / Writeback
+S	204	0	OC
+L	204	2	Operand Collector ready
+C	1
+E	187	0	WB
+E	202	0	WB
+E	204	0	OC
+S	204	0	X_ALU
+L	204	2	unit=X_ALU acc=0
+W	204	5	0
+W	204	189	0
+R	187	179	0
+R	202	180	0
+C	1
+I	210	204	1
+L	210	0	[W01 32/32] 0x388 cvta.to.global.u64 %rd14, %rd10
+L	210	1	pc=0x388 op=ALU space=GLOBAL sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r61 in=r57\nsrc=pipeline_microbench.sm_70.ptx:234\nptx=cvta.to.global.u64 %rd14, %rd10
+I	211	219	1
+L	211	0	[W01 32/32] 0x380 @%p5 bra $L__BB1_5
+L	211	1	pc=0x380 op=BRANCH space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=- in=r6\nsrc=pipeline_microbench.sm_70.ptx:230\nptx=@%p5 bra $L__BB1_5
+E	191	0	X_ALU
+E	191	3	LANES_32
+E	195	0	F
+E	206	0	SCH
+E	206	1	STL_ALU
+S	191	0	WB
+L	191	2	Completed / Writeback
+S	195	0	D
+S	206	0	IS
+L	206	2	Issued to INT
+S	206	3	LANES_32
+L	206	2	active=32/32 live=32/32 mask=0xffffffff
+S	210	0	D
+L	210	2	Flushed: FLUSH
+S	211	0	F
+C	1
+E	191	0	WB
+E	195	0	D
+S	195	0	SCH
+L	195	2	In ibuffer / scheduler wait
+S	195	1	STL_ALU
+L	195	2	DEP_SCOREBOARD:SP_INT (r6:uid184:seq200:SP_INT)
+R	191	181	0
+C	1
+E	193	0	SCH
+E	193	1	STL_ALU
+E	204	0	X_ALU
+E	204	3	LANES_32
+E	206	0	IS
+S	193	0	IS
+L	193	2	Issued to INT
+S	193	3	LANES_32
+L	193	2	active=32/32 live=32/32 mask=0xffffffff
+S	204	0	WB
+L	204	2	Completed / Writeback
+S	206	0	OC
+L	206	2	Operand Collector ready
+C	1
+I	212	206	0
+L	212	0	[W00 32/32] 0x358 mov.f32 %f14, 0f3F666666
+L	212	1	pc=0x358 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r21 in=-\nsrc=pipeline_microbench.sm_70.ptx:222\nptx=mov.f32 %f14, 0f3F666666
+I	213	221	0
+L	213	0	[W00 32/32] 0x350 ld.global.nc.f32 %f13, [%rd18]
+L	213	1	pc=0x350 op=LD space=GLOBAL sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r20 in=r65\nsrc=pipeline_microbench.sm_70.ptx:220\nptx=ld.global.nc.f32 %f13, [%rd18]
+E	193	0	IS
+E	197	0	F
+E	204	0	WB
+E	206	0	OC
+E	208	0	D
+S	193	0	OC
+L	193	2	Operand Collector ready
+S	197	0	D
+S	206	0	X_ALU
+L	206	2	unit=X_ALU acc=0
+S	212	0	D
+S	213	0	F
+W	206	7	0
+W	206	191	0
+R	204	182	0
+R	208	0	1
+C	1
+E	193	0	OC
+E	197	0	D
+E	212	0	D
+S	193	0	X_ALU
+L	193	2	unit=X_ALU acc=0
+S	197	0	IS
+L	197	2	Issued to MEM
+S	197	3	LANES_32
+L	197	2	active=32/32 live=32/32 mask=0xffffffff
+S	212	0	SCH
+L	212	2	In ibuffer / scheduler wait
+W	193	188	0
+C	1
+I	214	208	0
+L	214	0	[W00 32/32] 0x368 add.s64 %rd18, %rd18, %rd7
+L	214	1	pc=0x368 op=INT space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r65 in=r65,r54\nsrc=pipeline_microbench.sm_70.ptx:225\nptx=add.s64 %rd18, %rd18, %rd7
+I	215	223	0
+L	215	0	[W00 32/32] 0x360 fma.rn.f32 %f19, %f19, %f14, %f13
+L	215	1	pc=0x360 op=SP space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r26 in=r26,r21,r20\nsrc=pipeline_microbench.sm_70.ptx:223\nptx=fma.rn.f32 %f19, %f19, %f14, %f13
+E	199	0	F
+E	212	0	SCH
+S	199	0	D
+S	212	0	IS
+L	212	2	Issued to INT
+S	212	3	LANES_32
+L	212	2	active=32/32 live=32/32 mask=0xffffffff
+S	214	0	D
+S	215	0	F
+C	1
+E	195	0	SCH
+E	195	1	STL_ALU
+E	197	0	IS
+E	199	0	D
+E	206	0	X_ALU
+E	206	3	LANES_32
+E	212	0	IS
+E	214	0	D
+S	195	0	IS
+L	195	2	Issued to INT
+S	195	3	LANES_32
+L	195	2	active=32/32 live=32/32 mask=0xffffffff
+S	197	0	OC
+L	197	2	Operand Collector ready
+S	199	0	SCH
+L	199	2	In ibuffer / scheduler wait
+S	199	1	STL_GMEM
+L	199	2	DEP_SCOREBOARD:MEM_GLOBAL (r20:uid186:seq205:MEM_GLOBAL,r21:uid187:seq206:SP_INT)
+S	206	0	WB
+L	206	2	Completed / Writeback
+S	212	0	OC
+L	212	2	Operand Collector ready
+S	214	0	SCH
+L	214	2	In ibuffer / scheduler wait
+C	1
+I	216	210	1
+L	216	0	[W01 32/32] 0x358 mov.f32 %f14, 0f3F666666
+L	216	1	pc=0x358 op=ALU space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r21 in=-\nsrc=pipeline_microbench.sm_70.ptx:222\nptx=mov.f32 %f14, 0f3F666666
+I	217	225	1
+L	217	0	[W01 32/32] 0x350 ld.global.nc.f32 %f13, [%rd18]
+L	217	1	pc=0x350 op=LD space=GLOBAL sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r20 in=r65\nsrc=pipeline_microbench.sm_70.ptx:220\nptx=ld.global.nc.f32 %f13, [%rd18]
+E	193	0	X_ALU
+E	193	3	LANES_32
+E	195	0	IS
+E	197	0	OC
+E	201	0	F
+E	206	0	WB
+E	210	0	D
+E	212	0	OC
+S	193	0	WB
+L	193	2	Completed / Writeback
+S	195	0	OC
+L	195	2	Operand Collector ready
+S	197	0	X_MEM
+L	197	2	unit=X_MEM acc=4
+S	201	0	D
+S	212	0	X_ALU
+L	212	2	unit=X_ALU acc=0
+S	216	0	D
+S	217	0	F
+W	197	182	0
+R	206	183	0
+R	210	0	1
+C	1
+E	193	0	WB
+E	195	0	OC
+E	201	0	D
+E	216	0	D
+S	195	0	X_ALU
+L	195	2	unit=X_ALU acc=0
+S	197	2	L1_LATQ
+L	197	2	reqs=4 hit=4 miss=0 hres=0 byp=0 addrs=0xc00000360,0xc00000340,0xc00000320,0xc00000300
+S	201	0	IS
+L	201	2	Issued to MEM
+S	201	3	LANES_32
+L	201	2	active=32/32 live=32/32 mask=0xffffffff
+S	216	0	SCH
+L	216	2	In ibuffer / scheduler wait
+W	195	190	0
+R	193	184	0
+C	1
+I	218	212	1
+L	218	0	[W01 32/32] 0x368 add.s64 %rd18, %rd18, %rd7
+L	218	1	pc=0x368 op=INT space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r65 in=r65,r54\nsrc=pipeline_microbench.sm_70.ptx:225\nptx=add.s64 %rd18, %rd18, %rd7
+I	219	227	1
+L	219	0	[W01 32/32] 0x360 fma.rn.f32 %f19, %f19, %f14, %f13
+L	219	1	pc=0x360 op=SP space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r26 in=r26,r21,r20\nsrc=pipeline_microbench.sm_70.ptx:223\nptx=fma.rn.f32 %f19, %f19, %f14, %f13
+E	203	0	F
+E	216	0	SCH
+S	203	0	D
+S	216	0	IS
+L	216	2	Issued to INT
+S	216	3	LANES_32
+L	216	2	active=32/32 live=32/32 mask=0xffffffff
+S	218	0	D
+S	219	0	F
+C	1
+E	201	0	IS
+E	203	0	D
+E	212	0	X_ALU
+E	212	3	LANES_32
+E	216	0	IS
+E	218	0	D
+S	201	0	OC
+L	201	2	Operand Collector ready
+S	203	0	SCH
+L	203	2	In ibuffer / scheduler wait
+S	203	1	STL_GMEM
+L	203	2	DEP_SCOREBOARD:MEM_GLOBAL (r20:uid189:seq209:MEM_GLOBAL,r21:uid190:seq210:SP_INT)
+S	212	0	WB
+L	212	2	Completed / Writeback
+S	216	0	OC
+L	216	2	Operand Collector ready
+S	218	0	SCH
+L	218	2	In ibuffer / scheduler wait
+C	1
+E	195	0	X_ALU
+E	195	3	LANES_32
+E	201	0	OC
+E	212	0	WB
+E	216	0	OC
+S	195	0	WB
+L	195	2	Completed / Writeback
+S	201	0	X_MEM
+L	201	2	unit=X_MEM acc=4
+S	216	0	X_ALU
+L	216	2	unit=X_ALU acc=0
+W	201	186	0
+R	212	185	0
+C	1
+E	195	0	WB
+S	201	2	L1_LATQ
+L	201	2	reqs=4 hit=4 miss=0 hres=0 byp=0 addrs=0xc000003e0,0xc000003c0,0xc000003a0,0xc00000380
+R	195	186	0
+C	2
+E	216	0	X_ALU
+E	216	3	LANES_32
+S	216	0	WB
+L	216	2	Completed / Writeback
+C	1
+E	216	0	WB
+R	216	187	0
+C	13
+E	197	0	X_MEM
+E	197	2	L1_LATQ
+E	197	3	LANES_32
+E	199	0	SCH
+E	199	1	STL_GMEM
+S	197	0	WB
+L	197	2	Completed / Writeback
+S	197	2	L1_HIT
+L	197	2	reqs=4 hit=4 miss=0 hres=0 byp=0 addrs=0xc00000360,0xc00000340,0xc00000320,0xc00000300
+S	199	0	IS
+L	199	2	Issued to SP
+S	199	3	LANES_32
+L	199	2	active=32/32 live=32/32 mask=0xffffffff
+C	1
+I	220	214	0
+L	220	0	[W00 32/32] 0x378 setp.lt.s32 %p5, %r19, %r10
+L	220	1	pc=0x378 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r6 in=r46,r37\nsrc=pipeline_microbench.sm_70.ptx:229\nptx=setp.lt.s32 %p5, %r19, %r10
+I	221	229	0
+L	221	0	[W00 32/32] 0x370 add.s32 %r19, %r19, 1
+L	221	1	pc=0x370 op=INT space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r46 in=r46\nsrc=pipeline_microbench.sm_70.ptx:227\nptx=add.s32 %r19, %r19, 1
+E	197	0	WB
+E	197	2	L1_HIT
+E	205	0	F
+E	214	0	SCH
+S	205	0	D
+S	214	0	IS
+L	214	2	Issued to INT
+S	214	3	LANES_32
+L	214	2	active=32/32 live=32/32 mask=0xffffffff
+S	220	0	D
+S	221	0	F
+R	197	188	0
+C	1
+E	199	0	IS
+E	205	0	D
+E	220	0	D
+S	199	0	OC
+L	199	2	Operand Collector ready
+S	205	0	IS
+L	205	2	Issued to INT
+S	205	3	LANES_32
+L	205	2	active=32/32 live=32/32 mask=0xffffffff
+S	220	0	SCH
+L	220	2	In ibuffer / scheduler wait
+C	1
+E	199	0	OC
+E	214	0	IS
+S	199	0	X_FP
+L	199	2	unit=X_FP acc=0
+S	214	0	OC
+L	214	2	Operand Collector ready
+S	220	1	STL_ALU
+L	220	2	DEP_SCOREBOARD:SP_INT (r46:uid193:seq213:SP_INT)
+W	199	196	0
+W	199	183	0
+W	199	197	0
+C	1
+E	201	0	X_MEM
+E	201	2	L1_LATQ
+E	201	3	LANES_32
+E	203	0	SCH
+E	203	1	STL_GMEM
+E	205	0	IS
+E	214	0	OC
+S	201	0	WB
+L	201	2	Completed / Writeback
+S	201	2	L1_HIT
+L	201	2	reqs=4 hit=4 miss=0 hres=0 byp=0 addrs=0xc000003e0,0xc000003c0,0xc000003a0,0xc00000380
+S	203	0	IS
+L	203	2	Issued to SP
+S	203	3	LANES_32
+L	203	2	active=32/32 live=32/32 mask=0xffffffff
+S	205	0	OC
+L	205	2	Operand Collector ready
+S	214	0	X_ALU
+L	214	2	unit=X_ALU acc=0
+W	214	149	0
+W	214	198	0
+C	1
+I	222	216	1
+L	222	0	[W01 32/32] 0x378 setp.lt.s32 %p5, %r19, %r10
+L	222	1	pc=0x378 op=ALU space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r6 in=r46,r37\nsrc=pipeline_microbench.sm_70.ptx:229\nptx=setp.lt.s32 %p5, %r19, %r10
+I	223	231	1
+L	223	0	[W01 32/32] 0x370 add.s32 %r19, %r19, 1
+L	223	1	pc=0x370 op=INT space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r46 in=r46\nsrc=pipeline_microbench.sm_70.ptx:227\nptx=add.s32 %r19, %r19, 1
+E	201	0	WB
+E	201	2	L1_HIT
+E	207	0	F
+E	218	0	SCH
+S	207	0	D
+S	218	0	IS
+L	218	2	Issued to INT
+S	218	3	LANES_32
+L	218	2	active=32/32 live=32/32 mask=0xffffffff
+S	222	0	D
+S	223	0	F
+R	201	189	0
+C	1
+E	203	0	IS
+E	205	0	OC
+E	207	0	D
+E	222	0	D
+S	203	0	OC
+L	203	2	Operand Collector ready
+S	205	0	X_ALU
+L	205	2	unit=X_ALU acc=0
+S	207	0	IS
+L	207	2	Issued to INT
+S	207	3	LANES_32
+L	207	2	active=32/32 live=32/32 mask=0xffffffff
+S	222	0	SCH
+L	222	2	In ibuffer / scheduler wait
+W	205	189	0
+C	1
+E	203	0	OC
+E	218	0	IS
+S	203	0	X_FP
+L	203	2	unit=X_FP acc=0
+S	218	0	OC
+L	218	2	Operand Collector ready
+S	222	1	STL_ALU
+L	222	2	DEP_SCOREBOARD:SP_INT (r46:uid196:seq215:SP_INT)
+W	203	200	0
+W	203	187	0
+W	203	201	0
+C	1
+E	207	0	IS
+E	218	0	OC
+S	207	0	OC
+L	207	2	Operand Collector ready
+S	218	0	X_ALU
+L	218	2	unit=X_ALU acc=0
+W	218	151	0
+W	218	202	0
+C	2
+E	199	0	X_FP
+E	199	3	LANES_32
+E	207	0	OC
+E	214	0	X_ALU
+E	214	3	LANES_32
+S	199	0	WB
+L	199	2	Completed / Writeback
+S	207	0	X_ALU
+L	207	2	unit=X_ALU acc=0
+S	214	0	WB
+L	214	2	Completed / Writeback
+W	207	191	0
+C	1
+E	199	0	WB
+E	214	0	WB
+R	199	190	0
+R	214	191	0
+C	1
+I	224	218	0
+L	224	0	[W00 32/32] 0x388 cvta.to.global.u64 %rd14, %rd10
+L	224	1	pc=0x388 op=ALU space=GLOBAL sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r61 in=r57\nsrc=pipeline_microbench.sm_70.ptx:234\nptx=cvta.to.global.u64 %rd14, %rd10
+I	225	233	0
+L	225	0	[W00 32/32] 0x380 @%p5 bra $L__BB1_5
+L	225	1	pc=0x380 op=BRANCH space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=- in=r6\nsrc=pipeline_microbench.sm_70.ptx:230\nptx=@%p5 bra $L__BB1_5
+E	205	0	X_ALU
+E	205	3	LANES_32
+E	209	0	F
+E	220	0	SCH
+E	220	1	STL_ALU
+S	205	0	WB
+L	205	2	Completed / Writeback
+S	209	0	D
+S	220	0	IS
+L	220	2	Issued to INT
+S	220	3	LANES_32
+L	220	2	active=32/32 live=32/32 mask=0xffffffff
+S	224	0	D
+L	224	2	Flushed: FLUSH
+S	225	0	F
+C	1
+E	205	0	WB
+E	209	0	D
+S	209	0	SCH
+L	209	2	In ibuffer / scheduler wait
+S	209	1	STL_ALU
+L	209	2	DEP_SCOREBOARD:SP_INT (r6:uid197:seq214:SP_INT)
+R	205	192	0
+C	1
+E	203	0	X_FP
+E	203	3	LANES_32
+E	218	0	X_ALU
+E	218	3	LANES_32
+E	220	0	IS
+S	203	0	WB
+L	203	2	Completed / Writeback
+S	218	0	WB
+L	218	2	Completed / Writeback
+S	220	0	OC
+L	220	2	Operand Collector ready
+C	1
+E	203	0	WB
+E	218	0	WB
+E	220	0	OC
+S	220	0	X_ALU
+L	220	2	unit=X_ALU acc=0
+W	220	5	0
+W	220	205	0
+R	203	193	0
+R	218	194	0
+C	1
+I	226	220	1
+L	226	0	[W01 32/32] 0x388 cvta.to.global.u64 %rd14, %rd10
+L	226	1	pc=0x388 op=ALU space=GLOBAL sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r61 in=r57\nsrc=pipeline_microbench.sm_70.ptx:234\nptx=cvta.to.global.u64 %rd14, %rd10
+I	227	235	1
+L	227	0	[W01 32/32] 0x380 @%p5 bra $L__BB1_5
+L	227	1	pc=0x380 op=BRANCH space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=- in=r6\nsrc=pipeline_microbench.sm_70.ptx:230\nptx=@%p5 bra $L__BB1_5
+E	207	0	X_ALU
+E	207	3	LANES_32
+E	211	0	F
+E	222	0	SCH
+E	222	1	STL_ALU
+S	207	0	WB
+L	207	2	Completed / Writeback
+S	211	0	D
+S	222	0	IS
+L	222	2	Issued to INT
+S	222	3	LANES_32
+L	222	2	active=32/32 live=32/32 mask=0xffffffff
+S	226	0	D
+L	226	2	Flushed: FLUSH
+S	227	0	F
+C	1
+E	207	0	WB
+E	211	0	D
+S	211	0	SCH
+L	211	2	In ibuffer / scheduler wait
+S	211	1	STL_ALU
+L	211	2	DEP_SCOREBOARD:SP_INT (r6:uid198:seq216:SP_INT)
+R	207	195	0
+C	1
+E	209	0	SCH
+E	209	1	STL_ALU
+E	220	0	X_ALU
+E	220	3	LANES_32
+E	222	0	IS
+S	209	0	IS
+L	209	2	Issued to INT
+S	209	3	LANES_32
+L	209	2	active=32/32 live=32/32 mask=0xffffffff
+S	220	0	WB
+L	220	2	Completed / Writeback
+S	222	0	OC
+L	222	2	Operand Collector ready
+C	1
+I	228	222	0
+L	228	0	[W00 32/32] 0x358 mov.f32 %f14, 0f3F666666
+L	228	1	pc=0x358 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r21 in=-\nsrc=pipeline_microbench.sm_70.ptx:222\nptx=mov.f32 %f14, 0f3F666666
+I	229	237	0
+L	229	0	[W00 32/32] 0x350 ld.global.nc.f32 %f13, [%rd18]
+L	229	1	pc=0x350 op=LD space=GLOBAL sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r20 in=r65\nsrc=pipeline_microbench.sm_70.ptx:220\nptx=ld.global.nc.f32 %f13, [%rd18]
+E	209	0	IS
+E	213	0	F
+E	220	0	WB
+E	222	0	OC
+E	224	0	D
+S	209	0	OC
+L	209	2	Operand Collector ready
+S	213	0	D
+S	222	0	X_ALU
+L	222	2	unit=X_ALU acc=0
+S	228	0	D
+S	229	0	F
+W	222	7	0
+W	222	207	0
+R	220	196	0
+R	224	0	1
+C	1
+E	209	0	OC
+E	213	0	D
+E	228	0	D
+S	209	0	X_ALU
+L	209	2	unit=X_ALU acc=0
+S	213	0	IS
+L	213	2	Issued to MEM
+S	213	3	LANES_32
+L	213	2	active=32/32 live=32/32 mask=0xffffffff
+S	228	0	SCH
+L	228	2	In ibuffer / scheduler wait
+W	209	204	0
+C	1
+I	230	224	0
+L	230	0	[W00 32/32] 0x368 add.s64 %rd18, %rd18, %rd7
+L	230	1	pc=0x368 op=INT space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r65 in=r65,r54\nsrc=pipeline_microbench.sm_70.ptx:225\nptx=add.s64 %rd18, %rd18, %rd7
+I	231	239	0
+L	231	0	[W00 32/32] 0x360 fma.rn.f32 %f19, %f19, %f14, %f13
+L	231	1	pc=0x360 op=SP space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r26 in=r26,r21,r20\nsrc=pipeline_microbench.sm_70.ptx:223\nptx=fma.rn.f32 %f19, %f19, %f14, %f13
+E	215	0	F
+E	228	0	SCH
+S	215	0	D
+S	228	0	IS
+L	228	2	Issued to INT
+S	228	3	LANES_32
+L	228	2	active=32/32 live=32/32 mask=0xffffffff
+S	230	0	D
+S	231	0	F
+C	1
+E	211	0	SCH
+E	211	1	STL_ALU
+E	213	0	IS
+E	215	0	D
+E	222	0	X_ALU
+E	222	3	LANES_32
+E	228	0	IS
+E	230	0	D
+S	211	0	IS
+L	211	2	Issued to INT
+S	211	3	LANES_32
+L	211	2	active=32/32 live=32/32 mask=0xffffffff
+S	213	0	OC
+L	213	2	Operand Collector ready
+S	215	0	SCH
+L	215	2	In ibuffer / scheduler wait
+S	215	1	STL_GMEM
+L	215	2	DEP_SCOREBOARD:MEM_GLOBAL (r20:uid200:seq221:MEM_GLOBAL,r21:uid201:seq222:SP_INT)
+S	222	0	WB
+L	222	2	Completed / Writeback
+S	228	0	OC
+L	228	2	Operand Collector ready
+S	230	0	SCH
+L	230	2	In ibuffer / scheduler wait
+C	1
+I	232	226	1
+L	232	0	[W01 32/32] 0x358 mov.f32 %f14, 0f3F666666
+L	232	1	pc=0x358 op=ALU space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r21 in=-\nsrc=pipeline_microbench.sm_70.ptx:222\nptx=mov.f32 %f14, 0f3F666666
+I	233	241	1
+L	233	0	[W01 32/32] 0x350 ld.global.nc.f32 %f13, [%rd18]
+L	233	1	pc=0x350 op=LD space=GLOBAL sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r20 in=r65\nsrc=pipeline_microbench.sm_70.ptx:220\nptx=ld.global.nc.f32 %f13, [%rd18]
+E	209	0	X_ALU
+E	209	3	LANES_32
+E	211	0	IS
+E	213	0	OC
+E	217	0	F
+E	222	0	WB
+E	226	0	D
+E	228	0	OC
+S	209	0	WB
+L	209	2	Completed / Writeback
+S	211	0	OC
+L	211	2	Operand Collector ready
+S	213	0	X_MEM
+L	213	2	unit=X_MEM acc=4
+S	217	0	D
+S	228	0	X_ALU
+L	228	2	unit=X_ALU acc=0
+S	232	0	D
+S	233	0	F
+W	213	198	0
+R	222	197	0
+R	226	0	1
+C	1
+E	209	0	WB
+E	211	0	OC
+E	217	0	D
+E	232	0	D
+S	211	0	X_ALU
+L	211	2	unit=X_ALU acc=0
+S	213	2	L1_LATQ
+L	213	2	reqs=4 hit=4 miss=0 hres=0 byp=0 addrs=0xc00000460,0xc00000440,0xc00000420,0xc00000400
+S	217	0	IS
+L	217	2	Issued to MEM
+S	217	3	LANES_32
+L	217	2	active=32/32 live=32/32 mask=0xffffffff
+S	232	0	SCH
+L	232	2	In ibuffer / scheduler wait
+W	211	206	0
+R	209	198	0
+C	1
+I	234	228	1
+L	234	0	[W01 32/32] 0x368 add.s64 %rd18, %rd18, %rd7
+L	234	1	pc=0x368 op=INT space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r65 in=r65,r54\nsrc=pipeline_microbench.sm_70.ptx:225\nptx=add.s64 %rd18, %rd18, %rd7
+I	235	243	1
+L	235	0	[W01 32/32] 0x360 fma.rn.f32 %f19, %f19, %f14, %f13
+L	235	1	pc=0x360 op=SP space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r26 in=r26,r21,r20\nsrc=pipeline_microbench.sm_70.ptx:223\nptx=fma.rn.f32 %f19, %f19, %f14, %f13
+E	219	0	F
+E	232	0	SCH
+S	219	0	D
+S	232	0	IS
+L	232	2	Issued to INT
+S	232	3	LANES_32
+L	232	2	active=32/32 live=32/32 mask=0xffffffff
+S	234	0	D
+S	235	0	F
+C	1
+E	217	0	IS
+E	219	0	D
+E	228	0	X_ALU
+E	228	3	LANES_32
+E	232	0	IS
+E	234	0	D
+S	217	0	OC
+L	217	2	Operand Collector ready
+S	219	0	SCH
+L	219	2	In ibuffer / scheduler wait
+S	219	1	STL_GMEM
+L	219	2	DEP_SCOREBOARD:MEM_GLOBAL (r20:uid203:seq225:MEM_GLOBAL,r21:uid204:seq226:SP_INT)
+S	228	0	WB
+L	228	2	Completed / Writeback
+S	232	0	OC
+L	232	2	Operand Collector ready
+S	234	0	SCH
+L	234	2	In ibuffer / scheduler wait
+C	1
+E	211	0	X_ALU
+E	211	3	LANES_32
+E	217	0	OC
+E	228	0	WB
+E	232	0	OC
+S	211	0	WB
+L	211	2	Completed / Writeback
+S	217	0	X_MEM
+L	217	2	unit=X_MEM acc=4
+S	232	0	X_ALU
+L	232	2	unit=X_ALU acc=0
+W	217	202	0
+R	228	199	0
+C	1
+E	211	0	WB
+S	217	2	L1_LATQ
+L	217	2	reqs=4 hit=4 miss=0 hres=0 byp=0 addrs=0xc000004e0,0xc000004c0,0xc000004a0,0xc00000480
+R	211	200	0
+C	2
+E	232	0	X_ALU
+E	232	3	LANES_32
+S	232	0	WB
+L	232	2	Completed / Writeback
+C	1
+E	232	0	WB
+R	232	201	0
+C	13
+E	213	0	X_MEM
+E	213	2	L1_LATQ
+E	213	3	LANES_32
+E	215	0	SCH
+E	215	1	STL_GMEM
+S	213	0	WB
+L	213	2	Completed / Writeback
+S	213	2	L1_HIT
+L	213	2	reqs=4 hit=4 miss=0 hres=0 byp=0 addrs=0xc00000460,0xc00000440,0xc00000420,0xc00000400
+S	215	0	IS
+L	215	2	Issued to SP
+S	215	3	LANES_32
+L	215	2	active=32/32 live=32/32 mask=0xffffffff
+C	1
+I	236	230	0
+L	236	0	[W00 32/32] 0x378 setp.lt.s32 %p5, %r19, %r10
+L	236	1	pc=0x378 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r6 in=r46,r37\nsrc=pipeline_microbench.sm_70.ptx:229\nptx=setp.lt.s32 %p5, %r19, %r10
+I	237	245	0
+L	237	0	[W00 32/32] 0x370 add.s32 %r19, %r19, 1
+L	237	1	pc=0x370 op=INT space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r46 in=r46\nsrc=pipeline_microbench.sm_70.ptx:227\nptx=add.s32 %r19, %r19, 1
+E	213	0	WB
+E	213	2	L1_HIT
+E	221	0	F
+E	230	0	SCH
+S	221	0	D
+S	230	0	IS
+L	230	2	Issued to INT
+S	230	3	LANES_32
+L	230	2	active=32/32 live=32/32 mask=0xffffffff
+S	236	0	D
+S	237	0	F
+R	213	202	0
+C	1
+E	215	0	IS
+E	221	0	D
+E	236	0	D
+S	215	0	OC
+L	215	2	Operand Collector ready
+S	221	0	IS
+L	221	2	Issued to INT
+S	221	3	LANES_32
+L	221	2	active=32/32 live=32/32 mask=0xffffffff
+S	236	0	SCH
+L	236	2	In ibuffer / scheduler wait
+C	1
+E	215	0	OC
+E	230	0	IS
+S	215	0	X_FP
+L	215	2	unit=X_FP acc=0
+S	230	0	OC
+L	230	2	Operand Collector ready
+S	236	1	STL_ALU
+L	236	2	DEP_SCOREBOARD:SP_INT (r46:uid207:seq229:SP_INT)
+W	215	212	0
+W	215	199	0
+W	215	213	0
+C	1
+E	217	0	X_MEM
+E	217	2	L1_LATQ
+E	217	3	LANES_32
+E	219	0	SCH
+E	219	1	STL_GMEM
+E	221	0	IS
+E	230	0	OC
+S	217	0	WB
+L	217	2	Completed / Writeback
+S	217	2	L1_HIT
+L	217	2	reqs=4 hit=4 miss=0 hres=0 byp=0 addrs=0xc000004e0,0xc000004c0,0xc000004a0,0xc00000480
+S	219	0	IS
+L	219	2	Issued to SP
+S	219	3	LANES_32
+L	219	2	active=32/32 live=32/32 mask=0xffffffff
+S	221	0	OC
+L	221	2	Operand Collector ready
+S	230	0	X_ALU
+L	230	2	unit=X_ALU acc=0
+W	230	149	0
+W	230	214	0
+C	1
+I	238	232	1
+L	238	0	[W01 32/32] 0x378 setp.lt.s32 %p5, %r19, %r10
+L	238	1	pc=0x378 op=ALU space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r6 in=r46,r37\nsrc=pipeline_microbench.sm_70.ptx:229\nptx=setp.lt.s32 %p5, %r19, %r10
+I	239	247	1
+L	239	0	[W01 32/32] 0x370 add.s32 %r19, %r19, 1
+L	239	1	pc=0x370 op=INT space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r46 in=r46\nsrc=pipeline_microbench.sm_70.ptx:227\nptx=add.s32 %r19, %r19, 1
+E	217	0	WB
+E	217	2	L1_HIT
+E	223	0	F
+E	234	0	SCH
+S	223	0	D
+S	234	0	IS
+L	234	2	Issued to INT
+S	234	3	LANES_32
+L	234	2	active=32/32 live=32/32 mask=0xffffffff
+S	238	0	D
+S	239	0	F
+R	217	203	0
+C	1
+E	219	0	IS
+E	221	0	OC
+E	223	0	D
+E	238	0	D
+S	219	0	OC
+L	219	2	Operand Collector ready
+S	221	0	X_ALU
+L	221	2	unit=X_ALU acc=0
+S	223	0	IS
+L	223	2	Issued to INT
+S	223	3	LANES_32
+L	223	2	active=32/32 live=32/32 mask=0xffffffff
+S	238	0	SCH
+L	238	2	In ibuffer / scheduler wait
+W	221	205	0
+C	1
+E	219	0	OC
+E	234	0	IS
+S	219	0	X_FP
+L	219	2	unit=X_FP acc=0
+S	234	0	OC
+L	234	2	Operand Collector ready
+S	238	1	STL_ALU
+L	238	2	DEP_SCOREBOARD:SP_INT (r46:uid210:seq231:SP_INT)
+W	219	216	0
+W	219	203	0
+W	219	217	0
+C	1
+E	223	0	IS
+E	234	0	OC
+S	223	0	OC
+L	223	2	Operand Collector ready
+S	234	0	X_ALU
+L	234	2	unit=X_ALU acc=0
+W	234	151	0
+W	234	218	0
+C	2
+E	215	0	X_FP
+E	215	3	LANES_32
+E	223	0	OC
+E	230	0	X_ALU
+E	230	3	LANES_32
+S	215	0	WB
+L	215	2	Completed / Writeback
+S	223	0	X_ALU
+L	223	2	unit=X_ALU acc=0
+S	230	0	WB
+L	230	2	Completed / Writeback
+W	223	207	0
+C	1
+E	215	0	WB
+E	230	0	WB
+R	215	204	0
+R	230	205	0
+C	1
+I	240	234	0
+L	240	0	[W00 32/32] 0x388 cvta.to.global.u64 %rd14, %rd10
+L	240	1	pc=0x388 op=ALU space=GLOBAL sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r61 in=r57\nsrc=pipeline_microbench.sm_70.ptx:234\nptx=cvta.to.global.u64 %rd14, %rd10
+I	241	249	0
+L	241	0	[W00 32/32] 0x380 @%p5 bra $L__BB1_5
+L	241	1	pc=0x380 op=BRANCH space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=- in=r6\nsrc=pipeline_microbench.sm_70.ptx:230\nptx=@%p5 bra $L__BB1_5
+E	221	0	X_ALU
+E	221	3	LANES_32
+E	225	0	F
+E	236	0	SCH
+E	236	1	STL_ALU
+S	221	0	WB
+L	221	2	Completed / Writeback
+S	225	0	D
+S	236	0	IS
+L	236	2	Issued to INT
+S	236	3	LANES_32
+L	236	2	active=32/32 live=32/32 mask=0xffffffff
+S	240	0	D
+L	240	2	Flushed: FLUSH
+S	241	0	F
+C	1
+E	221	0	WB
+E	225	0	D
+S	225	0	SCH
+L	225	2	In ibuffer / scheduler wait
+S	225	1	STL_ALU
+L	225	2	DEP_SCOREBOARD:SP_INT (r6:uid211:seq230:SP_INT)
+R	221	206	0
+C	1
+E	219	0	X_FP
+E	219	3	LANES_32
+E	234	0	X_ALU
+E	234	3	LANES_32
+E	236	0	IS
+S	219	0	WB
+L	219	2	Completed / Writeback
+S	234	0	WB
+L	234	2	Completed / Writeback
+S	236	0	OC
+L	236	2	Operand Collector ready
+C	1
+E	219	0	WB
+E	234	0	WB
+E	236	0	OC
+S	236	0	X_ALU
+L	236	2	unit=X_ALU acc=0
+W	236	5	0
+W	236	221	0
+R	219	207	0
+R	234	208	0
+C	1
+I	242	236	1
+L	242	0	[W01 32/32] 0x388 cvta.to.global.u64 %rd14, %rd10
+L	242	1	pc=0x388 op=ALU space=GLOBAL sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r61 in=r57\nsrc=pipeline_microbench.sm_70.ptx:234\nptx=cvta.to.global.u64 %rd14, %rd10
+I	243	251	1
+L	243	0	[W01 32/32] 0x380 @%p5 bra $L__BB1_5
+L	243	1	pc=0x380 op=BRANCH space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=- in=r6\nsrc=pipeline_microbench.sm_70.ptx:230\nptx=@%p5 bra $L__BB1_5
+E	223	0	X_ALU
+E	223	3	LANES_32
+E	227	0	F
+E	238	0	SCH
+E	238	1	STL_ALU
+S	223	0	WB
+L	223	2	Completed / Writeback
+S	227	0	D
+S	238	0	IS
+L	238	2	Issued to INT
+S	238	3	LANES_32
+L	238	2	active=32/32 live=32/32 mask=0xffffffff
+S	242	0	D
+L	242	2	Flushed: FLUSH
+S	243	0	F
+C	1
+E	223	0	WB
+E	227	0	D
+S	227	0	SCH
+L	227	2	In ibuffer / scheduler wait
+S	227	1	STL_ALU
+L	227	2	DEP_SCOREBOARD:SP_INT (r6:uid212:seq232:SP_INT)
+R	223	209	0
+C	1
+E	225	0	SCH
+E	225	1	STL_ALU
+E	236	0	X_ALU
+E	236	3	LANES_32
+E	238	0	IS
+S	225	0	IS
+L	225	2	Issued to INT
+S	225	3	LANES_32
+L	225	2	active=32/32 live=32/32 mask=0xffffffff
+S	236	0	WB
+L	236	2	Completed / Writeback
+S	238	0	OC
+L	238	2	Operand Collector ready
+C	1
+I	244	238	0
+L	244	0	[W00 32/32] 0x358 mov.f32 %f14, 0f3F666666
+L	244	1	pc=0x358 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r21 in=-\nsrc=pipeline_microbench.sm_70.ptx:222\nptx=mov.f32 %f14, 0f3F666666
+E	225	0	IS
+E	229	0	F
+E	236	0	WB
+E	238	0	OC
+E	240	0	D
+S	225	0	OC
+L	225	2	Operand Collector ready
+S	229	0	D
+S	238	0	X_ALU
+L	238	2	unit=X_ALU acc=0
+S	244	0	D
+W	238	7	0
+W	238	223	0
+R	236	210	0
+R	240	0	1
+C	1
+E	225	0	OC
+E	229	0	D
+E	244	0	D
+S	225	0	X_ALU
+L	225	2	unit=X_ALU acc=0
+S	229	0	IS
+L	229	2	Issued to MEM
+S	229	3	LANES_32
+L	229	2	active=32/32 live=32/32 mask=0xffffffff
+S	244	0	SCH
+L	244	2	In ibuffer / scheduler wait
+W	225	220	0
+C	1
+I	245	240	0
+L	245	0	[W00 32/32] 0x368 add.s64 %rd18, %rd18, %rd7
+L	245	1	pc=0x368 op=INT space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r65 in=r65,r54\nsrc=pipeline_microbench.sm_70.ptx:225\nptx=add.s64 %rd18, %rd18, %rd7
+E	231	0	F
+E	244	0	SCH
+S	231	0	D
+S	244	0	IS
+L	244	2	Issued to INT
+S	244	3	LANES_32
+L	244	2	active=32/32 live=32/32 mask=0xffffffff
+S	245	0	D
+C	1
+E	227	0	SCH
+E	227	1	STL_ALU
+E	229	0	IS
+E	231	0	D
+E	238	0	X_ALU
+E	238	3	LANES_32
+E	244	0	IS
+E	245	0	D
+S	227	0	IS
+L	227	2	Issued to INT
+S	227	3	LANES_32
+L	227	2	active=32/32 live=32/32 mask=0xffffffff
+S	229	0	OC
+L	229	2	Operand Collector ready
+S	231	0	SCH
+L	231	2	In ibuffer / scheduler wait
+S	231	1	STL_GMEM
+L	231	2	DEP_SCOREBOARD:MEM_GLOBAL (r20:uid214:seq237:MEM_GLOBAL,r21:uid215:seq238:SP_INT)
+S	238	0	WB
+L	238	2	Completed / Writeback
+S	244	0	OC
+L	244	2	Operand Collector ready
+S	245	0	SCH
+L	245	2	In ibuffer / scheduler wait
+C	1
+I	246	242	1
+L	246	0	[W01 32/32] 0x358 mov.f32 %f14, 0f3F666666
+L	246	1	pc=0x358 op=ALU space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r21 in=-\nsrc=pipeline_microbench.sm_70.ptx:222\nptx=mov.f32 %f14, 0f3F666666
+E	225	0	X_ALU
+E	225	3	LANES_32
+E	227	0	IS
+E	229	0	OC
+E	233	0	F
+E	238	0	WB
+E	242	0	D
+E	244	0	OC
+S	225	0	WB
+L	225	2	Completed / Writeback
+S	227	0	OC
+L	227	2	Operand Collector ready
+S	229	0	X_MEM
+L	229	2	unit=X_MEM acc=4
+S	233	0	D
+S	244	0	X_ALU
+L	244	2	unit=X_ALU acc=0
+S	246	0	D
+W	229	214	0
+R	238	211	0
+R	242	0	1
+C	1
+E	225	0	WB
+E	227	0	OC
+E	233	0	D
+E	246	0	D
+S	227	0	X_ALU
+L	227	2	unit=X_ALU acc=0
+S	229	2	L1_LATQ
+L	229	2	reqs=4 hit=4 miss=0 hres=0 byp=0 addrs=0xc00000560,0xc00000540,0xc00000520,0xc00000500
+S	233	0	IS
+L	233	2	Issued to MEM
+S	233	3	LANES_32
+L	233	2	active=32/32 live=32/32 mask=0xffffffff
+S	246	0	SCH
+L	246	2	In ibuffer / scheduler wait
+W	227	222	0
+R	225	212	0
+C	1
+I	247	244	1
+L	247	0	[W01 32/32] 0x368 add.s64 %rd18, %rd18, %rd7
+L	247	1	pc=0x368 op=INT space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r65 in=r65,r54\nsrc=pipeline_microbench.sm_70.ptx:225\nptx=add.s64 %rd18, %rd18, %rd7
+E	235	0	F
+E	246	0	SCH
+S	235	0	D
+S	246	0	IS
+L	246	2	Issued to INT
+S	246	3	LANES_32
+L	246	2	active=32/32 live=32/32 mask=0xffffffff
+S	247	0	D
+C	1
+E	233	0	IS
+E	235	0	D
+E	244	0	X_ALU
+E	244	3	LANES_32
+E	246	0	IS
+E	247	0	D
+S	233	0	OC
+L	233	2	Operand Collector ready
+S	235	0	SCH
+L	235	2	In ibuffer / scheduler wait
+S	235	1	STL_GMEM
+L	235	2	DEP_SCOREBOARD:MEM_GLOBAL (r20:uid217:seq241:MEM_GLOBAL,r21:uid218:seq242:SP_INT)
+S	244	0	WB
+L	244	2	Completed / Writeback
+S	246	0	OC
+L	246	2	Operand Collector ready
+S	247	0	SCH
+L	247	2	In ibuffer / scheduler wait
+C	1
+E	227	0	X_ALU
+E	227	3	LANES_32
+E	233	0	OC
+E	244	0	WB
+E	246	0	OC
+S	227	0	WB
+L	227	2	Completed / Writeback
+S	233	0	X_MEM
+L	233	2	unit=X_MEM acc=4
+S	246	0	X_ALU
+L	246	2	unit=X_ALU acc=0
+W	233	218	0
+R	244	213	0
+C	1
+E	227	0	WB
+S	233	2	L1_LATQ
+L	233	2	reqs=4 hit=4 miss=0 hres=0 byp=0 addrs=0xc000005e0,0xc000005c0,0xc000005a0,0xc00000580
+R	227	214	0
+C	2
+E	246	0	X_ALU
+E	246	3	LANES_32
+S	246	0	WB
+L	246	2	Completed / Writeback
+C	1
+E	246	0	WB
+R	246	215	0
+C	13
+E	229	0	X_MEM
+E	229	2	L1_LATQ
+E	229	3	LANES_32
+E	231	0	SCH
+E	231	1	STL_GMEM
+S	229	0	WB
+L	229	2	Completed / Writeback
+S	229	2	L1_HIT
+L	229	2	reqs=4 hit=4 miss=0 hres=0 byp=0 addrs=0xc00000560,0xc00000540,0xc00000520,0xc00000500
+S	231	0	IS
+L	231	2	Issued to SP
+S	231	3	LANES_32
+L	231	2	active=32/32 live=32/32 mask=0xffffffff
+C	1
+I	248	246	0
+L	248	0	[W00 32/32] 0x378 setp.lt.s32 %p5, %r19, %r10
+L	248	1	pc=0x378 op=ALU space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r6 in=r46,r37\nsrc=pipeline_microbench.sm_70.ptx:229\nptx=setp.lt.s32 %p5, %r19, %r10
+E	229	0	WB
+E	229	2	L1_HIT
+E	237	0	F
+E	245	0	SCH
+S	237	0	D
+S	245	0	IS
+L	245	2	Issued to INT
+S	245	3	LANES_32
+L	245	2	active=32/32 live=32/32 mask=0xffffffff
+S	248	0	D
+R	229	216	0
+C	1
+E	231	0	IS
+E	237	0	D
+E	248	0	D
+S	231	0	OC
+L	231	2	Operand Collector ready
+S	237	0	IS
+L	237	2	Issued to INT
+S	237	3	LANES_32
+L	237	2	active=32/32 live=32/32 mask=0xffffffff
+S	248	0	SCH
+L	248	2	In ibuffer / scheduler wait
+C	1
+E	231	0	OC
+E	245	0	IS
+S	231	0	X_FP
+L	231	2	unit=X_FP acc=0
+S	245	0	OC
+L	245	2	Operand Collector ready
+S	248	1	STL_ALU
+L	248	2	DEP_SCOREBOARD:SP_INT (r46:uid221:seq245:SP_INT)
+W	231	228	0
+W	231	215	0
+W	231	229	0
+C	1
+E	233	0	X_MEM
+E	233	2	L1_LATQ
+E	233	3	LANES_32
+E	235	0	SCH
+E	235	1	STL_GMEM
+E	237	0	IS
+E	245	0	OC
+S	233	0	WB
+L	233	2	Completed / Writeback
+S	233	2	L1_HIT
+L	233	2	reqs=4 hit=4 miss=0 hres=0 byp=0 addrs=0xc000005e0,0xc000005c0,0xc000005a0,0xc00000580
+S	235	0	IS
+L	235	2	Issued to SP
+S	235	3	LANES_32
+L	235	2	active=32/32 live=32/32 mask=0xffffffff
+S	237	0	OC
+L	237	2	Operand Collector ready
+S	245	0	X_ALU
+L	245	2	unit=X_ALU acc=0
+W	245	149	0
+W	245	230	0
+C	1
+I	249	248	1
+L	249	0	[W01 32/32] 0x378 setp.lt.s32 %p5, %r19, %r10
+L	249	1	pc=0x378 op=ALU space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r6 in=r46,r37\nsrc=pipeline_microbench.sm_70.ptx:229\nptx=setp.lt.s32 %p5, %r19, %r10
+E	233	0	WB
+E	233	2	L1_HIT
+E	239	0	F
+E	247	0	SCH
+S	239	0	D
+S	247	0	IS
+L	247	2	Issued to INT
+S	247	3	LANES_32
+L	247	2	active=32/32 live=32/32 mask=0xffffffff
+S	249	0	D
+R	233	217	0
+C	1
+E	235	0	IS
+E	237	0	OC
+E	239	0	D
+E	249	0	D
+S	235	0	OC
+L	235	2	Operand Collector ready
+S	237	0	X_ALU
+L	237	2	unit=X_ALU acc=0
+S	239	0	IS
+L	239	2	Issued to INT
+S	239	3	LANES_32
+L	239	2	active=32/32 live=32/32 mask=0xffffffff
+S	249	0	SCH
+L	249	2	In ibuffer / scheduler wait
+W	237	221	0
+C	1
+E	235	0	OC
+E	247	0	IS
+S	235	0	X_FP
+L	235	2	unit=X_FP acc=0
+S	247	0	OC
+L	247	2	Operand Collector ready
+S	249	1	STL_ALU
+L	249	2	DEP_SCOREBOARD:SP_INT (r46:uid224:seq247:SP_INT)
+W	235	232	0
+W	235	219	0
+W	235	233	0
+C	1
+E	239	0	IS
+E	247	0	OC
+S	239	0	OC
+L	239	2	Operand Collector ready
+S	247	0	X_ALU
+L	247	2	unit=X_ALU acc=0
+W	247	151	0
+W	247	234	0
+C	2
+E	231	0	X_FP
+E	231	3	LANES_32
+E	239	0	OC
+E	245	0	X_ALU
+E	245	3	LANES_32
+S	231	0	WB
+L	231	2	Completed / Writeback
+S	239	0	X_ALU
+L	239	2	unit=X_ALU acc=0
+S	245	0	WB
+L	245	2	Completed / Writeback
+W	239	223	0
+C	1
+E	231	0	WB
+E	245	0	WB
+R	231	218	0
+R	245	219	0
+C	1
+I	250	250	0
+L	250	0	[W00 32/32] 0x388 cvta.to.global.u64 %rd14, %rd10
+L	250	1	pc=0x388 op=ALU space=GLOBAL sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r61 in=r57\nsrc=pipeline_microbench.sm_70.ptx:234\nptx=cvta.to.global.u64 %rd14, %rd10
+E	237	0	X_ALU
+E	237	3	LANES_32
+E	241	0	F
+E	248	0	SCH
+E	248	1	STL_ALU
+S	237	0	WB
+L	237	2	Completed / Writeback
+S	241	0	D
+S	248	0	IS
+L	248	2	Issued to INT
+S	248	3	LANES_32
+L	248	2	active=32/32 live=32/32 mask=0xffffffff
+S	250	0	D
+C	1
+E	237	0	WB
+E	241	0	D
+E	250	0	D
+S	241	0	SCH
+L	241	2	In ibuffer / scheduler wait
+S	241	1	STL_ALU
+L	241	2	DEP_SCOREBOARD:SP_INT (r6:uid225:seq246:SP_INT)
+S	250	0	SCH
+L	250	2	In ibuffer / scheduler wait
+R	237	220	0
+C	1
+E	235	0	X_FP
+E	235	3	LANES_32
+E	247	0	X_ALU
+E	247	3	LANES_32
+E	248	0	IS
+S	235	0	WB
+L	235	2	Completed / Writeback
+S	247	0	WB
+L	247	2	Completed / Writeback
+S	248	0	OC
+L	248	2	Operand Collector ready
+C	1
+E	235	0	WB
+E	247	0	WB
+E	248	0	OC
+S	248	0	X_ALU
+L	248	2	unit=X_ALU acc=0
+W	248	5	0
+W	248	237	0
+R	235	221	0
+R	247	222	0
+C	1
+I	251	252	1
+L	251	0	[W01 32/32] 0x388 cvta.to.global.u64 %rd14, %rd10
+L	251	1	pc=0x388 op=ALU space=GLOBAL sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r61 in=r57\nsrc=pipeline_microbench.sm_70.ptx:234\nptx=cvta.to.global.u64 %rd14, %rd10
+E	239	0	X_ALU
+E	239	3	LANES_32
+E	243	0	F
+E	249	0	SCH
+E	249	1	STL_ALU
+S	239	0	WB
+L	239	2	Completed / Writeback
+S	243	0	D
+S	249	0	IS
+L	249	2	Issued to INT
+S	249	3	LANES_32
+L	249	2	active=32/32 live=32/32 mask=0xffffffff
+S	251	0	D
+C	1
+E	239	0	WB
+E	243	0	D
+E	251	0	D
+S	243	0	SCH
+L	243	2	In ibuffer / scheduler wait
+S	243	1	STL_ALU
+L	243	2	DEP_SCOREBOARD:SP_INT (r6:uid226:seq248:SP_INT)
+S	251	0	SCH
+L	251	2	In ibuffer / scheduler wait
+R	239	223	0
+C	1
+E	241	0	SCH
+E	241	1	STL_ALU
+E	248	0	X_ALU
+E	248	3	LANES_32
+E	249	0	IS
+S	241	0	IS
+L	241	2	Issued to INT
+S	241	3	LANES_32
+L	241	2	active=32/32 live=32/32 mask=0xffffffff
+S	248	0	WB
+L	248	2	Completed / Writeback
+S	249	0	OC
+L	249	2	Operand Collector ready
+C	1
+I	252	253	0
+L	252	0	[W00 32/32] 0x390 mul.wide.s32 %rd15, %r4, 4
+L	252	1	pc=0x390 op=INT space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r62 in=r31\nsrc=pipeline_microbench.sm_70.ptx:236\nptx=mul.wide.s32 %rd15, %r4, 4
+I	253	254	0
+L	253	0	[W00 32/32] 0x398 add.s64 %rd16, %rd14, %rd15
+L	253	1	pc=0x398 op=INT space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r63 in=r61,r62\nsrc=pipeline_microbench.sm_70.ptx:237\nptx=add.s64 %rd16, %rd14, %rd15
+E	241	0	IS
+E	248	0	WB
+E	249	0	OC
+E	250	0	SCH
+S	241	0	OC
+L	241	2	Operand Collector ready
+S	249	0	X_ALU
+L	249	2	unit=X_ALU acc=0
+S	250	0	IS
+L	250	2	Issued to INT
+S	250	3	LANES_32
+L	250	2	active=32/32 live=32/32 mask=0xffffffff
+S	252	0	D
+S	253	0	D
+W	249	7	0
+W	249	239	0
+R	248	224	0
+C	1
+E	241	0	OC
+E	252	0	D
+E	253	0	D
+S	241	0	X_ALU
+L	241	2	unit=X_ALU acc=0
+S	252	0	IS
+L	252	2	Issued to INT
+S	252	3	LANES_32
+L	252	2	active=32/32 live=32/32 mask=0xffffffff
+S	253	0	SCH
+L	253	2	In ibuffer / scheduler wait
+W	241	236	0
+C	1
+E	250	0	IS
+S	250	0	OC
+L	250	2	Operand Collector ready
+S	253	1	STL_ALU
+L	253	2	DEP_SCOREBOARD:SP_INT (r61:uid228:seq250:SP_INT,r62:uid229:seq253:SP_INT), DEP_SCOREBOARD:SP_INT (r62:uid229:seq253:SP_INT)
+C	1
+E	243	0	SCH
+E	243	1	STL_ALU
+E	249	0	X_ALU
+E	249	3	LANES_32
+E	250	0	OC
+E	252	0	IS
+S	243	0	IS
+L	243	2	Issued to INT
+S	243	3	LANES_32
+L	243	2	active=32/32 live=32/32 mask=0xffffffff
+S	249	0	WB
+L	249	2	Completed / Writeback
+S	250	0	X_ALU
+L	250	2	unit=X_ALU acc=0
+S	252	0	OC
+L	252	2	Operand Collector ready
+W	250	1	0
+C	1
+I	254	255	1
+L	254	0	[W01 32/32] 0x390 mul.wide.s32 %rd15, %r4, 4
+L	254	1	pc=0x390 op=INT space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r62 in=r31\nsrc=pipeline_microbench.sm_70.ptx:236\nptx=mul.wide.s32 %rd15, %r4, 4
+I	255	256	1
+L	255	0	[W01 32/32] 0x398 add.s64 %rd16, %rd14, %rd15
+L	255	1	pc=0x398 op=INT space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r63 in=r61,r62\nsrc=pipeline_microbench.sm_70.ptx:237\nptx=add.s64 %rd16, %rd14, %rd15
+E	241	0	X_ALU
+E	241	3	LANES_32
+E	243	0	IS
+E	249	0	WB
+E	251	0	SCH
+E	252	0	OC
+S	241	0	WB
+L	241	2	Completed / Writeback
+S	243	0	OC
+L	243	2	Operand Collector ready
+S	251	0	IS
+L	251	2	Issued to INT
+S	251	3	LANES_32
+L	251	2	active=32/32 live=32/32 mask=0xffffffff
+S	252	0	X_ALU
+L	252	2	unit=X_ALU acc=0
+S	254	0	D
+S	255	0	D
+W	252	17	0
+R	249	225	0
+C	1
+E	241	0	WB
+E	243	0	OC
+E	254	0	D
+E	255	0	D
+S	243	0	X_ALU
+L	243	2	unit=X_ALU acc=0
+S	254	0	IS
+L	254	2	Issued to INT
+S	254	3	LANES_32
+L	254	2	active=32/32 live=32/32 mask=0xffffffff
+S	255	0	SCH
+L	255	2	In ibuffer / scheduler wait
+W	243	238	0
+R	241	226	0
+C	1
+E	250	0	X_ALU
+E	250	3	LANES_32
+E	251	0	IS
+S	250	0	WB
+L	250	2	Completed / Writeback
+S	251	0	OC
+L	251	2	Operand Collector ready
+S	255	1	STL_ALU
+L	255	2	DEP_SCOREBOARD:SP_INT (r61:uid231:seq252:SP_INT,r62:uid232:seq255:SP_INT), DEP_SCOREBOARD:SP_INT (r62:uid232:seq255:SP_INT)
+C	1
+E	250	0	WB
+E	251	0	OC
+E	254	0	IS
+S	251	0	X_ALU
+L	251	2	unit=X_ALU acc=0
+S	254	0	OC
+L	254	2	Operand Collector ready
+W	251	3	0
+R	250	227	0
+C	1
+E	243	0	X_ALU
+E	243	3	LANES_32
+E	254	0	OC
+S	243	0	WB
+L	243	2	Completed / Writeback
+S	254	0	X_ALU
+L	254	2	unit=X_ALU acc=0
+W	254	19	0
+C	1
+E	243	0	WB
+R	243	228	0
+C	1
+I	256	257	0
+L	256	0	[W00 32/32] 0x3a0 add.f32 %f15, %f17, %f19
+L	256	1	pc=0x3a0 op=SP space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=r22 in=r24,r26\nsrc=pipeline_microbench.sm_70.ptx:238\nptx=add.f32 %f15, %f17, %f19
+I	257	258	0
+L	257	0	[W00 32/32] 0x3a8 st.global.f32 [%rd16], %f15
+L	257	1	pc=0x3a8 op=ST space=GLOBAL sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=- in=r22,r63\nsrc=pipeline_microbench.sm_70.ptx:239\nptx=st.global.f32 [%rd16], %f15
+E	251	0	X_ALU
+E	251	3	LANES_32
+E	252	0	X_ALU
+E	252	3	LANES_32
+E	253	0	SCH
+E	253	1	STL_ALU
+S	251	0	WB
+L	251	2	Completed / Writeback
+S	252	0	WB
+L	252	2	Completed / Writeback
+S	253	0	IS
+L	253	2	Issued to INT
+S	253	3	LANES_32
+L	253	2	active=32/32 live=32/32 mask=0xffffffff
+S	256	0	D
+S	257	0	D
+C	1
+E	251	0	WB
+E	252	0	WB
+E	256	0	D
+E	257	0	D
+S	256	0	IS
+L	256	2	Issued to SP
+S	256	3	LANES_32
+L	256	2	active=32/32 live=32/32 mask=0xffffffff
+S	257	0	SCH
+L	257	2	In ibuffer / scheduler wait
+R	251	229	0
+R	252	230	0
+C	1
+E	253	0	IS
+S	253	0	OC
+L	253	2	Operand Collector ready
+S	257	1	STL_ALU
+L	257	2	DEP_SCOREBOARD:SP_INT (r22:uid234:seq257:SP_INT,r63:uid233:seq254:SP_INT), DEP_SCOREBOARD:SP_INT (r22:uid234:seq257:SP_INT)
+C	1
+E	253	0	OC
+E	256	0	IS
+S	253	0	X_ALU
+L	253	2	unit=X_ALU acc=0
+S	256	0	OC
+L	256	2	Operand Collector ready
+W	253	250	0
+W	253	252	0
+C	1
+I	258	259	1
+L	258	0	[W01 32/32] 0x3a0 add.f32 %f15, %f17, %f19
+L	258	1	pc=0x3a0 op=SP space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=r22 in=r24,r26\nsrc=pipeline_microbench.sm_70.ptx:238\nptx=add.f32 %f15, %f17, %f19
+I	259	260	1
+L	259	0	[W01 32/32] 0x3a8 st.global.f32 [%rd16], %f15
+L	259	1	pc=0x3a8 op=ST space=GLOBAL sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=- in=r22,r63\nsrc=pipeline_microbench.sm_70.ptx:239\nptx=st.global.f32 [%rd16], %f15
+E	254	0	X_ALU
+E	254	3	LANES_32
+E	255	0	SCH
+E	255	1	STL_ALU
+E	256	0	OC
+S	254	0	WB
+L	254	2	Completed / Writeback
+S	255	0	IS
+L	255	2	Issued to INT
+S	255	3	LANES_32
+L	255	2	active=32/32 live=32/32 mask=0xffffffff
+S	256	0	X_FP
+L	256	2	unit=X_FP acc=0
+S	258	0	D
+S	259	0	D
+W	256	122	0
+W	256	231	0
+C	1
+E	254	0	WB
+E	258	0	D
+E	259	0	D
+S	258	0	IS
+L	258	2	Issued to SP
+S	258	3	LANES_32
+L	258	2	active=32/32 live=32/32 mask=0xffffffff
+S	259	0	SCH
+L	259	2	In ibuffer / scheduler wait
+R	254	231	0
+C	1
+E	255	0	IS
+S	255	0	OC
+L	255	2	Operand Collector ready
+S	259	1	STL_ALU
+L	259	2	DEP_SCOREBOARD:SP_INT (r22:uid236:seq259:SP_INT,r63:uid235:seq256:SP_INT), DEP_SCOREBOARD:SP_INT (r22:uid236:seq259:SP_INT)
+C	1
+E	255	0	OC
+E	258	0	IS
+S	255	0	X_ALU
+L	255	2	unit=X_ALU acc=0
+S	258	0	OC
+L	258	2	Operand Collector ready
+W	255	251	0
+W	255	254	0
+C	1
+E	258	0	OC
+S	258	0	X_FP
+L	258	2	unit=X_FP acc=0
+W	258	126	0
+W	258	235	0
+C	1
+E	253	0	X_ALU
+E	253	3	LANES_32
+S	253	0	WB
+L	253	2	Completed / Writeback
+C	1
+I	260	261	0
+L	260	0	[W00 32/32] 0x3b0 ret
+L	260	1	pc=0x3b0 op=RET space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=- in=-\nsrc=pipeline_microbench.sm_70.ptx:241\nptx=ret
+I	261	262	0
+L	261	0	[W00 32/32] 0xffffffffffffffff ld.param.u64 %rd5, [_Z20k_mem_str...
+L	261	1	pc=0xffffffffffffffff op=NOP space=NONE sm=0 hw_warp=0 global_warp=0\nactive=32/32 mask=0xffffffff live=32/32 out=- in=-\nsrc=pipeline_microbench.sm_70.ptx:260\nptx=ld.param.u64 %rd5, [_Z20k_mem_strided_gatherPKfPfiii_param_0]
+E	253	0	WB
+E	256	0	X_FP
+E	256	3	LANES_32
+E	257	0	SCH
+E	257	1	STL_ALU
+S	256	0	WB
+L	256	2	Completed / Writeback
+S	257	0	IS
+L	257	2	Issued to MEM
+S	257	3	LANES_32
+L	257	2	active=32/32 live=32/32 mask=0xffffffff
+S	260	0	D
+S	261	0	D
+L	261	2	Flushed: FLUSH
+R	253	232	0
+C	1
+E	256	0	WB
+E	260	0	D
+E	261	0	D
+S	260	0	IS
+L	260	2	Issued to INT
+S	260	3	LANES_32
+L	260	2	active=32/32 live=32/32 mask=0xffffffff
+R	256	233	0
+R	261	0	1
+C	1
+E	257	0	IS
+E	260	0	IS
+S	257	0	OC
+L	257	2	Operand Collector ready
+S	260	0	OC
+L	260	2	Operand Collector ready
+C	1
+E	255	0	X_ALU
+E	255	3	LANES_32
+E	257	0	OC
+E	260	0	OC
+S	255	0	WB
+L	255	2	Completed / Writeback
+S	257	0	X_MEM
+L	257	2	unit=X_MEM acc=4
+S	260	0	X_ALU
+L	260	2	unit=X_ALU acc=0
+W	257	253	0
+W	257	256	0
+C	1
+I	262	263	1
+L	262	0	[W01 32/32] 0x3b0 ret
+L	262	1	pc=0x3b0 op=RET space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=- in=-\nsrc=pipeline_microbench.sm_70.ptx:241\nptx=ret
+I	263	264	1
+L	263	0	[W01 32/32] 0xffffffffffffffff ld.param.u64 %rd5, [_Z20k_mem_str...
+L	263	1	pc=0xffffffffffffffff op=NOP space=NONE sm=0 hw_warp=1 global_warp=1\nactive=32/32 mask=0xffffffff live=32/32 out=- in=-\nsrc=pipeline_microbench.sm_70.ptx:260\nptx=ld.param.u64 %rd5, [_Z20k_mem_strided_gatherPKfPfiii_param_0]
+E	255	0	WB
+E	257	0	X_MEM
+E	257	3	LANES_32
+E	258	0	X_FP
+E	258	3	LANES_32
+E	259	0	SCH
+E	259	1	STL_ALU
+S	257	0	WB
+L	257	2	Completed / Writeback
+S	257	2	DRAM_MISS
+L	257	2	reqs=4 hit=0 miss=4 hres=0 byp=0 addrs=0xc00001060,0xc00001040,0xc00001020,0xc00001000
+S	258	0	WB
+L	258	2	Completed / Writeback
+S	259	0	IS
+L	259	2	Issued to MEM
+S	259	3	LANES_32
+L	259	2	active=32/32 live=32/32 mask=0xffffffff
+S	262	0	D
+S	263	0	D
+L	263	2	Flushed: FLUSH
+R	255	234	0
+C	1
+E	257	0	WB
+E	257	2	DRAM_MISS
+E	258	0	WB
+E	262	0	D
+E	263	0	D
+S	262	0	IS
+L	262	2	Issued to INT
+S	262	3	LANES_32
+L	262	2	active=32/32 live=32/32 mask=0xffffffff
+R	257	235	0
+R	258	236	0
+R	263	0	1
+C	1
+E	259	0	IS
+E	260	0	X_ALU
+E	260	3	LANES_32
+E	262	0	IS
+S	259	0	OC
+L	259	2	Operand Collector ready
+S	260	0	WB
+L	260	2	Completed / Writeback
+S	262	0	OC
+L	262	2	Operand Collector ready
+C	1
+E	259	0	OC
+E	260	0	WB
+E	262	0	OC
+S	259	0	X_MEM
+L	259	2	unit=X_MEM acc=4
+S	262	0	X_ALU
+L	262	2	unit=X_ALU acc=0
+W	259	255	0
+W	259	258	0
+R	260	237	0
+C	1
+E	259	0	X_MEM
+E	259	3	LANES_32
+S	259	0	WB
+L	259	2	Completed / Writeback
+S	259	2	DRAM_MISS
+L	259	2	reqs=4 hit=0 miss=4 hres=0 byp=0 addrs=0xc000010e0,0xc000010c0,0xc000010a0,0xc00001080
+C	1
+E	259	0	WB
+E	259	2	DRAM_MISS
+R	259	238	0
+C	1
+E	262	0	X_ALU
+E	262	3	LANES_32
+S	262	0	WB
+L	262	2	Completed / Writeback
+C	1
+E	262	0	WB
+R	262	239	0

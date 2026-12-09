@@ -1,0 +1,15 @@
+{
+  "workload": "tc_mem_strided_gather",
+  "order": "microbench",
+  "case_type": "mem_strided_gather",
+  "axes": "n/a",
+  "preprocess_us": 0.0,
+  "description": "Uncoalesced 32B-strided global gather causing 32 sectors/load, COAL_STALL bursts, and cold DRAM_MISS (2 warps)",
+  "num_nets": 0,
+  "num_pins": 384,
+  "grid_dim": 1,
+  "block_dim": 64,
+  "max_abs_err": 1.43051e-06,
+  "mismatches": 0,
+  "nets": []
+}

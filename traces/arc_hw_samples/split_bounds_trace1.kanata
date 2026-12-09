@@ -1,0 +1,2941 @@
+Kanata	0004
+C=	0
+C	5501
+I	242	242	0
+L	242	0	Warp state: no_instruction
+S	242	0	no_instruction
+C	2
+I	0	399	0
+L	0	0	PC=0x000 (sass_ptxline/module-L01ioR/guide.input.ptx:35) ld.param.u64 %rd31, [_Z12split_boundsPKfPKlS2_PKbS0_PfS5_S5_i_param_0]; active=32/32 mask=ffffffff block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	0	0	X
+I	243	243	0
+L	243	0	Warp state: selected
+S	243	0	selected
+E	242	0	no_instruction
+R	242	242	0
+C	1
+I	244	244	0
+L	244	0	Warp state: mio_throttle
+S	244	0	mio_throttle
+E	243	0	selected
+R	243	243	0
+C	3
+I	1	2511	0
+L	1	0	PC=0x008 (sass_ptxline/module-L01ioR/guide.input.ptx:38) ld.param.u64 %rd32, [_Z12split_boundsPKfPKlS2_PKbS0_PfS5_S5_i_param_1]; active=32/32 mask=ffffffff block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	1	0	X
+I	245	245	0
+L	245	0	Warp state: selected
+S	245	0	selected
+E	244	0	mio_throttle
+R	244	244	0
+C	1
+I	246	246	0
+L	246	0	Warp state: mio_throttle
+S	246	0	mio_throttle
+E	245	0	selected
+R	245	245	0
+C	3
+E	0	0	X
+R	0	0	0
+C	6
+I	2	4885	0
+L	2	0	PC=0x010 (sass_ptxline/module-L01ioR/guide.input.ptx:41) ld.param.u64 %rd25, [_Z12split_boundsPKfPKlS2_PKbS0_PfS5_S5_i_param_2]; active=32/32 mask=ffffffff block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	2	0	X
+I	247	247	0
+L	247	0	Warp state: selected
+S	247	0	selected
+E	246	0	mio_throttle
+R	246	246	0
+C	1
+I	248	248	0
+L	248	0	Warp state: mio_throttle
+S	248	0	mio_throttle
+E	247	0	selected
+R	247	247	0
+C	3
+E	1	0	X
+R	1	1	0
+C	10
+I	3	6733	0
+L	3	0	PC=0x018 (sass_ptxline/module-L01ioR/guide.input.ptx:44) ld.param.u64 %rd26, [_Z12split_boundsPKfPKlS2_PKbS0_PfS5_S5_i_param_3]; active=32/32 mask=ffffffff block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	3	0	X
+I	249	249	0
+L	249	0	Warp state: selected
+S	249	0	selected
+E	248	0	mio_throttle
+R	248	248	0
+C	1
+I	250	250	0
+L	250	0	Warp state: mio_throttle
+S	250	0	mio_throttle
+E	249	0	selected
+R	249	249	0
+C	11
+E	2	0	X
+R	2	2	0
+C	1
+I	4	8449	0
+L	4	0	PC=0x020 (sass_ptxline/module-L01ioR/guide.input.ptx:47) ld.param.u64 %rd27, [_Z12split_boundsPKfPKlS2_PKbS0_PfS5_S5_i_param_4]; active=32/32 mask=ffffffff block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	4	0	X
+I	251	251	0
+L	251	0	Warp state: selected
+S	251	0	selected
+E	250	0	mio_throttle
+R	250	250	0
+C	1
+I	252	252	0
+L	252	0	Warp state: mio_throttle
+S	252	0	mio_throttle
+E	251	0	selected
+R	251	251	0
+C	12
+E	3	0	X
+R	3	3	0
+C	8
+I	5	11221	0
+L	5	0	PC=0x028 (sass_ptxline/module-L01ioR/guide.input.ptx:50) ld.param.u64 %rd28, [_Z12split_boundsPKfPKlS2_PKbS0_PfS5_S5_i_param_5]; active=32/32 mask=ffffffff block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	5	0	X
+I	253	253	0
+L	253	0	Warp state: selected
+S	253	0	selected
+E	252	0	mio_throttle
+R	252	252	0
+C	1
+I	254	254	0
+L	254	0	Warp state: mio_throttle
+S	254	0	mio_throttle
+E	253	0	selected
+R	253	253	0
+C	4
+E	4	0	X
+R	4	4	0
+C	9
+I	6	13083	0
+L	6	0	PC=0x030 (sass_ptxline/module-L01ioR/guide.input.ptx:53) ld.param.u64 %rd29, [_Z12split_boundsPKfPKlS2_PKbS0_PfS5_S5_i_param_6]; active=32/32 mask=ffffffff block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	6	0	X
+I	255	255	0
+L	255	0	Warp state: selected
+S	255	0	selected
+E	254	0	mio_throttle
+R	254	254	0
+C	1
+I	256	256	0
+L	256	0	Warp state: mio_throttle
+S	256	0	mio_throttle
+E	255	0	selected
+R	255	255	0
+C	11
+E	5	0	X
+R	5	5	0
+C	1
+I	7	14785	0
+L	7	0	PC=0x038 (sass_ptxline/module-L01ioR/guide.input.ptx:56) ld.param.u64 %rd30, [_Z12split_boundsPKfPKlS2_PKbS0_PfS5_S5_i_param_7]; active=32/32 mask=ffffffff block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	7	0	X
+I	257	257	0
+L	257	0	Warp state: selected
+S	257	0	selected
+E	256	0	mio_throttle
+R	256	256	0
+C	1
+I	258	258	0
+L	258	0	Warp state: mio_throttle
+S	258	0	mio_throttle
+E	257	0	selected
+R	257	257	0
+C	12
+E	6	0	X
+R	6	6	0
+C	8
+I	8	18240	0
+L	8	0	PC=0x040 (sass_ptxline/module-L01ioR/guide.input.ptx:59) ld.param.u32 %r3, [_Z12split_boundsPKfPKlS2_PKbS0_PfS5_S5_i_param_8]; active=32/32 mask=ffffffff block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	8	0	X
+I	259	259	0
+L	259	0	Warp state: selected
+S	259	0	selected
+E	258	0	mio_throttle
+R	258	258	0
+C	1
+I	9	18380	0
+L	9	0	PC=0x048 (sass_ptxline/module-L01ioR/guide.input.ptx:68) mov.u32 %r4, %ntid.x; active=32/32 mask=ffffffff block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	9	0	X
+C	1
+I	260	260	0
+L	260	0	Warp state: math_pipe_throttle
+S	260	0	math_pipe_throttle
+E	259	0	selected
+R	259	259	0
+C	3
+E	7	0	X
+R	7	7	0
+C	14
+I	10	21251	0
+L	10	0	PC=0x050 (sass_ptxline/module-L01ioR/guide.input.ptx:71) mov.u32 %r5, %ctaid.x; active=32/32 mask=ffffffff block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	10	0	X
+I	261	261	0
+L	261	0	Warp state: selected
+S	261	0	selected
+E	260	0	math_pipe_throttle
+R	260	260	0
+C	1
+I	262	262	0
+L	262	0	Warp state: math_pipe_throttle
+S	262	0	math_pipe_throttle
+E	261	0	selected
+R	261	261	0
+C	3
+I	11	23314	0
+L	11	0	PC=0x058 (sass_ptxline/module-L01ioR/guide.input.ptx:74) mov.u32 %r6, %tid.x; active=32/32 mask=ffffffff block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	11	0	X
+I	263	263	0
+L	263	0	Warp state: selected
+S	263	0	selected
+E	262	0	math_pipe_throttle
+R	262	262	0
+C	1
+I	264	264	0
+L	264	0	Warp state: math_pipe_throttle
+S	264	0	math_pipe_throttle
+E	9	0	X
+E	263	0	selected
+R	263	263	0
+R	9	9	0
+C	1
+E	10	0	X
+R	10	10	0
+C	1
+E	8	0	X
+R	8	8	0
+C	1
+I	12	25391	0
+L	12	0	PC=0x060 (sass_ptxline/module-L01ioR/guide.input.ptx:62) cvta.to.global.u64 %rd1, %rd31; active=32/32 mask=ffffffff block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	12	0	X
+I	265	265	0
+L	265	0	Warp state: selected
+S	265	0	selected
+W	12	0	0
+E	264	0	math_pipe_throttle
+R	264	264	0
+C	1
+I	266	266	0
+L	266	0	Warp state: math_pipe_throttle
+S	266	0	math_pipe_throttle
+E	265	0	selected
+R	265	265	0
+C	1
+E	11	0	X
+R	11	11	0
+C	2
+I	13	27412	0
+L	13	0	PC=0x068 (sass_ptxline/module-L01ioR/guide.input.ptx:65) cvta.to.global.u64 %rd2, %rd32; active=32/32 mask=ffffffff block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	13	0	X
+I	267	267	0
+L	267	0	Warp state: selected
+S	267	0	selected
+W	13	1	0
+E	266	0	math_pipe_throttle
+R	266	266	0
+C	1
+I	268	268	0
+L	268	0	Warp state: math_pipe_throttle
+S	268	0	math_pipe_throttle
+E	267	0	selected
+R	267	267	0
+C	1
+E	12	0	X
+R	12	12	0
+C	2
+I	14	29461	0
+L	14	0	PC=0x070 (sass_ptxline/module-L01ioR/guide.input.ptx:77) mad.lo.s32 %r1, %r5, %r4, %r6; active=32/32 mask=ffffffff block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	14	0	X
+I	269	269	0
+L	269	0	Warp state: selected
+S	269	0	selected
+W	14	9	0
+W	14	10	0
+W	14	11	0
+E	268	0	math_pipe_throttle
+R	268	268	0
+C	1
+I	270	270	0
+L	270	0	Warp state: scoreboard_sp_int
+S	270	0	scoreboard_sp_int
+E	269	0	selected
+R	269	269	0
+C	1
+E	13	0	X
+R	13	13	0
+C	6
+I	15	32224	0
+L	15	0	PC=0x078 (sass_ptxline/module-L01ioR/guide.input.ptx:80) shr.s32 %r2, %r1, 1; active=32/32 mask=ffffffff block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	15	0	X
+I	271	271	0
+L	271	0	Warp state: selected
+S	271	0	selected
+W	15	14	0
+E	270	0	scoreboard_sp_int
+R	270	270	0
+C	1
+I	272	272	0
+L	272	0	Warp state: scoreboard_sp_int
+S	272	0	scoreboard_sp_int
+E	14	0	X
+E	271	0	selected
+R	271	271	0
+R	14	14	0
+C	7
+I	16	34600	0
+L	16	0	PC=0x080 (sass_ptxline/module-L01ioR/guide.input.ptx:83) setp.ge.s32 %p1, %r2, %r3; active=32/32 mask=ffffffff block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	16	0	X
+I	273	273	0
+L	273	0	Warp state: selected
+S	273	0	selected
+W	16	15	0
+W	16	8	0
+E	272	0	scoreboard_sp_int
+R	272	272	0
+C	1
+I	274	274	0
+L	274	0	Warp state: scoreboard_sp_int
+S	274	0	scoreboard_sp_int
+E	15	0	X
+E	273	0	selected
+R	273	273	0
+R	15	15	0
+C	4
+I	17	36974	0
+L	17	0	PC=0x088 (sass_ptxline/module-L01ioR/guide.input.ptx:86) @%p1 bra $L__BB0_13; active=0/32 mask=00000000 block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	17	0	X
+I	275	275	0
+L	275	0	Warp state: selected
+S	275	0	selected
+E	274	0	scoreboard_sp_int
+R	274	274	0
+C	1
+I	18	37477	0
+L	18	0	PC=0x090 (sass_ptxline/module-L01ioR/guide.input.ptx:90) cvta.to.global.u64 %rd33, %rd26; active=32/32 mask=ffffffff block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	18	0	X
+W	18	3	0
+E	16	0	X
+R	16	16	0
+C	1
+I	276	276	0
+L	276	0	Warp state: math_pipe_throttle
+S	276	0	math_pipe_throttle
+E	275	0	selected
+R	275	275	0
+C	3
+I	19	39477	0
+L	19	0	PC=0x098 (sass_ptxline/module-L01ioR/guide.input.ptx:93) cvt.s64.s32 %rd3, %r2; active=32/32 mask=ffffffff block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	19	0	X
+I	277	277	0
+L	277	0	Warp state: selected
+S	277	0	selected
+W	19	15	0
+E	276	0	math_pipe_throttle
+R	276	276	0
+C	1
+I	278	278	0
+L	278	0	Warp state: scoreboard_sp_int
+S	278	0	scoreboard_sp_int
+E	17	0	X
+E	277	0	selected
+R	277	277	0
+R	17	17	0
+C	1
+E	18	0	X
+R	18	18	0
+C	3
+I	279	279	0
+L	279	0	Warp state: math_pipe_throttle
+S	279	0	math_pipe_throttle
+E	278	0	scoreboard_sp_int
+R	278	278	0
+C	1
+E	19	0	X
+R	19	19	0
+C	1
+I	20	42598	0
+L	20	0	PC=0x0a0 (sass_ptxline/module-L01ioR/guide.input.ptx:96) add.s64 %rd34, %rd33, %rd3; active=32/32 mask=ffffffff block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	20	0	X
+I	280	280	0
+L	280	0	Warp state: selected
+S	280	0	selected
+W	20	19	0
+W	20	18	0
+E	279	0	math_pipe_throttle
+R	279	279	0
+C	1
+I	281	281	0
+L	281	0	Warp state: scoreboard_sp_int
+S	281	0	scoreboard_sp_int
+E	280	0	selected
+R	280	280	0
+C	7
+I	21	44596	0
+L	21	0	PC=0x0a8 (sass_ptxline/module-L01ioR/guide.input.ptx:99) ld.global.u8 %rs1, [%rd34]; active=32/32 mask=ffffffff block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	21	0	X
+I	282	282	0
+L	282	0	Warp state: selected
+S	282	0	selected
+W	21	20	0
+E	281	0	scoreboard_sp_int
+R	281	281	0
+C	1
+I	283	283	0
+L	283	0	Warp state: scoreboard_global_local
+S	283	0	scoreboard_global_local
+E	20	0	X
+E	282	0	selected
+R	282	282	0
+R	20	20	0
+C	4
+I	148	25842	0
+L	148	0	MEM_REQUEST 25842 address=0xc001d9000
+S	148	0	Memory
+W	148	21	0
+C	467
+I	22	56979	0
+L	22	0	PC=0x0b0 (sass_ptxline/module-L01ioR/guide.input.ptx:102) setp.eq.s16 %p2, %rs1, 0; active=32/32 mask=ffffffff block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	22	0	X
+I	284	284	0
+L	284	0	Warp state: selected
+S	284	0	selected
+W	22	21	0
+E	283	0	scoreboard_global_local
+R	283	283	0
+E	148	0	Memory
+R	148	148	0
+C	1
+I	285	285	0
+L	285	0	Warp state: scoreboard_sp_int
+S	285	0	scoreboard_sp_int
+E	21	0	X
+E	284	0	selected
+R	284	284	0
+R	21	21	0
+C	4
+I	23	57625	0
+L	23	0	PC=0x0b8 (sass_ptxline/module-L01ioR/guide.input.ptx:105) @%p2 bra $L__BB0_13; active=0/32 mask=00000000 block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	23	0	X
+I	286	286	0
+L	286	0	Warp state: selected
+S	286	0	selected
+E	285	0	scoreboard_sp_int
+R	285	285	0
+C	1
+I	24	57760	0
+L	24	0	PC=0x0c0 (sass_ptxline/module-L01ioR/guide.input.ptx:112) cvta.to.global.u64 %rd36, %rd25; active=32/32 mask=ffffffff block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	24	0	X
+W	24	2	0
+E	22	0	X
+R	22	22	0
+C	1
+I	25	57902	0
+L	25	0	PC=0x0c8 (sass_ptxline/module-L01ioR/guide.input.ptx:115) shl.b64 %rd37, %rd3, 3; active=32/32 mask=ffffffff block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	25	0	X
+W	25	19	0
+C	1
+I	26	58051	0
+L	26	0	PC=0x0d0 (sass_ptxline/module-L01ioR/guide.input.ptx:109) setp.eq.s32 %p3, %r2, 0; active=32/32 mask=ffffffff block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	26	0	X
+W	26	15	0
+C	1
+I	27	58208	0
+L	27	0	PC=0x0d8 (sass_ptxline/module-L01ioR/guide.input.ptx:121) mov.u64 %rd87, 0; active=32/32 mask=ffffffff block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	27	0	X
+C	1
+I	287	287	0
+L	287	0	Warp state: scoreboard_sp_int
+S	287	0	scoreboard_sp_int
+E	286	0	selected
+R	286	286	0
+C	1
+E	23	0	X
+R	23	23	0
+C	1
+I	28	58684	0
+L	28	0	PC=0x0e0 (sass_ptxline/module-L01ioR/guide.input.ptx:118) add.s64 %rd4, %rd36, %rd37; active=32/32 mask=ffffffff block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	28	0	X
+I	288	288	0
+L	288	0	Warp state: selected
+S	288	0	selected
+W	28	24	0
+W	28	25	0
+E	24	0	X
+E	287	0	scoreboard_sp_int
+R	287	287	0
+R	24	24	0
+C	1
+I	29	58863	0
+L	29	0	PC=0x0e8 (sass_ptxline/module-L01ioR/guide.input.ptx:124) @%p3 bra $L__BB0_4; active=2/32 mask=00000003 block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	29	0	X
+E	25	0	X
+R	25	25	0
+C	1
+I	289	289	0
+L	289	0	Warp state: scoreboard_sp_int
+S	289	0	scoreboard_sp_int
+E	26	0	X
+E	288	0	selected
+R	288	288	0
+R	26	26	0
+C	1
+E	27	0	X
+R	27	27	0
+C	4
+E	29	0	X
+R	29	29	0
+C	1
+I	30	60399	0
+L	30	0	PC=0x0f0 (sass_ptxline/module-L01ioR/guide.input.ptx:128) ld.global.u64 %rd87, [%rd4+-8]; active=30/32 mask=fffffffc block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	30	0	X
+I	290	290	0
+L	290	0	Warp state: selected
+S	290	0	selected
+W	30	28	0
+E	289	0	scoreboard_sp_int
+R	289	289	0
+C	1
+I	291	291	0
+L	291	0	Warp state: not_selected
+S	291	0	not_selected
+E	28	0	X
+E	290	0	selected
+R	290	290	0
+R	28	28	0
+C	2
+I	31	61160	0
+L	31	0	PC=0x0f8 (sass_ptxline/module-L01ioR/guide.input.ptx:133) ld.global.u64 %rd7, [%rd4]; active=32/32 mask=ffffffff block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	31	0	X
+I	292	292	0
+L	292	0	Warp state: selected
+S	292	0	selected
+W	31	28	0
+E	291	0	not_selected
+R	291	291	0
+C	1
+I	293	293	0
+L	293	0	Warp state: scoreboard_global_local
+S	293	0	scoreboard_global_local
+E	292	0	selected
+R	292	292	0
+C	4
+I	149	45904	0
+L	149	0	MEM_REQUEST 45904 address=0xc00197f60
+S	149	0	Memory
+W	149	30	0
+I	150	45905	0
+L	150	0	MEM_REQUEST 45905 address=0xc00197f40
+S	150	0	Memory
+W	150	30	0
+I	151	45906	0
+L	151	0	MEM_REQUEST 45906 address=0xc00197f20
+S	151	0	Memory
+W	151	30	0
+I	152	45907	0
+L	152	0	MEM_REQUEST 45907 address=0xc00197f00
+S	152	0	Memory
+W	152	30	0
+C	6
+I	153	47538	0
+L	153	0	MEM_REQUEST 47538 address=0xc00197f60
+S	153	0	Memory
+W	153	31	0
+I	154	47539	0
+L	154	0	MEM_REQUEST 47539 address=0xc00197f40
+S	154	0	Memory
+W	154	31	0
+I	155	47540	0
+L	155	0	MEM_REQUEST 47540 address=0xc00197f20
+S	155	0	Memory
+W	155	31	0
+I	156	47541	0
+L	156	0	MEM_REQUEST 47541 address=0xc00197f00
+S	156	0	Memory
+W	156	31	0
+C	477
+E	149	0	Memory
+R	149	149	0
+C	1
+E	153	0	Memory
+R	153	153	0
+C	1
+E	152	0	Memory
+R	152	152	0
+C	1
+E	156	0	Memory
+R	156	156	0
+C	1
+E	151	0	Memory
+R	151	151	0
+C	1
+E	155	0	Memory
+R	155	155	0
+C	1
+E	150	0	Memory
+R	150	150	0
+C	1
+I	32	74789	0
+L	32	0	PC=0x100 (sass_ptxline/module-L01ioR/guide.input.ptx:136) setp.eq.s64 %p4, %rd87, %rd7; active=32/32 mask=ffffffff block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	32	0	X
+I	294	294	0
+L	294	0	Warp state: selected
+S	294	0	selected
+W	32	31	0
+W	32	27	0
+W	32	30	0
+E	30	0	X
+E	293	0	scoreboard_global_local
+R	293	293	0
+R	30	30	0
+E	154	0	Memory
+R	154	154	0
+C	1
+I	295	295	0
+L	295	0	Warp state: scoreboard_sp_int
+S	295	0	scoreboard_sp_int
+E	31	0	X
+E	294	0	selected
+R	294	294	0
+R	31	31	0
+C	4
+I	33	74978	0
+L	33	0	PC=0x108 (sass_ptxline/module-L01ioR/guide.input.ptx:139) @%p4 bra $L__BB0_13; active=0/32 mask=00000000 block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	33	0	X
+I	296	296	0
+L	296	0	Warp state: selected
+S	296	0	selected
+E	295	0	scoreboard_sp_int
+R	295	295	0
+C	1
+I	34	75017	0
+L	34	0	PC=0x110 (sass_ptxline/module-L01ioR/guide.input.ptx:143) shl.b64 %rd38, %rd87, 3; active=32/32 mask=ffffffff block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	34	0	X
+W	34	27	0
+W	34	30	0
+E	32	0	X
+R	32	32	0
+C	1
+I	297	297	0
+L	297	0	Warp state: scoreboard_sp_int
+S	297	0	scoreboard_sp_int
+E	296	0	selected
+R	296	296	0
+C	4
+I	35	75228	0
+L	35	0	PC=0x118 (sass_ptxline/module-L01ioR/guide.input.ptx:146) add.s64 %rd39, %rd2, %rd38; active=32/32 mask=ffffffff block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	35	0	X
+I	298	298	0
+L	298	0	Warp state: selected
+S	298	0	selected
+W	35	13	0
+W	35	34	0
+E	33	0	X
+E	297	0	scoreboard_sp_int
+R	297	297	0
+R	33	33	0
+C	1
+I	299	299	0
+L	299	0	Warp state: scoreboard_sp_int
+S	299	0	scoreboard_sp_int
+E	34	0	X
+E	298	0	selected
+R	298	298	0
+R	34	34	0
+C	7
+I	36	75562	0
+L	36	0	PC=0x120 (sass_ptxline/module-L01ioR/guide.input.ptx:149) ld.global.u64 %rd40, [%rd39]; active=32/32 mask=ffffffff block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	36	0	X
+I	300	300	0
+L	300	0	Warp state: selected
+S	300	0	selected
+W	36	35	0
+E	299	0	scoreboard_sp_int
+R	299	299	0
+C	1
+I	37	75606	0
+L	37	0	PC=0x128 (sass_ptxline/module-L01ioR/guide.input.ptx:155) and.b32 %r7, %r1, 1; active=32/32 mask=ffffffff block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	37	0	X
+W	37	14	0
+E	35	0	X
+R	35	35	0
+C	1
+I	301	301	0
+L	301	0	Warp state: scoreboard_sp_int
+S	301	0	scoreboard_sp_int
+E	300	0	selected
+R	300	300	0
+C	1
+I	157	74691	0
+L	157	0	MEM_REQUEST 74691 address=0xc000cc180
+S	157	0	Memory
+W	157	36	0
+I	158	74692	0
+L	158	0	MEM_REQUEST 74692 address=0xc000cc160
+S	158	0	Memory
+W	158	36	0
+I	159	74693	0
+L	159	0	MEM_REQUEST 74693 address=0xc000cc140
+S	159	0	Memory
+W	159	36	0
+C	1
+I	160	74787	0
+L	160	0	MEM_REQUEST 74787 address=0xc000cc100
+S	160	0	Memory
+W	160	36	0
+I	161	74788	0
+L	161	0	MEM_REQUEST 74788 address=0xc000cc0e0
+S	161	0	Memory
+W	161	36	0
+I	162	74789	0
+L	162	0	MEM_REQUEST 74789 address=0xc000cc0a0
+S	162	0	Memory
+W	162	36	0
+C	1
+I	163	74881	0
+L	163	0	MEM_REQUEST 74881 address=0xc000cc080
+S	163	0	Memory
+W	163	36	0
+I	164	74882	0
+L	164	0	MEM_REQUEST 74882 address=0xc000cc060
+S	164	0	Memory
+W	164	36	0
+I	165	74883	0
+L	165	0	MEM_REQUEST 74883 address=0xc000cc040
+S	165	0	Memory
+W	165	36	0
+C	1
+I	38	75858	0
+L	38	0	PC=0x130 (sass_ptxline/module-L01ioR/guide.input.ptx:158) cvt.u64.u32 %rd8, %r7; active=32/32 mask=ffffffff block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	38	0	X
+I	302	302	0
+L	302	0	Warp state: selected
+S	302	0	selected
+W	38	37	0
+I	166	74992	0
+L	166	0	MEM_REQUEST 74992 address=0xc000cc000
+S	166	0	Memory
+W	166	36	0
+E	301	0	scoreboard_sp_int
+R	301	301	0
+C	1
+I	303	303	0
+L	303	0	Warp state: scoreboard_global_local
+S	303	0	scoreboard_global_local
+E	37	0	X
+E	302	0	selected
+R	302	302	0
+R	37	37	0
+C	5
+E	38	0	X
+R	38	38	0
+C	481
+E	157	0	Memory
+R	157	157	0
+C	2
+E	159	0	Memory
+R	159	159	0
+C	11
+E	158	0	Memory
+R	158	158	0
+C	11
+E	160	0	Memory
+R	160	160	0
+C	4
+E	162	0	Memory
+R	162	162	0
+C	31
+E	161	0	Memory
+R	161	161	0
+C	1
+E	163	0	Memory
+R	163	163	0
+C	5
+E	165	0	Memory
+R	165	165	0
+C	11
+E	164	0	Memory
+R	164	164	0
+C	8
+I	39	93006	0
+L	39	0	PC=0x138 (sass_ptxline/module-L01ioR/guide.input.ptx:152) shl.b64 %rd41, %rd40, 1; active=32/32 mask=ffffffff block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	39	0	X
+I	304	304	0
+L	304	0	Warp state: selected
+S	304	0	selected
+W	39	36	0
+E	303	0	scoreboard_global_local
+R	303	303	0
+E	166	0	Memory
+R	166	166	0
+C	1
+I	305	305	0
+L	305	0	Warp state: scoreboard_sp_int
+S	305	0	scoreboard_sp_int
+E	36	0	X
+E	304	0	selected
+R	304	304	0
+R	36	36	0
+C	4
+I	40	93257	0
+L	40	0	PC=0x140 (sass_ptxline/module-L01ioR/guide.input.ptx:161) or.b64 %rd42, %rd41, %rd8; active=32/32 mask=ffffffff block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	40	0	X
+I	306	306	0
+L	306	0	Warp state: selected
+S	306	0	selected
+W	40	38	0
+W	40	39	0
+E	305	0	scoreboard_sp_int
+R	305	305	0
+C	1
+I	307	307	0
+L	307	0	Warp state: scoreboard_sp_int
+S	307	0	scoreboard_sp_int
+E	39	0	X
+E	306	0	selected
+R	306	306	0
+R	39	39	0
+C	4
+I	41	93565	0
+L	41	0	PC=0x148 (sass_ptxline/module-L01ioR/guide.input.ptx:164) shl.b64 %rd43, %rd42, 2; active=32/32 mask=ffffffff block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	41	0	X
+I	308	308	0
+L	308	0	Warp state: selected
+S	308	0	selected
+W	41	40	0
+E	307	0	scoreboard_sp_int
+R	307	307	0
+C	1
+I	309	309	0
+L	309	0	Warp state: scoreboard_sp_int
+S	309	0	scoreboard_sp_int
+E	40	0	X
+E	308	0	selected
+R	308	308	0
+R	40	40	0
+C	4
+I	42	93860	0
+L	42	0	PC=0x150 (sass_ptxline/module-L01ioR/guide.input.ptx:167) add.s64 %rd44, %rd1, %rd43; active=32/32 mask=ffffffff block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	42	0	X
+I	310	310	0
+L	310	0	Warp state: selected
+S	310	0	selected
+W	42	12	0
+W	42	41	0
+E	309	0	scoreboard_sp_int
+R	309	309	0
+C	1
+I	311	311	0
+L	311	0	Warp state: scoreboard_sp_int
+S	311	0	scoreboard_sp_int
+E	41	0	X
+E	310	0	selected
+R	310	310	0
+R	41	41	0
+C	7
+I	43	94397	0
+L	43	0	PC=0x158 (sass_ptxline/module-L01ioR/guide.input.ptx:170) ld.global.f32 %f42, [%rd44]; active=32/32 mask=ffffffff block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	43	0	X
+I	312	312	0
+L	312	0	Warp state: selected
+S	312	0	selected
+W	43	42	0
+E	311	0	scoreboard_sp_int
+R	311	311	0
+C	1
+I	44	94466	0
+L	44	0	PC=0x160 (sass_ptxline/module-L01ioR/guide.input.ptx:173) add.s64 %rd91, %rd87, 1; active=32/32 mask=ffffffff block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	44	0	X
+W	44	27	0
+W	44	30	0
+E	42	0	X
+R	42	42	0
+C	1
+I	313	313	0
+L	313	0	Warp state: scoreboard_sp_int
+S	313	0	scoreboard_sp_int
+E	312	0	selected
+R	312	312	0
+C	1
+I	167	112667	0
+L	167	0	MEM_REQUEST 112667 address=0xc00000180
+S	167	0	Memory
+W	167	43	0
+I	168	112668	0
+L	168	0	MEM_REQUEST 112668 address=0xc00000160
+S	168	0	Memory
+W	168	43	0
+I	169	112669	0
+L	169	0	MEM_REQUEST 112669 address=0xc00000140
+S	169	0	Memory
+W	169	43	0
+C	1
+I	170	112788	0
+L	170	0	MEM_REQUEST 112788 address=0xc00000100
+S	170	0	Memory
+W	170	43	0
+I	171	112789	0
+L	171	0	MEM_REQUEST 112789 address=0xc000000e0
+S	171	0	Memory
+W	171	43	0
+I	172	112790	0
+L	172	0	MEM_REQUEST 112790 address=0xc000000a0
+S	172	0	Memory
+W	172	43	0
+C	1
+I	173	112911	0
+L	173	0	MEM_REQUEST 112911 address=0xc00000080
+S	173	0	Memory
+W	173	43	0
+I	174	112912	0
+L	174	0	MEM_REQUEST 112912 address=0xc00000060
+S	174	0	Memory
+W	174	43	0
+I	175	112913	0
+L	175	0	MEM_REQUEST 112913 address=0xc00000040
+S	175	0	Memory
+W	175	43	0
+C	1
+I	176	113023	0
+L	176	0	MEM_REQUEST 113023 address=0xc00000000
+S	176	0	Memory
+W	176	43	0
+C	3
+I	45	94983	0
+L	45	0	PC=0x168 (sass_ptxline/module-L01ioR/guide.input.ptx:176) setp.ge.s64 %p5, %rd91, %rd7; active=32/32 mask=ffffffff block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	45	0	X
+I	314	314	0
+L	314	0	Warp state: selected
+S	314	0	selected
+W	45	31	0
+W	45	44	0
+E	313	0	scoreboard_sp_int
+R	313	313	0
+C	1
+I	315	315	0
+L	315	0	Warp state: scoreboard_global_local
+S	315	0	scoreboard_global_local
+E	44	0	X
+E	314	0	selected
+R	314	314	0
+R	44	44	0
+C	5
+E	45	0	X
+R	45	45	0
+C	293
+E	167	0	Memory
+R	167	167	0
+C	41
+E	169	0	Memory
+R	169	169	0
+C	2
+E	168	0	Memory
+R	168	168	0
+C	2
+E	170	0	Memory
+R	170	170	0
+C	2
+E	172	0	Memory
+R	172	172	0
+C	2
+E	171	0	Memory
+R	171	171	0
+C	2
+E	173	0	Memory
+R	173	173	0
+C	2
+E	175	0	Memory
+R	175	175	0
+C	2
+E	174	0	Memory
+R	174	174	0
+C	3
+I	46	132639	0
+L	46	0	PC=0x170 (sass_ptxline/module-L01ioR/guide.input.ptx:179) mov.f32 %f43, %f42; active=32/32 mask=ffffffff block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	46	0	X
+I	316	316	0
+L	316	0	Warp state: selected
+S	316	0	selected
+W	46	43	0
+E	315	0	scoreboard_global_local
+R	315	315	0
+E	176	0	Memory
+R	176	176	0
+C	1
+I	47	132766	0
+L	47	0	PC=0x178 (sass_ptxline/module-L01ioR/guide.input.ptx:182) @%p5 bra $L__BB0_12; active=0/32 mask=00000000 block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	47	0	X
+E	43	0	X
+R	43	43	0
+C	1
+I	48	132894	0
+L	48	0	PC=0x180 (sass_ptxline/module-L01ioR/guide.input.ptx:186) not.b64 %rd45, %rd87; active=32/32 mask=ffffffff block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	48	0	X
+W	48	27	0
+W	48	30	0
+C	1
+I	317	317	0
+L	317	0	Warp state: scoreboard_sp_int
+S	317	0	scoreboard_sp_int
+E	316	0	selected
+R	316	316	0
+C	2
+I	49	133285	0
+L	49	0	PC=0x188 (sass_ptxline/module-L01ioR/guide.input.ptx:198) mov.f32 %f43, %f42; active=32/32 mask=ffffffff block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	49	0	X
+I	318	318	0
+L	318	0	Warp state: selected
+S	318	0	selected
+W	49	43	0
+E	317	0	scoreboard_sp_int
+R	317	317	0
+C	1
+I	319	319	0
+L	319	0	Warp state: scoreboard_sp_int
+S	319	0	scoreboard_sp_int
+E	46	0	X
+E	318	0	selected
+R	318	318	0
+R	46	46	0
+C	1
+I	50	133553	0
+L	50	0	PC=0x190 (sass_ptxline/module-L01ioR/guide.input.ptx:189) add.s64 %rd46, %rd7, %rd45; active=32/32 mask=ffffffff block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	50	0	X
+I	320	320	0
+L	320	0	Warp state: selected
+S	320	0	selected
+W	50	31	0
+W	50	48	0
+E	47	0	X
+E	319	0	scoreboard_sp_int
+R	319	319	0
+R	47	47	0
+C	1
+I	321	321	0
+L	321	0	Warp state: scoreboard_sp_int
+S	321	0	scoreboard_sp_int
+E	48	0	X
+E	320	0	selected
+R	320	320	0
+R	48	48	0
+C	3
+E	49	0	X
+R	49	49	0
+C	4
+I	51	134551	0
+L	51	0	PC=0x198 (sass_ptxline/module-L01ioR/guide.input.ptx:192) and.b64 %rd10, %rd46, 3; active=32/32 mask=ffffffff block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	51	0	X
+I	322	322	0
+L	322	0	Warp state: selected
+S	322	0	selected
+W	51	50	0
+E	321	0	scoreboard_sp_int
+R	321	321	0
+C	1
+I	323	323	0
+L	323	0	Warp state: scoreboard_sp_int
+S	323	0	scoreboard_sp_int
+E	50	0	X
+E	322	0	selected
+R	322	322	0
+R	50	50	0
+C	4
+I	52	135237	0
+L	52	0	PC=0x1a0 (sass_ptxline/module-L01ioR/guide.input.ptx:195) setp.eq.s64 %p6, %rd10, 0; active=32/32 mask=ffffffff block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	52	0	X
+I	324	324	0
+L	324	0	Warp state: selected
+S	324	0	selected
+W	52	51	0
+E	323	0	scoreboard_sp_int
+R	323	323	0
+C	1
+I	325	325	0
+L	325	0	Warp state: scoreboard_sp_int
+S	325	0	scoreboard_sp_int
+E	51	0	X
+E	324	0	selected
+R	324	324	0
+R	51	51	0
+C	4
+I	53	135906	0
+L	53	0	PC=0x1a8 (sass_ptxline/module-L01ioR/guide.input.ptx:201) @%p6 bra $L__BB0_9; active=8/32 mask=00c0c30c block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	53	0	X
+I	326	326	0
+L	326	0	Warp state: selected
+S	326	0	selected
+E	325	0	scoreboard_sp_int
+R	325	325	0
+C	1
+I	54	136051	0
+L	54	0	PC=0x1b0 (sass_ptxline/module-L01ioR/guide.input.ptx:205) shl.b64 %rd47, %rd91, 3; active=24/32 mask=ff3f3cf3 block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	54	0	X
+W	54	44	0
+E	52	0	X
+R	52	52	0
+C	1
+I	55	136190	0
+L	55	0	PC=0x1b8 (sass_ptxline/module-L01ioR/guide.input.ptx:211) neg.s64 %rd88, %rd10; active=24/32 mask=ff3f3cf3 block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	55	0	X
+W	55	51	0
+C	1
+I	56	136327	0
+L	56	0	PC=0x1c0 (sass_ptxline/module-L01ioR/guide.input.ptx:214) mov.f32 %f43, %f42; active=24/32 mask=ff3f3cf3 block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	56	0	X
+W	56	43	0
+C	1
+I	327	327	0
+L	327	0	Warp state: scoreboard_sp_int
+S	327	0	scoreboard_sp_int
+E	326	0	selected
+R	326	326	0
+C	2
+I	57	136736	0
+L	57	0	PC=0x1c8 (sass_ptxline/module-L01ioR/guide.input.ptx:208) add.s64 %rd89, %rd2, %rd47; active=24/32 mask=ff3f3cf3 block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	57	0	X
+I	328	328	0
+L	328	0	Warp state: selected
+S	328	0	selected
+W	57	13	0
+W	57	54	0
+E	53	0	X
+E	327	0	scoreboard_sp_int
+R	327	327	0
+R	53	53	0
+C	1
+I	329	329	0
+L	329	0	Warp state: scoreboard_sp_int
+S	329	0	scoreboard_sp_int
+E	54	0	X
+E	328	0	selected
+R	328	328	0
+R	54	54	0
+C	1
+E	55	0	X
+R	55	55	0
+C	1
+E	56	0	X
+R	56	56	0
+C	5
+I	58	137799	0
+L	58	0	PC=0x1d0 (sass_ptxline/module-L01ioR/guide.input.ptx:220) ld.global.u64 %rd48, [%rd89]; active=24/32 mask=ff3f3cf3 block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	58	0	X
+I	330	330	0
+L	330	0	Warp state: selected
+S	330	0	selected
+W	58	57	0
+E	329	0	scoreboard_sp_int
+R	329	329	0
+C	1
+I	331	331	0
+L	331	0	Warp state: scoreboard_global_local
+S	331	0	scoreboard_global_local
+E	57	0	X
+E	330	0	selected
+R	330	330	0
+R	57	57	0
+C	2
+I	177	180599	0
+L	177	0	MEM_REQUEST 180599 address=0xc000cc180
+S	177	0	Memory
+W	177	58	0
+I	178	180600	0
+L	178	0	MEM_REQUEST 180600 address=0xc000cc160
+S	178	0	Memory
+W	178	58	0
+I	179	180601	0
+L	179	0	MEM_REQUEST 180601 address=0xc000cc140
+S	179	0	Memory
+W	179	58	0
+C	1
+I	180	180803	0
+L	180	0	MEM_REQUEST 180803 address=0xc000cc100
+S	180	0	Memory
+W	180	58	0
+I	181	180804	0
+L	181	0	MEM_REQUEST 180804 address=0xc000cc0e0
+S	181	0	Memory
+W	181	58	0
+I	182	180805	0
+L	182	0	MEM_REQUEST 180805 address=0xc000cc0a0
+S	182	0	Memory
+W	182	58	0
+C	1
+I	183	180995	0
+L	183	0	MEM_REQUEST 180995 address=0xc000cc080
+S	183	0	Memory
+W	183	58	0
+I	184	180996	0
+L	184	0	MEM_REQUEST 180996 address=0xc000cc040
+S	184	0	Memory
+W	184	58	0
+C	1
+I	185	181194	0
+L	185	0	MEM_REQUEST 181194 address=0xc000cc000
+S	185	0	Memory
+W	185	58	0
+C	37
+E	177	0	Memory
+R	177	177	0
+E	178	0	Memory
+R	178	178	0
+E	179	0	Memory
+R	179	179	0
+C	1
+E	180	0	Memory
+R	180	180	0
+E	181	0	Memory
+R	181	181	0
+E	182	0	Memory
+R	182	182	0
+C	1
+I	59	144122	0
+L	59	0	PC=0x1d8 (sass_ptxline/module-L01ioR/guide.input.ptx:223) shl.b64 %rd49, %rd48, 1; active=24/32 mask=ff3f3cf3 block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	59	0	X
+I	332	332	0
+L	332	0	Warp state: selected
+S	332	0	selected
+W	59	58	0
+E	331	0	scoreboard_global_local
+R	331	331	0
+E	183	0	Memory
+R	183	183	0
+E	184	0	Memory
+R	184	184	0
+C	1
+I	333	333	0
+L	333	0	Warp state: scoreboard_sp_int
+S	333	0	scoreboard_sp_int
+E	58	0	X
+E	332	0	selected
+R	332	332	0
+R	58	58	0
+E	185	0	Memory
+R	185	185	0
+C	4
+I	60	144882	0
+L	60	0	PC=0x1e0 (sass_ptxline/module-L01ioR/guide.input.ptx:226) or.b64 %rd50, %rd49, %rd8; active=24/32 mask=ff3f3cf3 block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	60	0	X
+I	334	334	0
+L	334	0	Warp state: selected
+S	334	0	selected
+W	60	38	0
+W	60	59	0
+E	333	0	scoreboard_sp_int
+R	333	333	0
+C	1
+I	335	335	0
+L	335	0	Warp state: scoreboard_sp_int
+S	335	0	scoreboard_sp_int
+E	59	0	X
+E	334	0	selected
+R	334	334	0
+R	59	59	0
+C	4
+I	61	145638	0
+L	61	0	PC=0x1e8 (sass_ptxline/module-L01ioR/guide.input.ptx:229) shl.b64 %rd51, %rd50, 2; active=24/32 mask=ff3f3cf3 block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	61	0	X
+I	336	336	0
+L	336	0	Warp state: selected
+S	336	0	selected
+W	61	60	0
+E	335	0	scoreboard_sp_int
+R	335	335	0
+C	1
+I	337	337	0
+L	337	0	Warp state: scoreboard_sp_int
+S	337	0	scoreboard_sp_int
+E	60	0	X
+E	336	0	selected
+R	336	336	0
+R	60	60	0
+C	4
+I	62	146311	0
+L	62	0	PC=0x1f0 (sass_ptxline/module-L01ioR/guide.input.ptx:232) add.s64 %rd52, %rd1, %rd51; active=24/32 mask=ff3f3cf3 block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	62	0	X
+I	338	338	0
+L	338	0	Warp state: selected
+S	338	0	selected
+W	62	12	0
+W	62	61	0
+E	337	0	scoreboard_sp_int
+R	337	337	0
+C	1
+I	339	339	0
+L	339	0	Warp state: scoreboard_sp_int
+S	339	0	scoreboard_sp_int
+E	61	0	X
+E	338	0	selected
+R	338	338	0
+R	61	61	0
+C	7
+I	63	147445	0
+L	63	0	PC=0x1f8 (sass_ptxline/module-L01ioR/guide.input.ptx:235) ld.global.f32 %f17, [%rd52]; active=24/32 mask=ff3f3cf3 block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	63	0	X
+I	340	340	0
+L	340	0	Warp state: selected
+S	340	0	selected
+W	63	62	0
+E	339	0	scoreboard_sp_int
+R	339	339	0
+C	1
+I	64	147582	0
+L	64	0	PC=0x200 (sass_ptxline/module-L01ioR/guide.input.ptx:250) add.s64 %rd88, %rd88, 1; active=24/32 mask=ff3f3cf3 block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	64	0	X
+W	64	55	0
+E	62	0	X
+R	62	62	0
+C	1
+I	65	147730	0
+L	65	0	PC=0x208 (sass_ptxline/module-L01ioR/guide.input.ptx:244) add.s64 %rd91, %rd91, 1; active=24/32 mask=ff3f3cf3 block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	65	0	X
+W	65	44	0
+C	1
+I	66	147868	0
+L	66	0	PC=0x210 (sass_ptxline/module-L01ioR/guide.input.ptx:247) add.s64 %rd89, %rd89, 8; active=24/32 mask=ff3f3cf3 block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	66	0	X
+W	66	57	0
+I	186	193559	0
+L	186	0	MEM_REQUEST 193559 address=0xc00000180
+S	186	0	Memory
+W	186	63	0
+I	187	193560	0
+L	187	0	MEM_REQUEST 193560 address=0xc00000160
+S	187	0	Memory
+W	187	63	0
+I	188	193561	0
+L	188	0	MEM_REQUEST 193561 address=0xc00000140
+S	188	0	Memory
+W	188	63	0
+C	1
+I	341	341	0
+L	341	0	Warp state: scoreboard_sp_int
+S	341	0	scoreboard_sp_int
+I	189	193736	0
+L	189	0	MEM_REQUEST 193736 address=0xc00000100
+S	189	0	Memory
+W	189	63	0
+I	190	193737	0
+L	190	0	MEM_REQUEST 193737 address=0xc000000e0
+S	190	0	Memory
+W	190	63	0
+I	191	193738	0
+L	191	0	MEM_REQUEST 193738 address=0xc000000a0
+S	191	0	Memory
+W	191	63	0
+E	340	0	selected
+R	340	340	0
+C	1
+I	192	193924	0
+L	192	0	MEM_REQUEST 193924 address=0xc00000080
+S	192	0	Memory
+W	192	63	0
+I	193	193925	0
+L	193	0	MEM_REQUEST 193925 address=0xc00000040
+S	193	0	Memory
+W	193	63	0
+C	1
+I	194	194104	0
+L	194	0	MEM_REQUEST 194104 address=0xc00000000
+S	194	0	Memory
+W	194	63	0
+C	3
+I	67	148741	0
+L	67	0	PC=0x218 (sass_ptxline/module-L01ioR/guide.input.ptx:253) setp.ne.s64 %p7, %rd88, 0; active=24/32 mask=ff3f3cf3 block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	67	0	X
+I	342	342	0
+L	342	0	Warp state: selected
+S	342	0	selected
+W	67	64	0
+E	341	0	scoreboard_sp_int
+R	341	341	0
+C	1
+I	343	343	0
+L	343	0	Warp state: scoreboard_global_local
+S	343	0	scoreboard_global_local
+E	64	0	X
+E	342	0	selected
+R	342	342	0
+R	64	64	0
+C	1
+E	65	0	X
+R	65	65	0
+C	1
+E	66	0	X
+R	66	66	0
+C	3
+E	67	0	X
+R	67	67	0
+C	28
+E	186	0	Memory
+R	186	186	0
+E	187	0	Memory
+R	187	187	0
+E	188	0	Memory
+R	188	188	0
+C	1
+E	189	0	Memory
+R	189	189	0
+E	190	0	Memory
+R	190	190	0
+E	191	0	Memory
+R	191	191	0
+C	1
+I	68	154141	0
+L	68	0	PC=0x220 (sass_ptxline/module-L01ioR/guide.input.ptx:238) min.f32 %f42, %f17, %f42; active=24/32 mask=ff3f3cf3 block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	68	0	X
+I	344	344	0
+L	344	0	Warp state: selected
+S	344	0	selected
+W	68	63	0
+W	68	43	0
+E	343	0	scoreboard_global_local
+R	343	343	0
+E	192	0	Memory
+R	192	192	0
+E	193	0	Memory
+R	193	193	0
+C	1
+I	69	154289	0
+L	69	0	PC=0x228 (sass_ptxline/module-L01ioR/guide.input.ptx:241) max.f32 %f43, %f17, %f43; active=24/32 mask=ff3f3cf3 block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	69	0	X
+W	69	63	0
+W	69	56	0
+E	63	0	X
+R	63	63	0
+E	194	0	Memory
+R	194	194	0
+C	1
+I	70	154429	0
+L	70	0	PC=0x230 (sass_ptxline/module-L01ioR/guide.input.ptx:256) @%p7 bra $L__BB0_8; active=14/32 mask=cf0c30c3 block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	70	0	X
+C	1
+I	345	345	0
+L	345	0	Warp state: no_instruction
+S	345	0	no_instruction
+E	344	0	selected
+R	344	344	0
+C	1
+I	71	154734	0
+L	71	0	PC=0x1d0 (sass_ptxline/module-L01ioR/guide.input.ptx:220) ld.global.u64 %rd48, [%rd89]; active=14/32 mask=cf0c30c3 block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	71	0	X
+I	346	346	0
+L	346	0	Warp state: selected
+S	346	0	selected
+W	71	66	0
+E	345	0	no_instruction
+R	345	345	0
+C	1
+I	347	347	0
+L	347	0	Warp state: scoreboard_global_local
+S	347	0	scoreboard_global_local
+E	346	0	selected
+R	346	346	0
+C	3
+E	70	0	X
+R	70	70	0
+C	1
+I	195	203382	0
+L	195	0	MEM_REQUEST 203382 address=0xc000cc180
+S	195	0	Memory
+W	195	71	0
+I	196	203383	0
+L	196	0	MEM_REQUEST 203383 address=0xc000cc160
+S	196	0	Memory
+W	196	71	0
+I	197	203384	0
+L	197	0	MEM_REQUEST 203384 address=0xc000cc140
+S	197	0	Memory
+W	197	71	0
+E	68	0	X
+R	68	68	0
+C	1
+I	198	203545	0
+L	198	0	MEM_REQUEST 203545 address=0xc000cc100
+S	198	0	Memory
+W	198	71	0
+I	199	203546	0
+L	199	0	MEM_REQUEST 203546 address=0xc000cc0a0
+S	199	0	Memory
+W	199	71	0
+I	200	203547	0
+L	200	0	MEM_REQUEST 203547 address=0xc000cc060
+S	200	0	Memory
+W	200	71	0
+E	69	0	X
+R	69	69	0
+C	1
+I	201	203780	0
+L	201	0	MEM_REQUEST 203780 address=0xc000cc000
+S	201	0	Memory
+W	201	71	0
+C	38
+E	195	0	Memory
+R	195	195	0
+E	196	0	Memory
+R	196	196	0
+E	197	0	Memory
+R	197	197	0
+C	1
+I	72	161776	0
+L	72	0	PC=0x1d8 (sass_ptxline/module-L01ioR/guide.input.ptx:223) shl.b64 %rd49, %rd48, 1; active=14/32 mask=cf0c30c3 block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	72	0	X
+I	348	348	0
+L	348	0	Warp state: selected
+S	348	0	selected
+W	72	71	0
+E	347	0	scoreboard_global_local
+R	347	347	0
+E	198	0	Memory
+R	198	198	0
+E	199	0	Memory
+R	199	199	0
+E	200	0	Memory
+R	200	200	0
+C	1
+I	349	349	0
+L	349	0	Warp state: scoreboard_sp_int
+S	349	0	scoreboard_sp_int
+E	71	0	X
+E	348	0	selected
+R	348	348	0
+R	71	71	0
+E	201	0	Memory
+R	201	201	0
+C	4
+I	73	162523	0
+L	73	0	PC=0x1e0 (sass_ptxline/module-L01ioR/guide.input.ptx:226) or.b64 %rd50, %rd49, %rd8; active=14/32 mask=cf0c30c3 block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	73	0	X
+I	350	350	0
+L	350	0	Warp state: selected
+S	350	0	selected
+W	73	38	0
+W	73	72	0
+E	349	0	scoreboard_sp_int
+R	349	349	0
+C	1
+I	351	351	0
+L	351	0	Warp state: scoreboard_sp_int
+S	351	0	scoreboard_sp_int
+E	72	0	X
+E	350	0	selected
+R	350	350	0
+R	72	72	0
+C	4
+I	74	163231	0
+L	74	0	PC=0x1e8 (sass_ptxline/module-L01ioR/guide.input.ptx:229) shl.b64 %rd51, %rd50, 2; active=14/32 mask=cf0c30c3 block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	74	0	X
+I	352	352	0
+L	352	0	Warp state: selected
+S	352	0	selected
+W	74	73	0
+E	351	0	scoreboard_sp_int
+R	351	351	0
+C	1
+I	353	353	0
+L	353	0	Warp state: scoreboard_sp_int
+S	353	0	scoreboard_sp_int
+E	73	0	X
+E	352	0	selected
+R	352	352	0
+R	73	73	0
+C	4
+I	75	163966	0
+L	75	0	PC=0x1f0 (sass_ptxline/module-L01ioR/guide.input.ptx:232) add.s64 %rd52, %rd1, %rd51; active=14/32 mask=cf0c30c3 block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	75	0	X
+I	354	354	0
+L	354	0	Warp state: selected
+S	354	0	selected
+W	75	12	0
+W	75	74	0
+E	353	0	scoreboard_sp_int
+R	353	353	0
+C	1
+I	355	355	0
+L	355	0	Warp state: scoreboard_sp_int
+S	355	0	scoreboard_sp_int
+E	74	0	X
+E	354	0	selected
+R	354	354	0
+R	74	74	0
+C	7
+I	76	165158	0
+L	76	0	PC=0x1f8 (sass_ptxline/module-L01ioR/guide.input.ptx:235) ld.global.f32 %f17, [%rd52]; active=14/32 mask=cf0c30c3 block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	76	0	X
+I	356	356	0
+L	356	0	Warp state: selected
+S	356	0	selected
+W	76	75	0
+E	355	0	scoreboard_sp_int
+R	355	355	0
+C	1
+I	77	165306	0
+L	77	0	PC=0x200 (sass_ptxline/module-L01ioR/guide.input.ptx:250) add.s64 %rd88, %rd88, 1; active=14/32 mask=cf0c30c3 block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	77	0	X
+W	77	64	0
+E	75	0	X
+R	75	75	0
+C	1
+I	78	165458	0
+L	78	0	PC=0x208 (sass_ptxline/module-L01ioR/guide.input.ptx:244) add.s64 %rd91, %rd91, 1; active=14/32 mask=cf0c30c3 block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	78	0	X
+W	78	65	0
+C	1
+I	357	357	0
+L	357	0	Warp state: not_selected
+S	357	0	not_selected
+E	356	0	selected
+R	356	356	0
+C	1
+I	79	165751	0
+L	79	0	PC=0x210 (sass_ptxline/module-L01ioR/guide.input.ptx:247) add.s64 %rd89, %rd89, 8; active=14/32 mask=cf0c30c3 block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	79	0	X
+I	358	358	0
+L	358	0	Warp state: selected
+S	358	0	selected
+W	79	66	0
+I	202	217045	0
+L	202	0	MEM_REQUEST 217045 address=0xc00000180
+S	202	0	Memory
+W	202	76	0
+I	203	217046	0
+L	203	0	MEM_REQUEST 217046 address=0xc00000160
+S	203	0	Memory
+W	203	76	0
+I	204	217047	0
+L	204	0	MEM_REQUEST 217047 address=0xc00000140
+S	204	0	Memory
+W	204	76	0
+E	357	0	not_selected
+R	357	357	0
+C	1
+I	359	359	0
+L	359	0	Warp state: scoreboard_sp_int
+S	359	0	scoreboard_sp_int
+I	205	217217	0
+L	205	0	MEM_REQUEST 217217 address=0xc00000100
+S	205	0	Memory
+W	205	76	0
+I	206	217218	0
+L	206	0	MEM_REQUEST 217218 address=0xc000000a0
+S	206	0	Memory
+W	206	76	0
+I	207	217219	0
+L	207	0	MEM_REQUEST 217219 address=0xc00000060
+S	207	0	Memory
+W	207	76	0
+E	358	0	selected
+R	358	358	0
+C	1
+I	208	217404	0
+L	208	0	MEM_REQUEST 217404 address=0xc00000000
+S	208	0	Memory
+W	208	76	0
+C	3
+I	80	166509	0
+L	80	0	PC=0x218 (sass_ptxline/module-L01ioR/guide.input.ptx:253) setp.ne.s64 %p7, %rd88, 0; active=14/32 mask=cf0c30c3 block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	80	0	X
+I	360	360	0
+L	360	0	Warp state: selected
+S	360	0	selected
+W	80	77	0
+E	359	0	scoreboard_sp_int
+R	359	359	0
+C	1
+I	361	361	0
+L	361	0	Warp state: scoreboard_global_local
+S	361	0	scoreboard_global_local
+E	77	0	X
+E	360	0	selected
+R	360	360	0
+R	77	77	0
+C	1
+E	78	0	X
+R	78	78	0
+C	2
+E	79	0	X
+R	79	79	0
+C	2
+E	80	0	X
+R	80	80	0
+C	29
+E	202	0	Memory
+R	202	202	0
+E	203	0	Memory
+R	203	203	0
+E	204	0	Memory
+R	204	204	0
+C	1
+I	81	172263	0
+L	81	0	PC=0x220 (sass_ptxline/module-L01ioR/guide.input.ptx:238) min.f32 %f42, %f17, %f42; active=14/32 mask=cf0c30c3 block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	81	0	X
+I	362	362	0
+L	362	0	Warp state: selected
+S	362	0	selected
+W	81	76	0
+W	81	68	0
+E	361	0	scoreboard_global_local
+R	361	361	0
+E	205	0	Memory
+R	205	205	0
+E	206	0	Memory
+R	206	206	0
+E	207	0	Memory
+R	207	207	0
+C	1
+I	82	172424	0
+L	82	0	PC=0x228 (sass_ptxline/module-L01ioR/guide.input.ptx:241) max.f32 %f43, %f17, %f43; active=14/32 mask=cf0c30c3 block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	82	0	X
+W	82	76	0
+W	82	69	0
+E	76	0	X
+R	76	76	0
+E	208	0	Memory
+R	208	208	0
+C	1
+I	83	172573	0
+L	83	0	PC=0x230 (sass_ptxline/module-L01ioR/guide.input.ptx:256) @%p7 bra $L__BB0_8; active=0/32 mask=00000000 block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	83	0	X
+C	1
+I	363	363	0
+L	363	0	Warp state: not_selected
+S	363	0	not_selected
+E	362	0	selected
+R	362	362	0
+C	1
+I	84	172853	0
+L	84	0	PC=0x238 (sass_ptxline/module-L01ioR/guide.input.ptx:261) add.s64 %rd53, %rd7, -2; active=32/32 mask=ffffffff block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	84	0	X
+I	364	364	0
+L	364	0	Warp state: selected
+S	364	0	selected
+W	84	31	0
+E	363	0	not_selected
+R	363	363	0
+C	1
+I	365	365	0
+L	365	0	Warp state: scoreboard_sp_int
+S	365	0	scoreboard_sp_int
+E	364	0	selected
+R	364	364	0
+C	3
+E	83	0	X
+R	83	83	0
+C	1
+E	81	0	X
+R	81	81	0
+C	1
+E	82	0	X
+R	82	82	0
+C	2
+I	85	174077	0
+L	85	0	PC=0x240 (sass_ptxline/module-L01ioR/guide.input.ptx:264) sub.s64 %rd54, %rd53, %rd87; active=32/32 mask=ffffffff block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	85	0	X
+I	366	366	0
+L	366	0	Warp state: selected
+S	366	0	selected
+W	85	84	0
+W	85	27	0
+W	85	30	0
+E	365	0	scoreboard_sp_int
+R	365	365	0
+C	1
+I	367	367	0
+L	367	0	Warp state: scoreboard_sp_int
+S	367	0	scoreboard_sp_int
+E	84	0	X
+E	366	0	selected
+R	366	366	0
+R	84	84	0
+C	8
+I	86	175358	0
+L	86	0	PC=0x248 (sass_ptxline/module-L01ioR/guide.input.ptx:267) setp.lt.u64 %p8, %rd54, 3; active=32/32 mask=ffffffff block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	86	0	X
+I	368	368	0
+L	368	0	Warp state: selected
+S	368	0	selected
+W	86	85	0
+E	367	0	scoreboard_sp_int
+R	367	367	0
+C	1
+I	369	369	0
+L	369	0	Warp state: scoreboard_sp_int
+S	369	0	scoreboard_sp_int
+E	85	0	X
+E	368	0	selected
+R	368	368	0
+R	85	85	0
+C	4
+I	87	176045	0
+L	87	0	PC=0x250 (sass_ptxline/module-L01ioR/guide.input.ptx:270) @%p8 bra $L__BB0_12; active=24/32 mask=ff3f3cf3 block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	87	0	X
+I	370	370	0
+L	370	0	Warp state: selected
+S	370	0	selected
+E	369	0	scoreboard_sp_int
+R	369	369	0
+C	1
+I	88	176188	0
+L	88	0	PC=0x258 (sass_ptxline/module-L01ioR/guide.input.ptx:274) shl.b64 %rd55, %rd91, 3; active=8/32 mask=00c0c30c block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	88	0	X
+W	88	44	0
+E	86	0	X
+R	86	86	0
+C	1
+I	371	371	0
+L	371	0	Warp state: scoreboard_sp_int
+S	371	0	scoreboard_sp_int
+E	370	0	selected
+R	370	370	0
+C	4
+I	89	176917	0
+L	89	0	PC=0x260 (sass_ptxline/module-L01ioR/guide.input.ptx:277) add.s64 %rd56, %rd2, %rd55; active=8/32 mask=00c0c30c block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	89	0	X
+I	372	372	0
+L	372	0	Warp state: selected
+S	372	0	selected
+W	89	13	0
+W	89	88	0
+E	87	0	X
+E	371	0	scoreboard_sp_int
+R	371	371	0
+R	87	87	0
+C	1
+I	373	373	0
+L	373	0	Warp state: scoreboard_sp_int
+S	373	0	scoreboard_sp_int
+E	88	0	X
+E	372	0	selected
+R	372	372	0
+R	88	88	0
+C	7
+I	90	178096	0
+L	90	0	PC=0x268 (sass_ptxline/module-L01ioR/guide.input.ptx:280) add.s64 %rd92, %rd56, 16; active=8/32 mask=00c0c30c block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	90	0	X
+I	374	374	0
+L	374	0	Warp state: selected
+S	374	0	selected
+W	90	89	0
+E	373	0	scoreboard_sp_int
+R	373	373	0
+C	1
+I	375	375	0
+L	375	0	Warp state: scoreboard_sp_int
+S	375	0	scoreboard_sp_int
+E	89	0	X
+E	374	0	selected
+R	374	374	0
+R	89	89	0
+C	7
+I	91	179230	0
+L	91	0	PC=0x270 (sass_ptxline/module-L01ioR/guide.input.ptx:285) ld.global.u64 %rd57, [%rd92+-16]; active=8/32 mask=00c0c30c block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	91	0	X
+I	376	376	0
+L	376	0	Warp state: selected
+S	376	0	selected
+W	91	90	0
+E	375	0	scoreboard_sp_int
+R	375	375	0
+C	1
+I	377	377	0
+L	377	0	Warp state: scoreboard_global_local
+S	377	0	scoreboard_global_local
+E	90	0	X
+E	376	0	selected
+R	376	376	0
+R	90	90	0
+C	2
+I	209	235500	0
+L	209	0	MEM_REQUEST 235500 address=0xc000cc120
+S	209	0	Memory
+W	209	91	0
+I	210	235501	0
+L	210	0	MEM_REQUEST 235501 address=0xc000cc0c0
+S	210	0	Memory
+W	210	91	0
+I	211	235502	0
+L	211	0	MEM_REQUEST 235502 address=0xc000cc060
+S	211	0	Memory
+W	211	91	0
+C	1
+I	212	235698	0
+L	212	0	MEM_REQUEST 235698 address=0xc000cc020
+S	212	0	Memory
+W	212	91	0
+C	39
+E	211	0	Memory
+R	211	211	0
+C	417
+E	209	0	Memory
+R	209	209	0
+C	1
+E	210	0	Memory
+R	210	210	0
+C	1
+I	92	227135	0
+L	92	0	PC=0x278 (sass_ptxline/module-L01ioR/guide.input.ptx:288) shl.b64 %rd58, %rd57, 1; active=8/32 mask=00c0c30c block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	92	0	X
+I	378	378	0
+L	378	0	Warp state: selected
+S	378	0	selected
+W	92	91	0
+E	377	0	scoreboard_global_local
+R	377	377	0
+E	212	0	Memory
+R	212	212	0
+C	1
+I	379	379	0
+L	379	0	Warp state: scoreboard_sp_int
+S	379	0	scoreboard_sp_int
+E	91	0	X
+E	378	0	selected
+R	378	378	0
+R	91	91	0
+C	4
+I	93	227490	0
+L	93	0	PC=0x280 (sass_ptxline/module-L01ioR/guide.input.ptx:291) or.b64 %rd59, %rd58, %rd8; active=8/32 mask=00c0c30c block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	93	0	X
+I	380	380	0
+L	380	0	Warp state: selected
+S	380	0	selected
+W	93	38	0
+W	93	92	0
+E	379	0	scoreboard_sp_int
+R	379	379	0
+C	1
+I	381	381	0
+L	381	0	Warp state: scoreboard_sp_int
+S	381	0	scoreboard_sp_int
+E	92	0	X
+E	380	0	selected
+R	380	380	0
+R	92	92	0
+C	4
+I	94	227804	0
+L	94	0	PC=0x288 (sass_ptxline/module-L01ioR/guide.input.ptx:294) shl.b64 %rd60, %rd59, 2; active=8/32 mask=00c0c30c block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	94	0	X
+I	382	382	0
+L	382	0	Warp state: selected
+S	382	0	selected
+W	94	93	0
+E	381	0	scoreboard_sp_int
+R	381	381	0
+C	1
+I	383	383	0
+L	383	0	Warp state: scoreboard_sp_int
+S	383	0	scoreboard_sp_int
+E	93	0	X
+E	382	0	selected
+R	382	382	0
+R	93	93	0
+C	4
+I	95	228176	0
+L	95	0	PC=0x290 (sass_ptxline/module-L01ioR/guide.input.ptx:297) add.s64 %rd61, %rd1, %rd60; active=8/32 mask=00c0c30c block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	95	0	X
+I	384	384	0
+L	384	0	Warp state: selected
+S	384	0	selected
+W	95	12	0
+W	95	94	0
+E	383	0	scoreboard_sp_int
+R	383	383	0
+C	1
+I	385	385	0
+L	385	0	Warp state: scoreboard_sp_int
+S	385	0	scoreboard_sp_int
+E	94	0	X
+E	384	0	selected
+R	384	384	0
+R	94	94	0
+C	7
+I	96	228694	0
+L	96	0	PC=0x298 (sass_ptxline/module-L01ioR/guide.input.ptx:300) ld.global.f32 %f18, [%rd61]; active=8/32 mask=00c0c30c block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	96	0	X
+I	386	386	0
+L	386	0	Warp state: selected
+S	386	0	selected
+W	96	95	0
+E	385	0	scoreboard_sp_int
+R	385	385	0
+C	1
+I	387	387	0
+L	387	0	Warp state: scoreboard_global_local
+S	387	0	scoreboard_global_local
+E	95	0	X
+E	386	0	selected
+R	386	386	0
+R	95	95	0
+C	2
+I	213	293294	0
+L	213	0	MEM_REQUEST 293294 address=0xc00000120
+S	213	0	Memory
+W	213	96	0
+I	214	293295	0
+L	214	0	MEM_REQUEST 293295 address=0xc000000c0
+S	214	0	Memory
+W	214	96	0
+I	215	293296	0
+L	215	0	MEM_REQUEST 293296 address=0xc00000060
+S	215	0	Memory
+W	215	96	0
+C	1
+I	216	293359	0
+L	216	0	MEM_REQUEST 293359 address=0xc00000020
+S	216	0	Memory
+W	216	96	0
+C	39
+E	215	0	Memory
+R	215	215	0
+C	267
+E	213	0	Memory
+R	213	213	0
+C	1
+E	214	0	Memory
+R	214	214	0
+C	1
+I	97	245589	0
+L	97	0	PC=0x2a0 (sass_ptxline/module-L01ioR/guide.input.ptx:303) min.f32 %f19, %f18, %f42; active=8/32 mask=00c0c30c block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	97	0	X
+I	388	388	0
+L	388	0	Warp state: selected
+S	388	0	selected
+W	97	96	0
+W	97	43	0
+E	387	0	scoreboard_global_local
+R	387	387	0
+E	216	0	Memory
+R	216	216	0
+C	1
+I	98	245631	0
+L	98	0	PC=0x2a8 (sass_ptxline/module-L01ioR/guide.input.ptx:306) max.f32 %f20, %f18, %f43; active=8/32 mask=00c0c30c block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	98	0	X
+W	98	96	0
+W	98	49	0
+E	96	0	X
+R	96	96	0
+C	1
+I	99	245682	0
+L	99	0	PC=0x2b0 (sass_ptxline/module-L01ioR/guide.input.ptx:309) ld.global.u64 %rd62, [%rd92+-8]; active=8/32 mask=00c0c30c block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	99	0	X
+W	99	90	0
+C	1
+I	389	389	0
+L	389	0	Warp state: scoreboard_global_local
+S	389	0	scoreboard_global_local
+E	388	0	selected
+R	388	388	0
+C	2
+I	217	312032	0
+L	217	0	MEM_REQUEST 312032 address=0xc000cc120
+S	217	0	Memory
+W	217	99	0
+I	218	312033	0
+L	218	0	MEM_REQUEST 312033 address=0xc000cc0c0
+S	218	0	Memory
+W	218	99	0
+I	219	312034	0
+L	219	0	MEM_REQUEST 312034 address=0xc000cc060
+S	219	0	Memory
+W	219	99	0
+C	1
+I	220	312104	0
+L	220	0	MEM_REQUEST 312104 address=0xc000cc020
+S	220	0	Memory
+W	220	99	0
+C	3
+E	97	0	X
+R	97	97	0
+C	1
+E	98	0	X
+R	98	98	0
+C	35
+I	100	247762	0
+L	100	0	PC=0x2b8 (sass_ptxline/module-L01ioR/guide.input.ptx:312) shl.b64 %rd63, %rd62, 1; active=8/32 mask=00c0c30c block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	100	0	X
+I	390	390	0
+L	390	0	Warp state: selected
+S	390	0	selected
+W	100	99	0
+E	389	0	scoreboard_global_local
+R	389	389	0
+E	217	0	Memory
+R	217	217	0
+E	218	0	Memory
+R	218	218	0
+E	219	0	Memory
+R	219	219	0
+C	1
+I	391	391	0
+L	391	0	Warp state: scoreboard_sp_int
+S	391	0	scoreboard_sp_int
+E	99	0	X
+E	390	0	selected
+R	390	390	0
+R	99	99	0
+E	220	0	Memory
+R	220	220	0
+C	4
+I	101	248005	0
+L	101	0	PC=0x2c0 (sass_ptxline/module-L01ioR/guide.input.ptx:315) or.b64 %rd64, %rd63, %rd8; active=8/32 mask=00c0c30c block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	101	0	X
+I	392	392	0
+L	392	0	Warp state: selected
+S	392	0	selected
+W	101	38	0
+W	101	100	0
+E	391	0	scoreboard_sp_int
+R	391	391	0
+C	1
+I	393	393	0
+L	393	0	Warp state: scoreboard_sp_int
+S	393	0	scoreboard_sp_int
+E	100	0	X
+E	392	0	selected
+R	392	392	0
+R	100	100	0
+C	4
+I	102	248236	0
+L	102	0	PC=0x2c8 (sass_ptxline/module-L01ioR/guide.input.ptx:318) shl.b64 %rd65, %rd64, 2; active=8/32 mask=00c0c30c block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	102	0	X
+I	394	394	0
+L	394	0	Warp state: selected
+S	394	0	selected
+W	102	101	0
+E	393	0	scoreboard_sp_int
+R	393	393	0
+C	1
+I	395	395	0
+L	395	0	Warp state: scoreboard_sp_int
+S	395	0	scoreboard_sp_int
+E	101	0	X
+E	394	0	selected
+R	394	394	0
+R	101	101	0
+C	4
+I	103	248484	0
+L	103	0	PC=0x2d0 (sass_ptxline/module-L01ioR/guide.input.ptx:321) add.s64 %rd66, %rd1, %rd65; active=8/32 mask=00c0c30c block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	103	0	X
+I	396	396	0
+L	396	0	Warp state: selected
+S	396	0	selected
+W	103	12	0
+W	103	102	0
+E	395	0	scoreboard_sp_int
+R	395	395	0
+C	1
+I	397	397	0
+L	397	0	Warp state: scoreboard_sp_int
+S	397	0	scoreboard_sp_int
+E	102	0	X
+E	396	0	selected
+R	396	396	0
+R	102	102	0
+C	7
+I	104	248871	0
+L	104	0	PC=0x2d8 (sass_ptxline/module-L01ioR/guide.input.ptx:324) ld.global.f32 %f21, [%rd66]; active=8/32 mask=00c0c30c block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	104	0	X
+I	398	398	0
+L	398	0	Warp state: selected
+S	398	0	selected
+W	104	103	0
+E	397	0	scoreboard_sp_int
+R	397	397	0
+C	1
+I	399	399	0
+L	399	0	Warp state: scoreboard_global_local
+S	399	0	scoreboard_global_local
+E	103	0	X
+E	398	0	selected
+R	398	398	0
+R	103	103	0
+C	2
+I	221	315579	0
+L	221	0	MEM_REQUEST 315579 address=0xc00000120
+S	221	0	Memory
+W	221	104	0
+I	222	315580	0
+L	222	0	MEM_REQUEST 315580 address=0xc000000c0
+S	222	0	Memory
+W	222	104	0
+I	223	315581	0
+L	223	0	MEM_REQUEST 315581 address=0xc00000060
+S	223	0	Memory
+W	223	104	0
+C	1
+I	224	315648	0
+L	224	0	MEM_REQUEST 315648 address=0xc00000020
+S	224	0	Memory
+W	224	104	0
+C	39
+I	105	250795	0
+L	105	0	PC=0x2e0 (sass_ptxline/module-L01ioR/guide.input.ptx:327) min.f32 %f22, %f21, %f19; active=8/32 mask=00c0c30c block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	105	0	X
+I	400	400	0
+L	400	0	Warp state: selected
+S	400	0	selected
+W	105	97	0
+W	105	104	0
+E	399	0	scoreboard_global_local
+R	399	399	0
+E	221	0	Memory
+R	221	221	0
+E	222	0	Memory
+R	222	222	0
+E	223	0	Memory
+R	223	223	0
+C	1
+I	106	250838	0
+L	106	0	PC=0x2e8 (sass_ptxline/module-L01ioR/guide.input.ptx:330) max.f32 %f23, %f21, %f20; active=8/32 mask=00c0c30c block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	106	0	X
+W	106	98	0
+W	106	104	0
+E	104	0	X
+R	104	104	0
+E	224	0	Memory
+R	224	224	0
+C	1
+I	107	250891	0
+L	107	0	PC=0x2f0 (sass_ptxline/module-L01ioR/guide.input.ptx:333) ld.global.u64 %rd67, [%rd92]; active=8/32 mask=00c0c30c block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	107	0	X
+W	107	90	0
+C	1
+I	401	401	0
+L	401	0	Warp state: scoreboard_global_local
+S	401	0	scoreboard_global_local
+E	400	0	selected
+R	400	400	0
+C	2
+I	225	317825	0
+L	225	0	MEM_REQUEST 317825 address=0xc000cc120
+S	225	0	Memory
+W	225	107	0
+I	226	317826	0
+L	226	0	MEM_REQUEST 317826 address=0xc000cc0c0
+S	226	0	Memory
+W	226	107	0
+I	227	317827	0
+L	227	0	MEM_REQUEST 317827 address=0xc000cc080
+S	227	0	Memory
+W	227	107	0
+C	1
+I	228	317877	0
+L	228	0	MEM_REQUEST 317877 address=0xc000cc020
+S	228	0	Memory
+W	228	107	0
+C	3
+E	105	0	X
+R	105	105	0
+C	1
+E	106	0	X
+R	106	106	0
+C	35
+I	108	252718	0
+L	108	0	PC=0x2f8 (sass_ptxline/module-L01ioR/guide.input.ptx:336) shl.b64 %rd68, %rd67, 1; active=8/32 mask=00c0c30c block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	108	0	X
+I	402	402	0
+L	402	0	Warp state: selected
+S	402	0	selected
+W	108	107	0
+E	401	0	scoreboard_global_local
+R	401	401	0
+E	225	0	Memory
+R	225	225	0
+E	226	0	Memory
+R	226	226	0
+E	227	0	Memory
+R	227	227	0
+C	1
+I	403	403	0
+L	403	0	Warp state: scoreboard_sp_int
+S	403	0	scoreboard_sp_int
+E	107	0	X
+E	402	0	selected
+R	402	402	0
+R	107	107	0
+E	228	0	Memory
+R	228	228	0
+C	4
+I	109	252950	0
+L	109	0	PC=0x300 (sass_ptxline/module-L01ioR/guide.input.ptx:339) or.b64 %rd69, %rd68, %rd8; active=8/32 mask=00c0c30c block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	109	0	X
+I	404	404	0
+L	404	0	Warp state: selected
+S	404	0	selected
+W	109	38	0
+W	109	108	0
+E	403	0	scoreboard_sp_int
+R	403	403	0
+C	1
+I	405	405	0
+L	405	0	Warp state: scoreboard_sp_int
+S	405	0	scoreboard_sp_int
+E	108	0	X
+E	404	0	selected
+R	404	404	0
+R	108	108	0
+C	4
+I	110	253120	0
+L	110	0	PC=0x308 (sass_ptxline/module-L01ioR/guide.input.ptx:342) shl.b64 %rd70, %rd69, 2; active=8/32 mask=00c0c30c block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	110	0	X
+I	406	406	0
+L	406	0	Warp state: selected
+S	406	0	selected
+W	110	109	0
+E	405	0	scoreboard_sp_int
+R	405	405	0
+C	1
+I	407	407	0
+L	407	0	Warp state: scoreboard_sp_int
+S	407	0	scoreboard_sp_int
+E	109	0	X
+E	406	0	selected
+R	406	406	0
+R	109	109	0
+C	4
+I	111	253320	0
+L	111	0	PC=0x310 (sass_ptxline/module-L01ioR/guide.input.ptx:345) add.s64 %rd71, %rd1, %rd70; active=8/32 mask=00c0c30c block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	111	0	X
+I	408	408	0
+L	408	0	Warp state: selected
+S	408	0	selected
+W	111	12	0
+W	111	110	0
+E	407	0	scoreboard_sp_int
+R	407	407	0
+C	1
+I	409	409	0
+L	409	0	Warp state: scoreboard_sp_int
+S	409	0	scoreboard_sp_int
+E	110	0	X
+E	408	0	selected
+R	408	408	0
+R	110	110	0
+C	7
+I	112	253633	0
+L	112	0	PC=0x318 (sass_ptxline/module-L01ioR/guide.input.ptx:348) ld.global.f32 %f24, [%rd71]; active=8/32 mask=00c0c30c block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	112	0	X
+I	410	410	0
+L	410	0	Warp state: selected
+S	410	0	selected
+W	112	111	0
+E	409	0	scoreboard_sp_int
+R	409	409	0
+C	1
+I	411	411	0
+L	411	0	Warp state: scoreboard_global_local
+S	411	0	scoreboard_global_local
+E	111	0	X
+E	410	0	selected
+R	410	410	0
+R	111	111	0
+C	2
+I	229	320845	0
+L	229	0	MEM_REQUEST 320845 address=0xc00000120
+S	229	0	Memory
+W	229	112	0
+I	230	320846	0
+L	230	0	MEM_REQUEST 320846 address=0xc000000c0
+S	230	0	Memory
+W	230	112	0
+I	231	320847	0
+L	231	0	MEM_REQUEST 320847 address=0xc00000080
+S	231	0	Memory
+W	231	112	0
+C	1
+I	232	320899	0
+L	232	0	MEM_REQUEST 320899 address=0xc00000020
+S	232	0	Memory
+W	232	112	0
+C	39
+I	113	255323	0
+L	113	0	PC=0x320 (sass_ptxline/module-L01ioR/guide.input.ptx:351) min.f32 %f25, %f24, %f22; active=8/32 mask=00c0c30c block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	113	0	X
+I	412	412	0
+L	412	0	Warp state: selected
+S	412	0	selected
+W	113	105	0
+W	113	112	0
+E	411	0	scoreboard_global_local
+R	411	411	0
+E	229	0	Memory
+R	229	229	0
+E	230	0	Memory
+R	230	230	0
+E	231	0	Memory
+R	231	231	0
+C	1
+I	114	255362	0
+L	114	0	PC=0x328 (sass_ptxline/module-L01ioR/guide.input.ptx:354) max.f32 %f26, %f24, %f23; active=8/32 mask=00c0c30c block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	114	0	X
+W	114	106	0
+W	114	112	0
+E	112	0	X
+R	112	112	0
+E	232	0	Memory
+R	232	232	0
+C	1
+I	115	255406	0
+L	115	0	PC=0x330 (sass_ptxline/module-L01ioR/guide.input.ptx:357) ld.global.u64 %rd72, [%rd92+8]; active=8/32 mask=00c0c30c block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	115	0	X
+W	115	90	0
+C	1
+I	413	413	0
+L	413	0	Warp state: scoreboard_global_local
+S	413	0	scoreboard_global_local
+E	412	0	selected
+R	412	412	0
+C	2
+I	233	322791	0
+L	233	0	MEM_REQUEST 322791 address=0xc000cc120
+S	233	0	Memory
+W	233	115	0
+I	234	322792	0
+L	234	0	MEM_REQUEST 322792 address=0xc000cc0c0
+S	234	0	Memory
+W	234	115	0
+I	235	322793	0
+L	235	0	MEM_REQUEST 322793 address=0xc000cc080
+S	235	0	Memory
+W	235	115	0
+C	1
+I	236	322841	0
+L	236	0	MEM_REQUEST 322841 address=0xc000cc020
+S	236	0	Memory
+W	236	115	0
+C	3
+E	113	0	X
+R	113	113	0
+C	1
+E	114	0	X
+R	114	114	0
+C	35
+I	116	256991	0
+L	116	0	PC=0x338 (sass_ptxline/module-L01ioR/guide.input.ptx:360) shl.b64 %rd73, %rd72, 1; active=8/32 mask=00c0c30c block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	116	0	X
+I	414	414	0
+L	414	0	Warp state: selected
+S	414	0	selected
+W	116	115	0
+E	413	0	scoreboard_global_local
+R	413	413	0
+E	233	0	Memory
+R	233	233	0
+E	234	0	Memory
+R	234	234	0
+E	235	0	Memory
+R	235	235	0
+C	1
+I	415	415	0
+L	415	0	Warp state: scoreboard_sp_int
+S	415	0	scoreboard_sp_int
+E	115	0	X
+E	414	0	selected
+R	414	414	0
+R	115	115	0
+E	236	0	Memory
+R	236	236	0
+C	4
+I	117	257194	0
+L	117	0	PC=0x340 (sass_ptxline/module-L01ioR/guide.input.ptx:363) or.b64 %rd74, %rd73, %rd8; active=8/32 mask=00c0c30c block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	117	0	X
+I	416	416	0
+L	416	0	Warp state: selected
+S	416	0	selected
+W	117	38	0
+W	117	116	0
+E	415	0	scoreboard_sp_int
+R	415	415	0
+C	1
+I	417	417	0
+L	417	0	Warp state: scoreboard_sp_int
+S	417	0	scoreboard_sp_int
+E	116	0	X
+E	416	0	selected
+R	416	416	0
+R	116	116	0
+C	4
+I	118	257365	0
+L	118	0	PC=0x348 (sass_ptxline/module-L01ioR/guide.input.ptx:366) shl.b64 %rd75, %rd74, 2; active=8/32 mask=00c0c30c block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	118	0	X
+I	418	418	0
+L	418	0	Warp state: selected
+S	418	0	selected
+W	118	117	0
+E	417	0	scoreboard_sp_int
+R	417	417	0
+C	1
+I	419	419	0
+L	419	0	Warp state: scoreboard_sp_int
+S	419	0	scoreboard_sp_int
+E	117	0	X
+E	418	0	selected
+R	418	418	0
+R	117	117	0
+C	4
+I	119	257551	0
+L	119	0	PC=0x350 (sass_ptxline/module-L01ioR/guide.input.ptx:369) add.s64 %rd76, %rd1, %rd75; active=8/32 mask=00c0c30c block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	119	0	X
+I	420	420	0
+L	420	0	Warp state: selected
+S	420	0	selected
+W	119	12	0
+W	119	118	0
+E	419	0	scoreboard_sp_int
+R	419	419	0
+C	1
+I	421	421	0
+L	421	0	Warp state: scoreboard_sp_int
+S	421	0	scoreboard_sp_int
+E	118	0	X
+E	420	0	selected
+R	420	420	0
+R	118	118	0
+C	7
+I	120	257839	0
+L	120	0	PC=0x358 (sass_ptxline/module-L01ioR/guide.input.ptx:372) ld.global.f32 %f27, [%rd76]; active=8/32 mask=00c0c30c block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	120	0	X
+I	422	422	0
+L	422	0	Warp state: selected
+S	422	0	selected
+W	120	119	0
+E	421	0	scoreboard_sp_int
+R	421	421	0
+C	1
+I	121	257875	0
+L	121	0	PC=0x360 (sass_ptxline/module-L01ioR/guide.input.ptx:384) add.s64 %rd91, %rd91, 4; active=8/32 mask=00c0c30c block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	121	0	X
+W	121	44	0
+E	119	0	X
+R	119	119	0
+C	1
+I	122	257911	0
+L	122	0	PC=0x368 (sass_ptxline/module-L01ioR/guide.input.ptx:381) add.s64 %rd92, %rd92, 32; active=8/32 mask=00c0c30c block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	122	0	X
+W	122	90	0
+C	1
+I	423	423	0
+L	423	0	Warp state: scoreboard_sp_int
+S	423	0	scoreboard_sp_int
+I	237	325466	0
+L	237	0	MEM_REQUEST 325466 address=0xc00000120
+S	237	0	Memory
+W	237	120	0
+I	238	325467	0
+L	238	0	MEM_REQUEST 325467 address=0xc000000c0
+S	238	0	Memory
+W	238	120	0
+I	239	325468	0
+L	239	0	MEM_REQUEST 325468 address=0xc00000080
+S	239	0	Memory
+W	239	120	0
+E	422	0	selected
+R	422	422	0
+C	1
+I	240	325496	0
+L	240	0	MEM_REQUEST 325496 address=0xc00000020
+S	240	0	Memory
+W	240	120	0
+C	5
+I	123	258171	0
+L	123	0	PC=0x370 (sass_ptxline/module-L01ioR/guide.input.ptx:387) setp.lt.s64 %p9, %rd91, %rd7; active=8/32 mask=00c0c30c block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	123	0	X
+I	424	424	0
+L	424	0	Warp state: selected
+S	424	0	selected
+W	123	31	0
+W	123	121	0
+E	423	0	scoreboard_sp_int
+R	423	423	0
+C	1
+I	425	425	0
+L	425	0	Warp state: scoreboard_global_local
+S	425	0	scoreboard_global_local
+E	121	0	X
+E	424	0	selected
+R	424	424	0
+R	121	121	0
+C	1
+E	122	0	X
+R	122	122	0
+C	4
+E	123	0	X
+R	123	123	0
+C	28
+I	124	259410	0
+L	124	0	PC=0x378 (sass_ptxline/module-L01ioR/guide.input.ptx:375) min.f32 %f42, %f27, %f25; active=8/32 mask=00c0c30c block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	124	0	X
+I	426	426	0
+L	426	0	Warp state: selected
+S	426	0	selected
+W	124	113	0
+W	124	120	0
+E	425	0	scoreboard_global_local
+R	425	425	0
+E	237	0	Memory
+R	237	237	0
+E	238	0	Memory
+R	238	238	0
+E	239	0	Memory
+R	239	239	0
+C	1
+I	125	259450	0
+L	125	0	PC=0x380 (sass_ptxline/module-L01ioR/guide.input.ptx:378) max.f32 %f43, %f27, %f26; active=8/32 mask=00c0c30c block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	125	0	X
+W	125	114	0
+W	125	120	0
+E	120	0	X
+R	120	120	0
+E	240	0	Memory
+R	240	240	0
+C	1
+I	126	259487	0
+L	126	0	PC=0x388 (sass_ptxline/module-L01ioR/guide.input.ptx:390) @%p9 bra $L__BB0_11; active=0/32 mask=00000000 block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	126	0	X
+C	1
+I	127	259511	0
+L	127	0	PC=0x390 (sass_ptxline/module-L01ioR/guide.input.ptx:395) cvta.to.global.u64 %rd77, %rd28; active=32/32 mask=ffffffff block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	127	0	X
+W	127	5	0
+C	1
+I	128	259553	0
+L	128	0	PC=0x398 (sass_ptxline/module-L01ioR/guide.input.ptx:398) mul.wide.s32 %rd78, %r1, 4; active=32/32 mask=ffffffff block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	128	0	X
+W	128	14	0
+C	1
+I	427	427	0
+L	427	0	Warp state: scoreboard_sp_int
+S	427	0	scoreboard_sp_int
+E	426	0	selected
+R	426	426	0
+C	3
+E	126	0	X
+R	126	126	0
+C	1
+E	124	0	X
+E	127	0	X
+R	124	124	0
+R	127	127	0
+C	1
+E	125	0	X
+R	125	125	0
+C	2
+I	129	259825	0
+L	129	0	PC=0x3a0 (sass_ptxline/module-L01ioR/guide.input.ptx:401) add.s64 %rd79, %rd77, %rd78; active=32/32 mask=ffffffff block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	129	0	X
+I	428	428	0
+L	428	0	Warp state: selected
+S	428	0	selected
+W	129	127	0
+W	129	128	0
+E	427	0	scoreboard_sp_int
+R	427	427	0
+C	1
+I	429	429	0
+L	429	0	Warp state: scoreboard_sp_int
+S	429	0	scoreboard_sp_int
+E	128	0	X
+E	428	0	selected
+R	428	428	0
+R	128	128	0
+C	7
+I	130	260106	0
+L	130	0	PC=0x3a8 (sass_ptxline/module-L01ioR/guide.input.ptx:404) st.global.f32 [%rd79], %f42; active=32/32 mask=ffffffff block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	130	0	X
+I	430	430	0
+L	430	0	Warp state: selected
+S	430	0	selected
+W	130	68	0
+W	130	81	0
+W	130	124	0
+W	130	129	0
+E	429	0	scoreboard_sp_int
+R	429	429	0
+C	1
+I	431	431	0
+L	431	0	Warp state: math_pipe_throttle
+S	431	0	math_pipe_throttle
+E	129	0	X
+E	430	0	selected
+R	430	430	0
+R	129	129	0
+C	1
+I	131	260180	0
+L	131	0	PC=0x3b0 (sass_ptxline/module-L01ioR/guide.input.ptx:407) cvta.to.global.u64 %rd80, %rd29; active=32/32 mask=ffffffff block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	131	0	X
+I	432	432	0
+L	432	0	Warp state: selected
+S	432	0	selected
+W	131	6	0
+E	431	0	math_pipe_throttle
+R	431	431	0
+C	1
+I	433	433	0
+L	433	0	Warp state: scoreboard_sp_int
+S	433	0	scoreboard_sp_int
+E	432	0	selected
+R	432	432	0
+C	1
+E	130	0	X
+R	130	130	0
+C	3
+I	132	260338	0
+L	132	0	PC=0x3b8 (sass_ptxline/module-L01ioR/guide.input.ptx:410) add.s64 %rd81, %rd80, %rd78; active=32/32 mask=ffffffff block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	132	0	X
+I	434	434	0
+L	434	0	Warp state: selected
+S	434	0	selected
+W	132	128	0
+W	132	131	0
+E	433	0	scoreboard_sp_int
+R	433	433	0
+C	1
+I	435	435	0
+L	435	0	Warp state: scoreboard_sp_int
+S	435	0	scoreboard_sp_int
+E	131	0	X
+E	434	0	selected
+R	434	434	0
+R	131	131	0
+C	7
+I	133	260577	0
+L	133	0	PC=0x3c0 (sass_ptxline/module-L01ioR/guide.input.ptx:413) st.global.f32 [%rd81], %f43; active=32/32 mask=ffffffff block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	133	0	X
+I	436	436	0
+L	436	0	Warp state: selected
+S	436	0	selected
+W	133	69	0
+W	133	82	0
+W	133	125	0
+W	133	132	0
+E	435	0	scoreboard_sp_int
+R	435	435	0
+C	1
+I	134	260614	0
+L	134	0	PC=0x3c8 (sass_ptxline/module-L01ioR/guide.input.ptx:416) cvta.to.global.u64 %rd82, %rd27; active=32/32 mask=ffffffff block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	134	0	X
+W	134	4	0
+E	132	0	X
+R	132	132	0
+C	1
+I	135	260642	0
+L	135	0	PC=0x3d0 (sass_ptxline/module-L01ioR/guide.input.ptx:419) shl.b64 %rd83, %rd8, 2; active=32/32 mask=ffffffff block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	135	0	X
+W	135	38	0
+C	1
+I	437	437	0
+L	437	0	Warp state: scoreboard_sp_int
+S	437	0	scoreboard_sp_int
+E	436	0	selected
+R	436	436	0
+C	3
+E	133	0	X
+R	133	133	0
+C	1
+I	136	260805	0
+L	136	0	PC=0x3d8 (sass_ptxline/module-L01ioR/guide.input.ptx:422) add.s64 %rd84, %rd82, %rd83; active=32/32 mask=ffffffff block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	136	0	X
+I	438	438	0
+L	438	0	Warp state: selected
+S	438	0	selected
+W	136	134	0
+W	136	135	0
+E	134	0	X
+E	437	0	scoreboard_sp_int
+R	437	437	0
+R	134	134	0
+C	1
+I	439	439	0
+L	439	0	Warp state: scoreboard_sp_int
+S	439	0	scoreboard_sp_int
+E	135	0	X
+E	438	0	selected
+R	438	438	0
+R	135	135	0
+C	7
+I	137	261086	0
+L	137	0	PC=0x3e0 (sass_ptxline/module-L01ioR/guide.input.ptx:425) ld.global.f32 %f28, [%rd84]; active=32/32 mask=ffffffff block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	137	0	X
+I	440	440	0
+L	440	0	Warp state: selected
+S	440	0	selected
+W	137	136	0
+E	439	0	scoreboard_sp_int
+R	439	439	0
+C	1
+I	138	261121	0
+L	138	0	PC=0x3e8 (sass_ptxline/module-L01ioR/guide.input.ptx:428) sub.f32 %f29, %f43, %f42; active=32/32 mask=ffffffff block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	138	0	X
+W	138	68	0
+W	138	81	0
+W	138	124	0
+W	138	69	0
+W	138	82	0
+W	138	125	0
+E	136	0	X
+R	136	136	0
+C	1
+I	139	261143	0
+L	139	0	PC=0x3f0 (sass_ptxline/module-L01ioR/guide.input.ptx:452) cvta.to.global.u64 %rd85, %rd30; active=32/32 mask=ffffffff block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	139	0	X
+W	139	7	0
+C	1
+I	441	441	0
+L	441	0	Warp state: scoreboard_sp_int
+S	441	0	scoreboard_sp_int
+I	241	329214	0
+L	241	0	MEM_REQUEST 329214 address=0xc000cbf00
+S	241	0	Memory
+W	241	137	0
+E	440	0	selected
+R	440	440	0
+C	4
+I	140	261302	0
+L	140	0	PC=0x3f8 (sass_ptxline/module-L01ioR/guide.input.ptx:455) add.s64 %rd86, %rd85, %rd78; active=32/32 mask=ffffffff block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	140	0	X
+I	442	442	0
+L	442	0	Warp state: selected
+S	442	0	selected
+W	140	128	0
+W	140	139	0
+E	441	0	scoreboard_sp_int
+R	441	441	0
+C	1
+I	443	443	0
+L	443	0	Warp state: scoreboard_global_local
+S	443	0	scoreboard_global_local
+E	139	0	X
+E	442	0	selected
+R	442	442	0
+R	139	139	0
+C	2
+E	138	0	X
+R	138	138	0
+C	6
+E	140	0	X
+R	140	140	0
+C	26
+I	141	262359	0
+L	141	0	PC=0x400 (sass_ptxline/module-L01ioR/guide.input.ptx:431) mul.f32 %f30, %f29, %f28; active=32/32 mask=ffffffff block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	141	0	X
+I	444	444	0
+L	444	0	Warp state: selected
+S	444	0	selected
+W	141	137	0
+W	141	138	0
+E	443	0	scoreboard_global_local
+R	443	443	0
+C	1
+I	445	445	0
+L	445	0	Warp state: scoreboard_sp_int
+S	445	0	scoreboard_sp_int
+E	137	0	X
+E	444	0	selected
+R	444	444	0
+R	137	137	0
+E	241	0	Memory
+R	241	241	0
+C	7
+I	142	262595	0
+L	142	0	PC=0x408 (sass_ptxline/module-L01ioR/guide.input.ptx:437) and.b32 %r9, %r8, -2147483648; active=32/32 mask=ffffffff block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	142	0	X
+I	446	446	0
+L	446	0	Warp state: selected
+S	446	0	selected
+W	142	141	0
+E	445	0	scoreboard_sp_int
+R	445	445	0
+C	1
+I	447	447	0
+L	447	0	Warp state: scoreboard_sp_int
+S	447	0	scoreboard_sp_int
+E	141	0	X
+E	446	0	selected
+R	446	446	0
+R	141	141	0
+C	4
+I	143	262752	0
+L	143	0	PC=0x410 (sass_ptxline/module-L01ioR/guide.input.ptx:440) or.b32 %r10, %r9, 1056964608; active=32/32 mask=ffffffff block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	143	0	X
+I	448	448	0
+L	448	0	Warp state: selected
+S	448	0	selected
+W	143	142	0
+E	447	0	scoreboard_sp_int
+R	447	447	0
+C	1
+I	449	449	0
+L	449	0	Warp state: scoreboard_sp_int
+S	449	0	scoreboard_sp_int
+E	142	0	X
+E	448	0	selected
+R	448	448	0
+R	142	142	0
+C	4
+I	144	262910	0
+L	144	0	PC=0x418 (sass_ptxline/module-L01ioR/guide.input.ptx:446) add.rz.f32 %f32, %f30, %f31; active=32/32 mask=ffffffff block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	144	0	X
+I	450	450	0
+L	450	0	Warp state: selected
+S	450	0	selected
+W	144	141	0
+W	144	143	0
+E	449	0	scoreboard_sp_int
+R	449	449	0
+C	1
+I	451	451	0
+L	451	0	Warp state: scoreboard_sp_int
+S	451	0	scoreboard_sp_int
+E	143	0	X
+E	450	0	selected
+R	450	450	0
+R	143	143	0
+C	7
+I	145	263181	0
+L	145	0	PC=0x420 (sass_ptxline/module-L01ioR/guide.input.ptx:449) cvt.rzi.f32.f32 %f33, %f32; active=32/32 mask=ffffffff block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	145	0	X
+I	452	452	0
+L	452	0	Warp state: selected
+S	452	0	selected
+W	145	144	0
+E	451	0	scoreboard_sp_int
+R	451	451	0
+C	1
+I	453	453	0
+L	453	0	Warp state: scoreboard_sp_int
+S	453	0	scoreboard_sp_int
+E	144	0	X
+E	452	0	selected
+R	452	452	0
+R	144	144	0
+C	4
+I	146	263323	0
+L	146	0	PC=0x428 (sass_ptxline/module-L01ioR/guide.input.ptx:458) st.global.f32 [%rd86], %f33; active=32/32 mask=ffffffff block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	146	0	X
+I	454	454	0
+L	454	0	Warp state: selected
+S	454	0	selected
+W	146	145	0
+W	146	140	0
+E	453	0	scoreboard_sp_int
+R	453	453	0
+C	1
+I	147	263351	0
+L	147	0	PC=0x430 (sass_ptxline/module-L01ioR/guide.input.ptx:463) ret; active=32/32 mask=ffffffff block=0 nets=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] degree=[3, 5, 2, 3, 5, 2, 3, 5, 2, 3, 2, 5, 3, 3, 2, 3]
+S	147	0	X
+E	145	0	X
+R	145	145	0
+C	1
+I	455	455	0
+L	455	0	Warp state: no_instruction
+S	455	0	no_instruction
+E	454	0	selected
+R	454	454	0
+C	2
+E	146	0	X
+R	146	146	0
+C	3
+E	147	0	X
+R	147	147	0
+C	305
+E	455	0	no_instruction
+R	455	455	0

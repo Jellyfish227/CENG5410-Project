@@ -1,0 +1,122 @@
+diff --git a/src/gpgpu-sim/mem_fetch.cc b/src/gpgpu-sim/mem_fetch.cc
+index 1333fec9..e3f85e98 100644
+--- a/src/gpgpu-sim/mem_fetch.cc
++++ b/src/gpgpu-sim/mem_fetch.cc
+@@ -28,6 +28,7 @@
+ 
+ #include <atomic>
+ #include "mem_fetch.h"
++#include "arc_trace.h"
+ #include "gpu-sim.h"
+ #include "mem_latency_stat.h"
+ #include "shader.h"
+@@ -70,6 +71,7 @@ mem_fetch::mem_fetch(const mem_access_t &access, const warp_inst_t *inst,
+ 
+   m_type = m_access.is_write() ? WRITE_REQUEST : READ_REQUEST;
+   m_timestamp = cycle;
++  if(inst && inst->is_load() && inst->space.get_type()==global_space) arc::trace().inst(cycle,"MEM_ALLOC",sid,*inst,m_request_uid,access.get_addr());
+   m_timestamp2 = 0;
+   m_status = MEM_FETCH_INITIALIZED;
+   m_status_change = cycle;
+@@ -117,6 +119,7 @@ void mem_fetch::set_status(enum mem_fetch_status status,
+                            unsigned long long cycle) {
+   m_status = status;
+   m_status_change = cycle;
++  if(!m_inst.empty() && m_inst.is_load() && m_inst.space.get_type()==global_space) arc::trace().inst(cycle,"MEM_STATUS",m_requester_sm_id,m_inst,m_request_uid,status);
+ }
+ 
+ bool mem_fetch::isatomic() const {
+diff --git a/src/gpgpu-sim/shader.cc b/src/gpgpu-sim/shader.cc
+index ac96e5a0..8f65e0ee 100644
+--- a/src/gpgpu-sim/shader.cc
++++ b/src/gpgpu-sim/shader.cc
+@@ -31,6 +31,7 @@
+ // POSSIBILITY OF SUCH DAMAGE.
+ 
+ #include "shader.h"
++#include "arc_trace.h"
+ #include "flash/cluster_fatal.h"
+ #include <float.h>
+ #include <limits.h>
+@@ -2665,6 +2666,11 @@ void shader_core_ctx::issue_warp(register_set &pipe_reg_set,
+ 
+   m_stats->shader_cycle_distro[2 + (*pipe_reg)->active_count()]++;
+   func_exec_inst(**pipe_reg);
++  if (arc::trace().f) {
++    auto *thread = m_thread[warp_id * m_config->warp_size];
++    arc::trace().issue(m_gpu->gpu_tot_sim_cycle + m_gpu->gpu_sim_cycle,
++      m_sid, get_kernel()->get_uid(), **pipe_reg, thread->get_ctaid().x, thread->get_tid().x);
++  }
+   m_warp[warp_id]->instruction_dependency_issue(
+       **pipe_reg, m_gpu->gpu_tot_sim_cycle + m_gpu->gpu_sim_cycle);
+   if ((*pipe_reg)->has_explicit_dependency_control() &&
+@@ -3963,6 +3969,10 @@ void scheduler_unit::cycle() {
+       }
+     }
+     m_stats->warp_stall_counts[reason]++;
++    if (arc::trace().f && m_shader->get_kernel())
++      arc::trace().row(m_shader->m_gpu->gpu_tot_sim_cycle + m_shader->m_gpu->gpu_sim_cycle,
++        "WARP_STATE",m_shader->get_sid(),wid,warp(wid).get_dynamic_warp_id(),0,0,0,
++        reason,0,m_shader->get_kernel()->get_uid());
+   }
+ }
+ 
+@@ -4353,6 +4363,7 @@ void shader_core_ctx::unset_depbar(const warp_inst_t &inst) {
+ }
+ 
+ void shader_core_ctx::warp_inst_complete(const warp_inst_t &inst) {
++  arc::trace().inst(m_gpu->gpu_tot_sim_cycle + m_gpu->gpu_sim_cycle,"COMPLETE",m_sid,inst);
+ #if 0
+       printf("[warp_inst_complete] uid=%u core=%u warp=%u pc=%#x @ time=%llu \n",
+              inst.get_uid(), m_sid, inst.warp_id(), inst.pc,  m_gpu->gpu_tot_sim_cycle +  m_gpu->gpu_sim_cycle);
+@@ -4567,6 +4578,9 @@ mem_stage_stall_type ldst_unit::process_cache_access(
+     enum cache_request_status status) {
+   mem_stage_stall_type result = NO_RC_FAIL;
+   bool write_sent = was_write_sent(events);
++
++  if (status != RESERVATION_FAIL) { if (mf->get_inst().is_load() && mf->get_inst().space.get_type()==global_space) arc::trace().inst(m_gpu->gpu_tot_sim_cycle+m_gpu->gpu_sim_cycle,"MEM_REQUEST",m_sid,mf->get_inst(),mf->get_request_uid(),mf->get_addr()); }
++  if (status == HIT) { if (mf->get_inst().is_load() && mf->get_inst().space.get_type()==global_space) arc::trace().inst(m_gpu->gpu_tot_sim_cycle+m_gpu->gpu_sim_cycle,"MEM_RESPONSE",m_sid,mf->get_inst(),mf->get_request_uid(),mf->get_addr()); }
+   bool read_sent = was_read_sent(events);
+   if (write_sent) {
+     unsigned inc_ack = (m_config->m_L1D_config.get_mshr_type() == SECTOR_ASSOC)
+@@ -4674,6 +4688,8 @@ mem_stage_stall_type ldst_unit::process_memory_access_queue_l1cache(
+       if ((l1_latency_queue[bank_id][m_config->m_L1D_config.l1_latency - 1]) ==
+           NULL) {
+         l1_latency_queue[bank_id][m_config->m_L1D_config.l1_latency - 1] = mf;
++        // ARC memory request/response observation
++        if (mf->get_inst().is_load() && mf->get_inst().space.get_type()==global_space) arc::trace().inst(m_gpu->gpu_tot_sim_cycle+m_gpu->gpu_sim_cycle,"MEM_REQUEST",m_sid,mf->get_inst(),mf->get_request_uid(),mf->get_addr());
+ 
+         if (mf->get_inst().is_store()) {
+           unsigned inc_ack =
+@@ -4728,6 +4744,7 @@ void ldst_unit::L1_latency_queue_cycle() {
+ 
+       if (status == HIT) {
+         assert(!read_sent);
++        if (mf_next->get_inst().is_load() && mf_next->get_inst().space.get_type()==global_space) arc::trace().inst(m_gpu->gpu_tot_sim_cycle+m_gpu->gpu_sim_cycle,"MEM_RESPONSE",m_sid,mf_next->get_inst(),mf_next->get_request_uid(),mf_next->get_addr());
+         l1_latency_queue[j][0] = NULL;
+         if (mf_next->get_inst().is_load()) {
+           for (unsigned r = 0; r < MAX_OUTPUT_VALUES; r++)
+@@ -4909,6 +4926,7 @@ bool ldst_unit::memory_cycle(warp_inst_t &inst,
+           m_mf_allocator->alloc(inst, access,
+                                 m_core->get_gpu()->gpu_sim_cycle +
+                                 m_core->get_gpu()->gpu_tot_sim_cycle);
++      if (mf->get_inst().is_load() && mf->get_inst().space.get_type()==global_space) arc::trace().inst(m_gpu->gpu_tot_sim_cycle+m_gpu->gpu_sim_cycle,"MEM_REQUEST",m_sid,mf->get_inst(),mf->get_request_uid(),mf->get_addr());
+       m_icnt->push(mf);
+       inst.accessq_pop_back();
+       if (inst.is_load()) {
+@@ -4972,6 +4990,7 @@ bool ldst_unit::response_buffer_full() const {
+ }
+ 
+ void ldst_unit::fill(mem_fetch *mf) {
++  if (mf->get_inst().cache_op==CACHE_GLOBAL || m_L1D==NULL || (m_core->get_config()->gmem_skip_L1D && mf->get_inst().cache_op!=CACHE_L1)) { if (mf->get_inst().is_load() && mf->get_inst().space.get_type()==global_space) arc::trace().inst(m_gpu->gpu_tot_sim_cycle+m_gpu->gpu_sim_cycle,"MEM_RESPONSE",m_sid,mf->get_inst(),mf->get_request_uid(),mf->get_addr()); }
+   mf->set_status(
+       IN_SHADER_LDST_RESPONSE_FIFO,
+       m_core->get_gpu()->gpu_sim_cycle + m_core->get_gpu()->gpu_tot_sim_cycle);
+@@ -5745,6 +5764,7 @@ void ldst_unit::writeback() {
+       case 4:
+         if (m_L1D && m_L1D->access_ready()) {
+           mem_fetch *mf = m_L1D->next_access();
++          if (mf->get_inst().is_load() && mf->get_inst().space.get_type()==global_space) arc::trace().inst(m_gpu->gpu_tot_sim_cycle+m_gpu->gpu_sim_cycle,"MEM_RESPONSE",m_sid,mf->get_inst(),mf->get_request_uid(),mf->get_addr());
+           m_next_wb = mf->get_inst();
+           m_next_wb_is_retired_global_response = false;
+           delete mf;

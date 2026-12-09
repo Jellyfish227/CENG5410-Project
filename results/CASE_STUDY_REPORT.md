@@ -207,14 +207,29 @@ Dropped 107 nodes (cum <= 367cycles)
          0     0% 91.95% 4144cycles  5.63%  0xd0 [ALU/NONE] setp.ge.s32 %p3, %r3, %r2;
          0     0% 91.95% 17484cycles 23.77%  DEP_ALU
          0     0% 91.95% 52943cycles 71.98%  DEP_GMEM
-         0     0% 91.95% 2784cycles  3.78%  RES_PIPE_RF_LDST
+         0     0% 91.95%  2784cycles  3.78%  RES_PIPE_RF_LDST
          0     0% 91.95% 73555cycles   100%  computeHPWL::stalls
 ```
 
-## 8. References
+## 8. Complementary `SM90_H100` ISPD2015, XPlace A100 Profiling & 3-Stage Kernel Split Findings (Qinkai DUAN)
+
+To evaluate whether single-CTA `computeHPWL` degree-grouping gains generalize across simulator architectures, multi-CTA kernels (`2 threads/net`, `block=64`), real industrial netlists, and end-to-end global placement, we integrate Qinkai DUAN's companion experiments ([`results/sm90_h100_study/`](sm90_h100_study/RESULTS.md), [`results/xplace_profiling/`](xplace_profiling/REPORT.md), and [`results/hpwl_split/`](hpwl_split/metrics.json)):
+
+1. **Multi-CTA `SM90_H100` Memory Contention Trade-off (`hpwl_sm90.cu`, `5500`-cycle launch latency included)**:
+   - On synthetic `skewed` (`256` nets, `4,096` pins) and OpenROAD-exported **ISPD2015** circuits (`mgc_fft_1`, `mgc_des_perf_1`, `mgc_matrix_mult_1`), stable degree-grouping dramatically lifts per-warp active-lane utilization (`SM7/warp1` on `skewed`: `33.00% -> 98.51%`, pin-loop `25.23% -> 99.58%`; `mgc_fft_1_sample256`: `58.02% -> 70.02%`, pin-loop `31.67% -> 58.11%`).
+   - However, total simulated cycles **increase** across skewed and ISPD2015 inputs (`skewed`: `19,337 -> 19,738` / `+2.07%`; `mgc_fft_1_sample256`: `9,362 -> 12,008` / `+28.26%`; `mgc_des_perf_1_sample256`: `10,767 -> 12,955` / `+20.32%`; `mgc_fft_1_4096`: `490,747 -> 650,349` / `+32.52%`; `mgc_des_perf_1_4096`: `2,148,599 -> 2,811,320` / `+30.84%`).
+   - Trace inspection explains why: packing high-degree nets together eliminates intra-warp idle lanes, so `SM7/warp1` on `skewed` issues **`3.94x` more accepted global memory requests (`425 -> 1,673`)** and suffers higher GMEM dependency stall cycles (`11,490 -> 12,108`; `2,539 -> 5,612` on `mgc_fft_1_sample256`). Reducing warp divergence alone does not guarantee wall-clock or cycle speedup without memory-aware work balancing.
+2. **Real A100 End-to-End XPlace Global Placement Profiling (`torch.profiler` / CUPTI)**:
+   - Across mid-placement optimizer windows (`[200,220)` steps) on full ISPD2015 designs (`mgc_fft_1` `33,307` nets, `mgc_des_perf_1` `112,878` nets, `mgc_matrix_mult_1` `158,527` nets), `DCT/FFT` field transforms consume **`20.18%–31.16%`** of GPU kernel time, **fused wirelength/gradient/HPWL** (`wa_wirelength_masked_scale_hpwl_kernel` + `calc_node_grad`) consumes **`12.55%–16.90%`**, density ops consume `6.56%–13.55%`, and optimizer/evaluation tensor ops consume **`46.59%–48.98%`**.
+3. **3-Stage Wirelength Kernel Decomposition (`mgc_fft_1` iter-200 snapshot, `521 x 128`, `SM90_H100`)**:
+   - Splitting XPlace's fused kernel into sequential `split_bounds` (`28,096` cyc, **`23.42%`**, `74.10%` GMEM wait sample share, `67.69%` SM0/W0 SIMT), `split_wa` (`39,954` cyc, **`33.30%`**, `58.72%` GMEM + ~3.2% SFU, `61.93%` SM0/W0 SIMT), and `split_gradient` (`51,932` cyc, **`43.28%`**, `68.30%` GMEM + ~4.9% SFU, `55.13%` SM0/W0 SIMT) totals `119,982` simulated cycles (`79.988 us` at `1500 MHz`), confirming that pin-gradient indirect global memory waits, dependency chains, and net-degree divergence — rather than SFU `ex2` throughput — form the primary wirelength bottleneck.
+
+## 9. References
 
 1. S. Yu, Y. Hong, G. Qiu, J. Liu, F. Gu, C. Geng, Z. Wang, C. Zhang, and B. Yu, *"FlashGPU-sim: Enabling GPU Modeling for Modern Architectures and AI Workloads,"* in *59th IEEE/ACM International Symposium on Microarchitecture (MICRO)*, 2026, pp. 989–1005, doi: `10.1109/MICRO67795.2026.00079` ([arXiv:2609.15311](https://arxiv.org/abs/2609.15311), [GitHub](https://github.com/FlashGPU-Sim/FlashGPU-Sim)).
 2. A. Bakhoda, G. L. Yuan, W. W. L. Fung, H. Wong, and T. M. Aamodt, *"Analyzing CUDA Workloads Using a Detailed GPU Simulator,"* in *IEEE ISPASS*, 2009, pp. 163–174; and M. Khairy, Z. Shen, T. M. Aamodt, and T. G. Rogers, *"Accel-Sim: An Extensible Simulation Framework for Validated GPU Modeling,"* in *ACM/IEEE ISCA*, 2020, pp. 473–486 ([GitHub](https://github.com/accel-sim/accel-sim-framework)).
 3. Y. Lin, S. Dhar, W. Li, H. Ren, B. Khailany, and D. Z. Pan, *"DREAMPlace: Deep Learning Toolkit-Enabled GPU Acceleration for Modern VLSI Placement,"* in *ACM/IEEE Design Automation Conference (DAC)*, 2019, doi: `10.1145/3316781.3317803` ([GitHub](https://github.com/limbo018/DREAMPlace)).
-4. R. Shioya, *Konata: A Pipeline Visualizer for gem5 and Processor Simulators*, 2016–2026 ([GitHub](https://github.com/shioyadan/Konata)).
-5. Google, *pprof: A Tool for Visualization and Analysis of Profiling Data* ([GitHub](https://github.com/google/pprof)).
+4. L. Liu, B. Fu, M. D. F. Wong, and E. F. Y. Young, *"Xplace: An Extremely Fast and Extensible Global Placement Framework,"* in *ACM/IEEE DAC*, 2022, pp. 1309–1314; and L. Liu et al., *IEEE TCAD*, 2023, doi: `10.1109/TCAD.2023.3346291` ([GitHub](https://github.com/cuhk-eda/Xplace)).
+5. I. S. Bustany, D. Chinnery, J. R. Shinnerl, and V. Yutsis, *"ISPD 2015 Benchmarks with Fence Regions and Routing Blockages for Detailed-Routing-Driven Placement,"* in *ACM ISPD*, 2015 ([ISPD 2015 Contest](http://www.ispd.cc/contests/15/ispd2015_contest.html)).
+6. R. Shioya, *Konata: A Pipeline Visualizer for gem5 and Processor Simulators*, 2016–2026 ([GitHub](https://github.com/shioyadan/Konata)).
+7. Google, *pprof: A Tool for Visualization and Analysis of Profiling Data* ([GitHub](https://github.com/google/pprof)).

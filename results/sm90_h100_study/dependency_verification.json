@@ -1,0 +1,122 @@
+[
+  {
+    "run": "trace_balanced",
+    "producer_consumer_pairs": 276,
+    "status": "PASS"
+  },
+  {
+    "run": "trace_balanced_grouped",
+    "producer_consumer_pairs": 276,
+    "status": "PASS"
+  },
+  {
+    "run": "trace_mgc_des_perf_1_4096",
+    "producer_consumer_pairs": 84,
+    "status": "PASS"
+  },
+  {
+    "run": "trace_mgc_des_perf_1_4096_grouped",
+    "producer_consumer_pairs": 84,
+    "status": "PASS"
+  },
+  {
+    "run": "trace_mgc_des_perf_1_sample256",
+    "producer_consumer_pairs": 178,
+    "status": "PASS"
+  },
+  {
+    "run": "trace_mgc_des_perf_1_sample256_grouped",
+    "producer_consumer_pairs": 84,
+    "status": "PASS"
+  },
+  {
+    "run": "trace_mgc_fft_1_256",
+    "producer_consumer_pairs": 100,
+    "status": "PASS"
+  },
+  {
+    "run": "trace_mgc_fft_1_256_grouped",
+    "producer_consumer_pairs": 100,
+    "status": "PASS"
+  },
+  {
+    "run": "trace_mgc_fft_1_256_repeat",
+    "producer_consumer_pairs": 100,
+    "status": "PASS"
+  },
+  {
+    "run": "trace_mgc_fft_1_4096",
+    "producer_consumer_pairs": 100,
+    "status": "PASS"
+  },
+  {
+    "run": "trace_mgc_fft_1_4096_grouped",
+    "producer_consumer_pairs": 84,
+    "status": "PASS"
+  },
+  {
+    "run": "trace_mgc_fft_1_sample256",
+    "producer_consumer_pairs": 216,
+    "status": "PASS"
+  },
+  {
+    "run": "trace_mgc_fft_1_sample256_grouped",
+    "producer_consumer_pairs": 84,
+    "status": "PASS"
+  },
+  {
+    "run": "trace_mgc_fft_1_sample256_grouped_sm7w1",
+    "producer_consumer_pairs": 233,
+    "status": "PASS"
+  },
+  {
+    "run": "trace_mgc_fft_1_sample256_sm7w1",
+    "producer_consumer_pairs": 177,
+    "status": "PASS"
+  },
+  {
+    "run": "trace_mgc_matrix_mult_1_4096",
+    "producer_consumer_pairs": 100,
+    "status": "PASS"
+  },
+  {
+    "run": "trace_mgc_matrix_mult_1_4096_grouped",
+    "producer_consumer_pairs": 84,
+    "status": "PASS"
+  },
+  {
+    "run": "trace_mgc_matrix_mult_1_sample256",
+    "producer_consumer_pairs": 120,
+    "status": "PASS"
+  },
+  {
+    "run": "trace_mgc_matrix_mult_1_sample256_grouped",
+    "producer_consumer_pairs": 84,
+    "status": "PASS"
+  },
+  {
+    "run": "trace_skewed",
+    "producer_consumer_pairs": 746,
+    "status": "PASS"
+  },
+  {
+    "run": "trace_skewed_grouped",
+    "producer_consumer_pairs": 116,
+    "status": "PASS"
+  },
+  {
+    "run": "trace_skewed_grouped_sm7w1",
+    "producer_consumer_pairs": 739,
+    "status": "PASS"
+  },
+  {
+    "run": "trace_skewed_sm7w1",
+    "producer_consumer_pairs": 741,
+    "status": "PASS"
+  },
+  {
+    "run": "trace_tiny",
+    "producer_consumer_pairs": 100,
+    "status": "PASS"
+  }
+]

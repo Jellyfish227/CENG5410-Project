@@ -1,0 +1,28 @@
+{
+  "runs": [
+    {
+      "design": "fft",
+      "both_full_runs_successful": true,
+      "optimizer_steps": 642,
+      "reported_dp_hpwl": "2.024385E+06",
+      "repeat_category_max_difference_percentage_points": 1.0176192285372068
+    },
+    {
+      "design": "des",
+      "both_full_runs_successful": true,
+      "optimizer_steps": 709,
+      "reported_dp_hpwl": "5.629879E+06",
+      "repeat_category_max_difference_percentage_points": 0.3816234224249868
+    },
+    {
+      "design": "matrix",
+      "both_full_runs_successful": true,
+      "optimizer_steps": 734,
+      "reported_dp_hpwl": "1.049767E+07",
+      "repeat_category_max_difference_percentage_points": 0.29611957126503796
+    }
+  ],
+  "captures": 12,
+  "all_kernel_launches_correlated": true,
+  "category_sums_percent": 100
+}

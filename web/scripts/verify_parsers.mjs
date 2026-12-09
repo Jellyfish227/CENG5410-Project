@@ -81,3 +81,44 @@ assert.equal(tailLoads[0].activeMask >>> 0, 0x80000000);
 console.log(
   `PASS parseKanataLog: insts=${b3.insts.length}, depEdges=${b3.metrics.depEdgeCount}, tailLoads=${tailLoads.length}`,
 );
+
+// 4. Test parseVizBundleJson on converted SM90_H100 / XPlace bundle
+const sm90Path = path.join(webDir, 'public/traces/sm90_skewed_grouped.viz.json');
+const bSm90 = parseVizBundleJson(fs.readFileSync(sm90Path, 'utf-8'));
+assert.equal(bSm90.category, 'sm90_xplace');
+assert.equal(bSm90.insts.length, 537);
+assert.equal(bSm90.memTxns.length, 1673);
+assert.ok(bSm90.metrics.simtEfficiency > 0.98);
+assert.equal(bSm90.warps[0].laneDegrees.length, 32);
+console.log(
+  `PASS parseVizBundleJson (SM90 grouped): insts=${bSm90.insts.length}, memTxns=${bSm90.memTxns.length}, simt=${(bSm90.metrics.simtEfficiency * 100).toFixed(2)}%`,
+);
+
+// 5. Test parseKanataLog on arc_hw timeline.kanata logs (SM90 skewed + split_bounds)
+const arcKanSkewed = fs.readFileSync(
+  path.join(repoRoot, 'traces/arc_hw_samples/sm90_skewed_sm7w1.kanata'),
+  'utf-8',
+);
+const bArc1 = parseKanataLog(arcKanSkewed, 'sm90_skewed_sm7w1.kanata');
+assert.equal(bArc1.insts.length, 537);
+assert.ok(!bArc1.insts.some((x) => x.ptx.includes('Warp state:') || x.ptx.includes('MEM_REQUEST')));
+assert.ok(bArc1.memTxns.length >= 400);
+assert.ok(bArc1.metrics.stallDepGmem > 10000);
+assert.ok(bArc1.insts.some((x) => x.activeMask !== 0 && x.activeCnt < 32));
+assert.equal(bArc1.warps[0].laneDegrees.length, 32);
+console.log(
+  `PASS parseKanataLog (arc_hw SM90 skewed): insts=${bArc1.insts.length}, memTxns=${bArc1.memTxns.length}, gmemStall=${bArc1.metrics.stallDepGmem}`,
+);
+
+const arcKanSplit = fs.readFileSync(
+  path.join(repoRoot, 'traces/arc_hw_samples/split_bounds_trace1.kanata'),
+  'utf-8',
+);
+const bArc2 = parseKanataLog(arcKanSplit, 'split_bounds_trace1.kanata');
+assert.equal(bArc2.insts.length, 148);
+assert.ok(bArc2.memTxns.length >= 90);
+assert.ok(bArc2.metrics.stallDepGmem > 2500);
+console.log(
+  `PASS parseKanataLog (arc_hw split_bounds): insts=${bArc2.insts.length}, memTxns=${bArc2.memTxns.length}, gmemStall=${bArc2.metrics.stallDepGmem}`,
+);
+

@@ -1,0 +1,17 @@
+[
+  {
+    "run": "trace_1",
+    "producer_consumer_pairs": 186,
+    "status": "PASS"
+  },
+  {
+    "run": "trace_2",
+    "producer_consumer_pairs": 569,
+    "status": "PASS"
+  },
+  {
+    "run": "trace_3",
+    "producer_consumer_pairs": 618,
+    "status": "PASS"
+  }
+]

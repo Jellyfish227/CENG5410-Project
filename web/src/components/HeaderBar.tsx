@@ -43,6 +43,7 @@ export function HeaderBar({
 }: HeaderBarProps) {
   const microEntries = catalog.filter((t) => t.category === 'microbench');
   const edaEntries = catalog.filter((t) => t.category === 'eda_hpwl');
+  const sm90Entries = catalog.filter((t) => t.category === 'sm90_xplace');
 
   const tabs: { id: ViewTab; label: string; icon: React.ReactNode }[] = [
     { id: 'timeline', label: 'Pipeline Timeline', icon: <Layers size={15} /> },
@@ -62,7 +63,7 @@ export function HeaderBar({
           <div className="brand-text">
             <h1>FlashGPU-Sim Pipeline Inspector</h1>
             <div className="brand-subtitle">
-              SM7_QV100 · Konata 4-Lane Timeline · SIMT &amp; Memory Profiler · pprof
+              SM7_QV100 &amp; SM90_H100 · Konata 4-Lane Timeline · SIMT &amp; Memory Profiler · pprof
             </div>
           </div>
         </div>
@@ -79,7 +80,7 @@ export function HeaderBar({
               onChange={(e) => onSelectTrace(e.target.value)}
             >
               {microEntries.length > 0 && (
-                <optgroup label="Targeted Pipeline Micro-Benchmarks (4)">
+                <optgroup label={`Targeted Pipeline Micro-Benchmarks (${microEntries.length})`}>
                   {microEntries.map((t) => (
                     <option key={t.id} value={t.id}>
                       {t.title}
@@ -88,8 +89,17 @@ export function HeaderBar({
                 </optgroup>
               )}
               {edaEntries.length > 0 && (
-                <optgroup label="DREAMPlace computeHPWL Case Study (5)">
+                <optgroup label={`DREAMPlace computeHPWL · SM7_QV100 (${edaEntries.length})`}>
                   {edaEntries.map((t) => (
+                    <option key={t.id} value={t.id}>
+                      {t.title}
+                    </option>
+                  ))}
+                </optgroup>
+              )}
+              {sm90Entries.length > 0 && (
+                <optgroup label={`XPlace Split & ISPD2015 · SM90_H100 (${sm90Entries.length})`}>
+                  {sm90Entries.map((t) => (
                     <option key={t.id} value={t.id}>
                       {t.title}
                     </option>

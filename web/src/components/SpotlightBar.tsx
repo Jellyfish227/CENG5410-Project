@@ -17,7 +17,9 @@ export function SpotlightBar({ bundle, onApplySpotlight }: SpotlightBarProps) {
       ? 'Microbenchmark'
       : bundle.category === 'eda_hpwl'
         ? 'DREAMPlace HPWL'
-        : 'Custom Upload';
+        : bundle.category === 'sm90_xplace'
+          ? 'SM90 / XPlace'
+          : 'Custom Upload';
 
   return (
     <>

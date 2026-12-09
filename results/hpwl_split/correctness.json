@@ -1,0 +1,8 @@
+{
+"fused_vs_original_wa":{"max_abs":0,"max_scaled":0,"failed":0},
+"fused_vs_original_hpwl":{"max_abs":0,"max_scaled":0,"failed":0},
+"fused_vs_original_nodegrad":{"max_abs":0,"max_scaled":0,"failed":0},
+"split_vs_fused_wa":{"max_abs":0,"max_scaled":0,"failed":0},
+"split_vs_fused_hpwl":{"max_abs":0,"max_scaled":0,"failed":0},
+"split_vs_fused_pingrad":{"max_abs":0,"max_scaled":0,"failed":0}
+}

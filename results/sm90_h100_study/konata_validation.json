@@ -1,0 +1,152 @@
+[
+  {
+    "file": "results/trace_balanced/timeline.kanata",
+    "ops": 1010,
+    "cycles": 10719,
+    "warnings": 0
+  },
+  {
+    "file": "results/trace_balanced_grouped/timeline.kanata",
+    "ops": 1010,
+    "cycles": 10719,
+    "warnings": 0
+  },
+  {
+    "file": "results/trace_mgc_des_perf_1_4096/timeline.kanata",
+    "ops": 201,
+    "cycles": 7154,
+    "warnings": 0
+  },
+  {
+    "file": "results/trace_mgc_des_perf_1_4096_grouped/timeline.kanata",
+    "ops": 201,
+    "cycles": 7205,
+    "warnings": 0
+  },
+  {
+    "file": "results/trace_mgc_des_perf_1_sample256/timeline.kanata",
+    "ops": 396,
+    "cycles": 7776,
+    "warnings": 0
+  },
+  {
+    "file": "results/trace_mgc_des_perf_1_sample256_grouped/timeline.kanata",
+    "ops": 209,
+    "cycles": 7373,
+    "warnings": 0
+  },
+  {
+    "file": "results/trace_mgc_fft_1_256/timeline.kanata",
+    "ops": 270,
+    "cycles": 7215,
+    "warnings": 0
+  },
+  {
+    "file": "results/trace_mgc_fft_1_256_grouped/timeline.kanata",
+    "ops": 270,
+    "cycles": 7215,
+    "warnings": 0
+  },
+  {
+    "file": "results/trace_mgc_fft_1_256_repeat/timeline.kanata",
+    "ops": 270,
+    "cycles": 7215,
+    "warnings": 0
+  },
+  {
+    "file": "results/trace_mgc_fft_1_4096/timeline.kanata",
+    "ops": 270,
+    "cycles": 7247,
+    "warnings": 0
+  },
+  {
+    "file": "results/trace_mgc_fft_1_4096_grouped/timeline.kanata",
+    "ops": 216,
+    "cycles": 7358,
+    "warnings": 0
+  },
+  {
+    "file": "results/trace_mgc_fft_1_sample256/timeline.kanata",
+    "ops": 487,
+    "cycles": 9176,
+    "warnings": 0
+  },
+  {
+    "file": "results/trace_mgc_fft_1_sample256_grouped/timeline.kanata",
+    "ops": 209,
+    "cycles": 7351,
+    "warnings": 0
+  },
+  {
+    "file": "results/trace_mgc_fft_1_sample256_grouped_sm7w1/timeline.kanata",
+    "ops": 653,
+    "cycles": 12008,
+    "warnings": 0
+  },
+  {
+    "file": "results/trace_mgc_fft_1_sample256_sm7w1/timeline.kanata",
+    "ops": 401,
+    "cycles": 8816,
+    "warnings": 0
+  },
+  {
+    "file": "results/trace_mgc_matrix_mult_1_4096/timeline.kanata",
+    "ops": 270,
+    "cycles": 7266,
+    "warnings": 0
+  },
+  {
+    "file": "results/trace_mgc_matrix_mult_1_4096_grouped/timeline.kanata",
+    "ops": 215,
+    "cycles": 7366,
+    "warnings": 0
+  },
+  {
+    "file": "results/trace_mgc_matrix_mult_1_sample256/timeline.kanata",
+    "ops": 287,
+    "cycles": 7311,
+    "warnings": 0
+  },
+  {
+    "file": "results/trace_mgc_matrix_mult_1_sample256_grouped/timeline.kanata",
+    "ops": 207,
+    "cycles": 7359,
+    "warnings": 0
+  },
+  {
+    "file": "results/trace_skewed/timeline.kanata",
+    "ops": 1802,
+    "cycles": 19189,
+    "warnings": 0
+  },
+  {
+    "file": "results/trace_skewed_grouped/timeline.kanata",
+    "ops": 355,
+    "cycles": 7331,
+    "warnings": 0
+  },
+  {
+    "file": "results/trace_skewed_grouped_sm7w1/timeline.kanata",
+    "ops": 2955,
+    "cycles": 19695,
+    "warnings": 0
+  },
+  {
+    "file": "results/trace_skewed_sm7w1/timeline.kanata",
+    "ops": 1707,
+    "cycles": 19076,
+    "warnings": 0
+  },
+  {
+    "file": "results/trace_tiny/timeline.kanata",
+    "ops": 205,
+    "cycles": 7410,
+    "warnings": 0
+  },
+  {
+    "file": "results/window_tiny/timeline.kanata",
+    "ops": 21,
+    "cycles": 6501,
+    "warnings": 0
+  }
+]

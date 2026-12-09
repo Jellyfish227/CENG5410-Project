@@ -59,6 +59,24 @@ export function CompareView({
       a: 'tc_mem_coalesced',
       b: 'tc_mem_strided_gather',
     },
+    {
+      id: 'sm90_skewed_pair',
+      label: 'SM90 Skewed: Orig vs. Grouped (Mem Contention)',
+      a: 'sm90_skewed',
+      b: 'sm90_skewed_grouped',
+    },
+    {
+      id: 'sm90_fft_pair',
+      label: 'SM90 ISPD2015 FFT: Orig vs. Grouped',
+      a: 'sm90_fft_sample256',
+      b: 'sm90_fft_sample256_grouped',
+    },
+    {
+      id: 'xplace_split_pair',
+      label: 'XPlace Split: Stage 1 (Bounds) vs. Stage 3 (Grad)',
+      a: 'split_bounds',
+      b: 'split_gradient',
+    },
   ];
 
   const allOptions = [

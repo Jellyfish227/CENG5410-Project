@@ -1,0 +1,5148 @@
+{
+  "stages": [
+    {
+      "name": "Bounds + HPWL",
+      "cycles": 28096,
+      "instructions": 6727734,
+      "occupancy": 18.3961,
+      "stalls": {
+        "Selected": 300005,
+        "NoInstruction": 820330,
+        "Barrier": 0,
+        "Membar": 0,
+        "WaitTMA": 0,
+        "WaitWGMMA": 0,
+        "WaitTCGen05": 0,
+        "Atomic": 0,
+        "SB_MemGlobal": 6061091,
+        "SB_MemShared": 0,
+        "SB_TensorCore": 0,
+        "SB_SpInt": 671112,
+        "SB_Sfu": 0,
+        "SB_Tma": 0,
+        "SB_Other": 0,
+        "MathPipeThrottle": 95458,
+        "MioThrottle": 211612,
+        "PipeStallOther": 0,
+        "NotSelected": 19665
+      },
+      "stall_percent": {
+        "Selected": 3.667868770244006,
+        "NoInstruction": 10.029375471389695,
+        "Barrier": 0.0,
+        "Membar": 0.0,
+        "WaitTMA": 0.0,
+        "WaitWGMMA": 0.0,
+        "WaitTCGen05": 0.0,
+        "Atomic": 0.0,
+        "SB_MemGlobal": 74.1030529241413,
+        "SB_MemShared": 0.0,
+        "SB_TensorCore": 0.0,
+        "SB_SpInt": 8.205032403246596,
+        "SB_Sfu": 0.0,
+        "SB_Tma": 0.0,
+        "SB_Other": 0.0,
+        "MathPipeThrottle": 1.1670719390341904,
+        "MioThrottle": 2.587173701134563,
+        "PipeStallOther": 0.0,
+        "NotSelected": 0.24042479080964776
+      }
+    },
+    {
+      "name": "WA wirelength",
+      "cycles": 39954,
+      "instructions": 14169894,
+      "occupancy": 18.3859,
+      "stalls": {
+        "Selected": 794602,
+        "NoInstruction": 961018,
+        "Barrier": 0,
+        "Membar": 0,
+        "WaitTMA": 0,
+        "WaitWGMMA": 0,
+        "WaitTCGen05": 0,
+        "Atomic": 0,
+        "SB_MemGlobal": 7295597,
+        "SB_MemShared": 0,
+        "SB_TensorCore": 0,
+        "SB_SpInt": 2436602,
+        "SB_Sfu": 397979,
+        "SB_Tma": 0,
+        "SB_Other": 0,
+        "MathPipeThrottle": 141661,
+        "MioThrottle": 336302,
+        "PipeStallOther": 0,
+        "NotSelected": 61094
+      },
+      "stall_percent": {
+        "Selected": 6.395261755569783,
+        "NoInstruction": 7.7346415712698455,
+        "Barrier": 0.0,
+        "Membar": 0.0,
+        "WaitTMA": 0.0,
+        "WaitWGMMA": 0.0,
+        "WaitTCGen05": 0.0,
+        "Atomic": 0.0,
+        "SB_MemGlobal": 58.71776370830887,
+        "SB_MemShared": 0.0,
+        "SB_TensorCore": 0.0,
+        "SB_SpInt": 19.610707730593234,
+        "SB_Sfu": 3.2030876819085616,
+        "SB_Tma": 0.0,
+        "SB_Other": 0.0,
+        "MathPipeThrottle": 1.140142078116807,
+        "MioThrottle": 2.706687522711533,
+        "PipeStallOther": 0.0,
+        "NotSelected": 0.4917079515213658
+      }
+    },
+    {
+      "name": "Pin gradient",
+      "cycles": 51932,
+      "instructions": 15004202,
+      "occupancy": 19.88,
+      "stalls": {
+        "Selected": 876287,
+        "NoInstruction": 776854,
+        "Barrier": 0,
+        "Membar": 0,
+        "WaitTMA": 0,
+        "WaitWGMMA": 0,
+        "WaitTCGen05": 0,
+        "Atomic": 0,
+        "SB_MemGlobal": 12061314,
+        "SB_MemShared": 0,
+        "SB_TensorCore": 0,
+        "SB_SpInt": 2572898,
+        "SB_Sfu": 865627,
+        "SB_Tma": 0,
+        "SB_Other": 0,
+        "MathPipeThrottle": 113311,
+        "MioThrottle": 337066,
+        "PipeStallOther": 2,
+        "NotSelected": 56916
+      },
+      "stall_percent": {
+        "Selected": 4.96191027602911,
+        "NoInstruction": 4.39887827341307,
+        "Barrier": 0.0,
+        "Membar": 0.0,
+        "WaitTMA": 0.0,
+        "WaitWGMMA": 0.0,
+        "WaitTCGen05": 0.0,
+        "Atomic": 0.0,
+        "SB_MemGlobal": 68.29629776433266,
+        "SB_MemShared": 0.0,
+        "SB_TensorCore": 0.0,
+        "SB_SpInt": 14.568844482886025,
+        "SB_Sfu": 4.901548815066583,
+        "SB_Tma": 0.0,
+        "SB_Other": 0.0,
+        "MathPipeThrottle": 0.641615150386956,
+        "MioThrottle": 1.9086112758719782,
+        "PipeStallOther": 1.1324851962950746e-05,
+        "NotSelected": 0.32228263716165234
+      }
+    }
+  ],
+  "checks": {
+    "trace_1": {
+      "wa": {
+        "max_abs": 0.0003662109375,
+        "max_scaled": 1.82926829268,
+        "failed": 306
+      },
+      "hpwl": {
+        "max_abs": 0,
+        "max_scaled": 0,
+        "failed": 0
+      },
+      "nodegrad": {
+        "max_abs": 3.20374965668e-06,
+        "max_scaled": 0.016005144515,
+        "failed": 0
+      },
+      "trace": {
+        "reconstructed_address_dependencies": 0,
+        "instructions": 148,
+        "lane_utilization": 0.6769425675675675,
+        "pin_loop_lane_utilization": 0.3780241935483871,
+        "pin_loop_instructions": 62,
+        "pin_loop_pcs": [
+          "0x1d0",
+          "0x1d8",
+          "0x1e0",
+          "0x1e8",
+          "0x1f0",
+          "0x1f8",
+          "0x200",
+          "0x208",
+          "0x210",
+          "0x218",
+          "0x220",
+          "0x228",
+          "0x230",
+          "0x270",
+          "0x278",
+          "0x280",
+          "0x288",
+          "0x290",
+          "0x298",
+          "0x2a0",
+          "0x2a8",
+          "0x2b0",
+          "0x2b8",
+          "0x2c0",
+          "0x2c8",
+          "0x2d0",
+          "0x2d8",
+          "0x2e0",
+          "0x2e8",
+          "0x2f0",
+          "0x2f8",
+          "0x300",
+          "0x308",
+          "0x310",
+          "0x318",
+          "0x320",
+          "0x328",
+          "0x330",
+          "0x338",
+          "0x340",
+          "0x348",
+          "0x350",
+          "0x358",
+          "0x360",
+          "0x368",
+          "0x370",
+          "0x378",
+          "0x380",
+          "0x388"
+        ],
+        "events": {
+          "WARP_STATE": 4046,
+          "ISSUE": 148,
+          "COMPLETE": 148,
+          "DEP": 186,
+          "MEM_ALLOC": 118,
+          "MEM_REQUEST": 94,
+          "MEM_RESPONSE": 94,
+          "MEM_STATUS": 216
+        },
+        "warp_state_cycles": {
+          "no_instruction": 313,
+          "selected": 148,
+          "mio_throttle": 102,
+          "math_pipe_throttle": 35,
+          "scoreboard_sp_int": 345,
+          "scoreboard_global_local": 3099,
+          "not_selected": 4
+        },
+        "requests": 94,
+        "responses": 94,
+        "unmatched_requests": 0,
+        "external_references": 0,
+        "validation_errors": [],
+        "trace_bytes": 191772,
+        "per_pc": [
+          {
+            "pc": "0x0",
+            "instruction": "PC=0x000 (sass_ptxline/module-L01ioR/guide.input.ptx:35) ld.param.u64 %rd31, [_Z12split_boundsPKfPKlS2_PKbS0_PfS5_S5_i_param_0];",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x8",
+            "instruction": "PC=0x008 (sass_ptxline/module-L01ioR/guide.input.ptx:38) ld.param.u64 %rd32, [_Z12split_boundsPKfPKlS2_PKbS0_PfS5_S5_i_param_1];",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x10",
+            "instruction": "PC=0x010 (sass_ptxline/module-L01ioR/guide.input.ptx:41) ld.param.u64 %rd25, [_Z12split_boundsPKfPKlS2_PKbS0_PfS5_S5_i_param_2];",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x18",
+            "instruction": "PC=0x018 (sass_ptxline/module-L01ioR/guide.input.ptx:44) ld.param.u64 %rd26, [_Z12split_boundsPKfPKlS2_PKbS0_PfS5_S5_i_param_3];",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x20",
+            "instruction": "PC=0x020 (sass_ptxline/module-L01ioR/guide.input.ptx:47) ld.param.u64 %rd27, [_Z12split_boundsPKfPKlS2_PKbS0_PfS5_S5_i_param_4];",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x28",
+            "instruction": "PC=0x028 (sass_ptxline/module-L01ioR/guide.input.ptx:50) ld.param.u64 %rd28, [_Z12split_boundsPKfPKlS2_PKbS0_PfS5_S5_i_param_5];",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x30",
+            "instruction": "PC=0x030 (sass_ptxline/module-L01ioR/guide.input.ptx:53) ld.param.u64 %rd29, [_Z12split_boundsPKfPKlS2_PKbS0_PfS5_S5_i_param_6];",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x38",
+            "instruction": "PC=0x038 (sass_ptxline/module-L01ioR/guide.input.ptx:56) ld.param.u64 %rd30, [_Z12split_boundsPKfPKlS2_PKbS0_PfS5_S5_i_param_7];",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x40",
+            "instruction": "PC=0x040 (sass_ptxline/module-L01ioR/guide.input.ptx:59) ld.param.u32 %r3, [_Z12split_boundsPKfPKlS2_PKbS0_PfS5_S5_i_param_8];",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x48",
+            "instruction": "PC=0x048 (sass_ptxline/module-L01ioR/guide.input.ptx:68) mov.u32 %r4, %ntid.x;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x50",
+            "instruction": "PC=0x050 (sass_ptxline/module-L01ioR/guide.input.ptx:71) mov.u32 %r5, %ctaid.x;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x58",
+            "instruction": "PC=0x058 (sass_ptxline/module-L01ioR/guide.input.ptx:74) mov.u32 %r6, %tid.x;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x60",
+            "instruction": "PC=0x060 (sass_ptxline/module-L01ioR/guide.input.ptx:62) cvta.to.global.u64 %rd1, %rd31;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x68",
+            "instruction": "PC=0x068 (sass_ptxline/module-L01ioR/guide.input.ptx:65) cvta.to.global.u64 %rd2, %rd32;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x70",
+            "instruction": "PC=0x070 (sass_ptxline/module-L01ioR/guide.input.ptx:77) mad.lo.s32 %r1, %r5, %r4, %r6;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x78",
+            "instruction": "PC=0x078 (sass_ptxline/module-L01ioR/guide.input.ptx:80) shr.s32 %r2, %r1, 1;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x80",
+            "instruction": "PC=0x080 (sass_ptxline/module-L01ioR/guide.input.ptx:83) setp.ge.s32 %p1, %r2, %r3;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x88",
+            "instruction": "PC=0x088 (sass_ptxline/module-L01ioR/guide.input.ptx:86) @%p1 bra $L__BB0_13;",
+            "issued": 1,
+            "lane_utilization": 0.0
+          },
+          {
+            "pc": "0x90",
+            "instruction": "PC=0x090 (sass_ptxline/module-L01ioR/guide.input.ptx:90) cvta.to.global.u64 %rd33, %rd26;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x98",
+            "instruction": "PC=0x098 (sass_ptxline/module-L01ioR/guide.input.ptx:93) cvt.s64.s32 %rd3, %r2;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0xa0",
+            "instruction": "PC=0x0a0 (sass_ptxline/module-L01ioR/guide.input.ptx:96) add.s64 %rd34, %rd33, %rd3;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0xa8",
+            "instruction": "PC=0x0a8 (sass_ptxline/module-L01ioR/guide.input.ptx:99) ld.global.u8 %rs1, [%rd34];",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0xb0",
+            "instruction": "PC=0x0b0 (sass_ptxline/module-L01ioR/guide.input.ptx:102) setp.eq.s16 %p2, %rs1, 0;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0xb8",
+            "instruction": "PC=0x0b8 (sass_ptxline/module-L01ioR/guide.input.ptx:105) @%p2 bra $L__BB0_13;",
+            "issued": 1,
+            "lane_utilization": 0.0
+          },
+          {
+            "pc": "0xc0",
+            "instruction": "PC=0x0c0 (sass_ptxline/module-L01ioR/guide.input.ptx:112) cvta.to.global.u64 %rd36, %rd25;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0xc8",
+            "instruction": "PC=0x0c8 (sass_ptxline/module-L01ioR/guide.input.ptx:115) shl.b64 %rd37, %rd3, 3;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0xd0",
+            "instruction": "PC=0x0d0 (sass_ptxline/module-L01ioR/guide.input.ptx:109) setp.eq.s32 %p3, %r2, 0;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0xd8",
+            "instruction": "PC=0x0d8 (sass_ptxline/module-L01ioR/guide.input.ptx:121) mov.u64 %rd87, 0;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0xe0",
+            "instruction": "PC=0x0e0 (sass_ptxline/module-L01ioR/guide.input.ptx:118) add.s64 %rd4, %rd36, %rd37;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0xe8",
+            "instruction": "PC=0x0e8 (sass_ptxline/module-L01ioR/guide.input.ptx:124) @%p3 bra $L__BB0_4;",
+            "issued": 1,
+            "lane_utilization": 0.0625
+          },
+          {
+            "pc": "0xf0",
+            "instruction": "PC=0x0f0 (sass_ptxline/module-L01ioR/guide.input.ptx:128) ld.global.u64 %rd87, [%rd4+-8];",
+            "issued": 1,
+            "lane_utilization": 0.9375
+          },
+          {
+            "pc": "0xf8",
+            "instruction": "PC=0x0f8 (sass_ptxline/module-L01ioR/guide.input.ptx:133) ld.global.u64 %rd7, [%rd4];",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x100",
+            "instruction": "PC=0x100 (sass_ptxline/module-L01ioR/guide.input.ptx:136) setp.eq.s64 %p4, %rd87, %rd7;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x108",
+            "instruction": "PC=0x108 (sass_ptxline/module-L01ioR/guide.input.ptx:139) @%p4 bra $L__BB0_13;",
+            "issued": 1,
+            "lane_utilization": 0.0
+          },
+          {
+            "pc": "0x110",
+            "instruction": "PC=0x110 (sass_ptxline/module-L01ioR/guide.input.ptx:143) shl.b64 %rd38, %rd87, 3;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x118",
+            "instruction": "PC=0x118 (sass_ptxline/module-L01ioR/guide.input.ptx:146) add.s64 %rd39, %rd2, %rd38;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x120",
+            "instruction": "PC=0x120 (sass_ptxline/module-L01ioR/guide.input.ptx:149) ld.global.u64 %rd40, [%rd39];",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x128",
+            "instruction": "PC=0x128 (sass_ptxline/module-L01ioR/guide.input.ptx:155) and.b32 %r7, %r1, 1;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x130",
+            "instruction": "PC=0x130 (sass_ptxline/module-L01ioR/guide.input.ptx:158) cvt.u64.u32 %rd8, %r7;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x138",
+            "instruction": "PC=0x138 (sass_ptxline/module-L01ioR/guide.input.ptx:152) shl.b64 %rd41, %rd40, 1;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x140",
+            "instruction": "PC=0x140 (sass_ptxline/module-L01ioR/guide.input.ptx:161) or.b64 %rd42, %rd41, %rd8;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x148",
+            "instruction": "PC=0x148 (sass_ptxline/module-L01ioR/guide.input.ptx:164) shl.b64 %rd43, %rd42, 2;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x150",
+            "instruction": "PC=0x150 (sass_ptxline/module-L01ioR/guide.input.ptx:167) add.s64 %rd44, %rd1, %rd43;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x158",
+            "instruction": "PC=0x158 (sass_ptxline/module-L01ioR/guide.input.ptx:170) ld.global.f32 %f42, [%rd44];",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x160",
+            "instruction": "PC=0x160 (sass_ptxline/module-L01ioR/guide.input.ptx:173) add.s64 %rd91, %rd87, 1;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x168",
+            "instruction": "PC=0x168 (sass_ptxline/module-L01ioR/guide.input.ptx:176) setp.ge.s64 %p5, %rd91, %rd7;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x170",
+            "instruction": "PC=0x170 (sass_ptxline/module-L01ioR/guide.input.ptx:179) mov.f32 %f43, %f42;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x178",
+            "instruction": "PC=0x178 (sass_ptxline/module-L01ioR/guide.input.ptx:182) @%p5 bra $L__BB0_12;",
+            "issued": 1,
+            "lane_utilization": 0.0
+          },
+          {
+            "pc": "0x180",
+            "instruction": "PC=0x180 (sass_ptxline/module-L01ioR/guide.input.ptx:186) not.b64 %rd45, %rd87;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x188",
+            "instruction": "PC=0x188 (sass_ptxline/module-L01ioR/guide.input.ptx:198) mov.f32 %f43, %f42;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x190",
+            "instruction": "PC=0x190 (sass_ptxline/module-L01ioR/guide.input.ptx:189) add.s64 %rd46, %rd7, %rd45;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x198",
+            "instruction": "PC=0x198 (sass_ptxline/module-L01ioR/guide.input.ptx:192) and.b64 %rd10, %rd46, 3;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x1a0",
+            "instruction": "PC=0x1a0 (sass_ptxline/module-L01ioR/guide.input.ptx:195) setp.eq.s64 %p6, %rd10, 0;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x1a8",
+            "instruction": "PC=0x1a8 (sass_ptxline/module-L01ioR/guide.input.ptx:201) @%p6 bra $L__BB0_9;",
+            "issued": 1,
+            "lane_utilization": 0.25
+          },
+          {
+            "pc": "0x1b0",
+            "instruction": "PC=0x1b0 (sass_ptxline/module-L01ioR/guide.input.ptx:205) shl.b64 %rd47, %rd91, 3;",
+            "issued": 1,
+            "lane_utilization": 0.75
+          },
+          {
+            "pc": "0x1b8",
+            "instruction": "PC=0x1b8 (sass_ptxline/module-L01ioR/guide.input.ptx:211) neg.s64 %rd88, %rd10;",
+            "issued": 1,
+            "lane_utilization": 0.75
+          },
+          {
+            "pc": "0x1c0",
+            "instruction": "PC=0x1c0 (sass_ptxline/module-L01ioR/guide.input.ptx:214) mov.f32 %f43, %f42;",
+            "issued": 1,
+            "lane_utilization": 0.75
+          },
+          {
+            "pc": "0x1c8",
+            "instruction": "PC=0x1c8 (sass_ptxline/module-L01ioR/guide.input.ptx:208) add.s64 %rd89, %rd2, %rd47;",
+            "issued": 1,
+            "lane_utilization": 0.75
+          },
+          {
+            "pc": "0x1d0",
+            "instruction": "PC=0x1d0 (sass_ptxline/module-L01ioR/guide.input.ptx:220) ld.global.u64 %rd48, [%rd89];",
+            "issued": 2,
+            "lane_utilization": 0.59375
+          },
+          {
+            "pc": "0x1d8",
+            "instruction": "PC=0x1d8 (sass_ptxline/module-L01ioR/guide.input.ptx:223) shl.b64 %rd49, %rd48, 1;",
+            "issued": 2,
+            "lane_utilization": 0.59375
+          },
+          {
+            "pc": "0x1e0",
+            "instruction": "PC=0x1e0 (sass_ptxline/module-L01ioR/guide.input.ptx:226) or.b64 %rd50, %rd49, %rd8;",
+            "issued": 2,
+            "lane_utilization": 0.59375
+          },
+          {
+            "pc": "0x1e8",
+            "instruction": "PC=0x1e8 (sass_ptxline/module-L01ioR/guide.input.ptx:229) shl.b64 %rd51, %rd50, 2;",
+            "issued": 2,
+            "lane_utilization": 0.59375
+          },
+          {
+            "pc": "0x1f0",
+            "instruction": "PC=0x1f0 (sass_ptxline/module-L01ioR/guide.input.ptx:232) add.s64 %rd52, %rd1, %rd51;",
+            "issued": 2,
+            "lane_utilization": 0.59375
+          },
+          {
+            "pc": "0x1f8",
+            "instruction": "PC=0x1f8 (sass_ptxline/module-L01ioR/guide.input.ptx:235) ld.global.f32 %f17, [%rd52];",
+            "issued": 2,
+            "lane_utilization": 0.59375
+          },
+          {
+            "pc": "0x200",
+            "instruction": "PC=0x200 (sass_ptxline/module-L01ioR/guide.input.ptx:250) add.s64 %rd88, %rd88, 1;",
+            "issued": 2,
+            "lane_utilization": 0.59375
+          },
+          {
+            "pc": "0x208",
+            "instruction": "PC=0x208 (sass_ptxline/module-L01ioR/guide.input.ptx:244) add.s64 %rd91, %rd91, 1;",
+            "issued": 2,
+            "lane_utilization": 0.59375
+          },
+          {
+            "pc": "0x210",
+            "instruction": "PC=0x210 (sass_ptxline/module-L01ioR/guide.input.ptx:247) add.s64 %rd89, %rd89, 8;",
+            "issued": 2,
+            "lane_utilization": 0.59375
+          },
+          {
+            "pc": "0x218",
+            "instruction": "PC=0x218 (sass_ptxline/module-L01ioR/guide.input.ptx:253) setp.ne.s64 %p7, %rd88, 0;",
+            "issued": 2,
+            "lane_utilization": 0.59375
+          },
+          {
+            "pc": "0x220",
+            "instruction": "PC=0x220 (sass_ptxline/module-L01ioR/guide.input.ptx:238) min.f32 %f42, %f17, %f42;",
+            "issued": 2,
+            "lane_utilization": 0.59375
+          },
+          {
+            "pc": "0x228",
+            "instruction": "PC=0x228 (sass_ptxline/module-L01ioR/guide.input.ptx:241) max.f32 %f43, %f17, %f43;",
+            "issued": 2,
+            "lane_utilization": 0.59375
+          },
+          {
+            "pc": "0x230",
+            "instruction": "PC=0x230 (sass_ptxline/module-L01ioR/guide.input.ptx:256) @%p7 bra $L__BB0_8;",
+            "issued": 2,
+            "lane_utilization": 0.21875
+          },
+          {
+            "pc": "0x238",
+            "instruction": "PC=0x238 (sass_ptxline/module-L01ioR/guide.input.ptx:261) add.s64 %rd53, %rd7, -2;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x240",
+            "instruction": "PC=0x240 (sass_ptxline/module-L01ioR/guide.input.ptx:264) sub.s64 %rd54, %rd53, %rd87;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x248",
+            "instruction": "PC=0x248 (sass_ptxline/module-L01ioR/guide.input.ptx:267) setp.lt.u64 %p8, %rd54, 3;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x250",
+            "instruction": "PC=0x250 (sass_ptxline/module-L01ioR/guide.input.ptx:270) @%p8 bra $L__BB0_12;",
+            "issued": 1,
+            "lane_utilization": 0.75
+          },
+          {
+            "pc": "0x258",
+            "instruction": "PC=0x258 (sass_ptxline/module-L01ioR/guide.input.ptx:274) shl.b64 %rd55, %rd91, 3;",
+            "issued": 1,
+            "lane_utilization": 0.25
+          },
+          {
+            "pc": "0x260",
+            "instruction": "PC=0x260 (sass_ptxline/module-L01ioR/guide.input.ptx:277) add.s64 %rd56, %rd2, %rd55;",
+            "issued": 1,
+            "lane_utilization": 0.25
+          },
+          {
+            "pc": "0x268",
+            "instruction": "PC=0x268 (sass_ptxline/module-L01ioR/guide.input.ptx:280) add.s64 %rd92, %rd56, 16;",
+            "issued": 1,
+            "lane_utilization": 0.25
+          },
+          {
+            "pc": "0x270",
+            "instruction": "PC=0x270 (sass_ptxline/module-L01ioR/guide.input.ptx:285) ld.global.u64 %rd57, [%rd92+-16];",
+            "issued": 1,
+            "lane_utilization": 0.25
+          },
+          {
+            "pc": "0x278",
+            "instruction": "PC=0x278 (sass_ptxline/module-L01ioR/guide.input.ptx:288) shl.b64 %rd58, %rd57, 1;",
+            "issued": 1,
+            "lane_utilization": 0.25
+          },
+          {
+            "pc": "0x280",
+            "instruction": "PC=0x280 (sass_ptxline/module-L01ioR/guide.input.ptx:291) or.b64 %rd59, %rd58, %rd8;",
+            "issued": 1,
+            "lane_utilization": 0.25
+          },
+          {
+            "pc": "0x288",
+            "instruction": "PC=0x288 (sass_ptxline/module-L01ioR/guide.input.ptx:294) shl.b64 %rd60, %rd59, 2;",
+            "issued": 1,
+            "lane_utilization": 0.25
+          },
+          {
+            "pc": "0x290",
+            "instruction": "PC=0x290 (sass_ptxline/module-L01ioR/guide.input.ptx:297) add.s64 %rd61, %rd1, %rd60;",
+            "issued": 1,
+            "lane_utilization": 0.25
+          },
+          {
+            "pc": "0x298",
+            "instruction": "PC=0x298 (sass_ptxline/module-L01ioR/guide.input.ptx:300) ld.global.f32 %f18, [%rd61];",
+            "issued": 1,
+            "lane_utilization": 0.25
+          },
+          {
+            "pc": "0x2a0",
+            "instruction": "PC=0x2a0 (sass_ptxline/module-L01ioR/guide.input.ptx:303) min.f32 %f19, %f18, %f42;",
+            "issued": 1,
+            "lane_utilization": 0.25
+          },
+          {
+            "pc": "0x2a8",
+            "instruction": "PC=0x2a8 (sass_ptxline/module-L01ioR/guide.input.ptx:306) max.f32 %f20, %f18, %f43;",
+            "issued": 1,
+            "lane_utilization": 0.25
+          },
+          {
+            "pc": "0x2b0",
+            "instruction": "PC=0x2b0 (sass_ptxline/module-L01ioR/guide.input.ptx:309) ld.global.u64 %rd62, [%rd92+-8];",
+            "issued": 1,
+            "lane_utilization": 0.25
+          },
+          {
+            "pc": "0x2b8",
+            "instruction": "PC=0x2b8 (sass_ptxline/module-L01ioR/guide.input.ptx:312) shl.b64 %rd63, %rd62, 1;",
+            "issued": 1,
+            "lane_utilization": 0.25
+          },
+          {
+            "pc": "0x2c0",
+            "instruction": "PC=0x2c0 (sass_ptxline/module-L01ioR/guide.input.ptx:315) or.b64 %rd64, %rd63, %rd8;",
+            "issued": 1,
+            "lane_utilization": 0.25
+          },
+          {
+            "pc": "0x2c8",
+            "instruction": "PC=0x2c8 (sass_ptxline/module-L01ioR/guide.input.ptx:318) shl.b64 %rd65, %rd64, 2;",
+            "issued": 1,
+            "lane_utilization": 0.25
+          },
+          {
+            "pc": "0x2d0",
+            "instruction": "PC=0x2d0 (sass_ptxline/module-L01ioR/guide.input.ptx:321) add.s64 %rd66, %rd1, %rd65;",
+            "issued": 1,
+            "lane_utilization": 0.25
+          },
+          {
+            "pc": "0x2d8",
+            "instruction": "PC=0x2d8 (sass_ptxline/module-L01ioR/guide.input.ptx:324) ld.global.f32 %f21, [%rd66];",
+            "issued": 1,
+            "lane_utilization": 0.25
+          },
+          {
+            "pc": "0x2e0",
+            "instruction": "PC=0x2e0 (sass_ptxline/module-L01ioR/guide.input.ptx:327) min.f32 %f22, %f21, %f19;",
+            "issued": 1,
+            "lane_utilization": 0.25
+          },
+          {
+            "pc": "0x2e8",
+            "instruction": "PC=0x2e8 (sass_ptxline/module-L01ioR/guide.input.ptx:330) max.f32 %f23, %f21, %f20;",
+            "issued": 1,
+            "lane_utilization": 0.25
+          },
+          {
+            "pc": "0x2f0",
+            "instruction": "PC=0x2f0 (sass_ptxline/module-L01ioR/guide.input.ptx:333) ld.global.u64 %rd67, [%rd92];",
+            "issued": 1,
+            "lane_utilization": 0.25
+          },
+          {
+            "pc": "0x2f8",
+            "instruction": "PC=0x2f8 (sass_ptxline/module-L01ioR/guide.input.ptx:336) shl.b64 %rd68, %rd67, 1;",
+            "issued": 1,
+            "lane_utilization": 0.25
+          },
+          {
+            "pc": "0x300",
+            "instruction": "PC=0x300 (sass_ptxline/module-L01ioR/guide.input.ptx:339) or.b64 %rd69, %rd68, %rd8;",
+            "issued": 1,
+            "lane_utilization": 0.25
+          },
+          {
+            "pc": "0x308",
+            "instruction": "PC=0x308 (sass_ptxline/module-L01ioR/guide.input.ptx:342) shl.b64 %rd70, %rd69, 2;",
+            "issued": 1,
+            "lane_utilization": 0.25
+          },
+          {
+            "pc": "0x310",
+            "instruction": "PC=0x310 (sass_ptxline/module-L01ioR/guide.input.ptx:345) add.s64 %rd71, %rd1, %rd70;",
+            "issued": 1,
+            "lane_utilization": 0.25
+          },
+          {
+            "pc": "0x318",
+            "instruction": "PC=0x318 (sass_ptxline/module-L01ioR/guide.input.ptx:348) ld.global.f32 %f24, [%rd71];",
+            "issued": 1,
+            "lane_utilization": 0.25
+          },
+          {
+            "pc": "0x320",
+            "instruction": "PC=0x320 (sass_ptxline/module-L01ioR/guide.input.ptx:351) min.f32 %f25, %f24, %f22;",
+            "issued": 1,
+            "lane_utilization": 0.25
+          },
+          {
+            "pc": "0x328",
+            "instruction": "PC=0x328 (sass_ptxline/module-L01ioR/guide.input.ptx:354) max.f32 %f26, %f24, %f23;",
+            "issued": 1,
+            "lane_utilization": 0.25
+          },
+          {
+            "pc": "0x330",
+            "instruction": "PC=0x330 (sass_ptxline/module-L01ioR/guide.input.ptx:357) ld.global.u64 %rd72, [%rd92+8];",
+            "issued": 1,
+            "lane_utilization": 0.25
+          },
+          {
+            "pc": "0x338",
+            "instruction": "PC=0x338 (sass_ptxline/module-L01ioR/guide.input.ptx:360) shl.b64 %rd73, %rd72, 1;",
+            "issued": 1,
+            "lane_utilization": 0.25
+          },
+          {
+            "pc": "0x340",
+            "instruction": "PC=0x340 (sass_ptxline/module-L01ioR/guide.input.ptx:363) or.b64 %rd74, %rd73, %rd8;",
+            "issued": 1,
+            "lane_utilization": 0.25
+          },
+          {
+            "pc": "0x348",
+            "instruction": "PC=0x348 (sass_ptxline/module-L01ioR/guide.input.ptx:366) shl.b64 %rd75, %rd74, 2;",
+            "issued": 1,
+            "lane_utilization": 0.25
+          },
+          {
+            "pc": "0x350",
+            "instruction": "PC=0x350 (sass_ptxline/module-L01ioR/guide.input.ptx:369) add.s64 %rd76, %rd1, %rd75;",
+            "issued": 1,
+            "lane_utilization": 0.25
+          },
+          {
+            "pc": "0x358",
+            "instruction": "PC=0x358 (sass_ptxline/module-L01ioR/guide.input.ptx:372) ld.global.f32 %f27, [%rd76];",
+            "issued": 1,
+            "lane_utilization": 0.25
+          },
+          {
+            "pc": "0x360",
+            "instruction": "PC=0x360 (sass_ptxline/module-L01ioR/guide.input.ptx:384) add.s64 %rd91, %rd91, 4;",
+            "issued": 1,
+            "lane_utilization": 0.25
+          },
+          {
+            "pc": "0x368",
+            "instruction": "PC=0x368 (sass_ptxline/module-L01ioR/guide.input.ptx:381) add.s64 %rd92, %rd92, 32;",
+            "issued": 1,
+            "lane_utilization": 0.25
+          },
+          {
+            "pc": "0x370",
+            "instruction": "PC=0x370 (sass_ptxline/module-L01ioR/guide.input.ptx:387) setp.lt.s64 %p9, %rd91, %rd7;",
+            "issued": 1,
+            "lane_utilization": 0.25
+          },
+          {
+            "pc": "0x378",
+            "instruction": "PC=0x378 (sass_ptxline/module-L01ioR/guide.input.ptx:375) min.f32 %f42, %f27, %f25;",
+            "issued": 1,
+            "lane_utilization": 0.25
+          },
+          {
+            "pc": "0x380",
+            "instruction": "PC=0x380 (sass_ptxline/module-L01ioR/guide.input.ptx:378) max.f32 %f43, %f27, %f26;",
+            "issued": 1,
+            "lane_utilization": 0.25
+          },
+          {
+            "pc": "0x388",
+            "instruction": "PC=0x388 (sass_ptxline/module-L01ioR/guide.input.ptx:390) @%p9 bra $L__BB0_11;",
+            "issued": 1,
+            "lane_utilization": 0.0
+          },
+          {
+            "pc": "0x390",
+            "instruction": "PC=0x390 (sass_ptxline/module-L01ioR/guide.input.ptx:395) cvta.to.global.u64 %rd77, %rd28;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x398",
+            "instruction": "PC=0x398 (sass_ptxline/module-L01ioR/guide.input.ptx:398) mul.wide.s32 %rd78, %r1, 4;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x3a0",
+            "instruction": "PC=0x3a0 (sass_ptxline/module-L01ioR/guide.input.ptx:401) add.s64 %rd79, %rd77, %rd78;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x3a8",
+            "instruction": "PC=0x3a8 (sass_ptxline/module-L01ioR/guide.input.ptx:404) st.global.f32 [%rd79], %f42;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x3b0",
+            "instruction": "PC=0x3b0 (sass_ptxline/module-L01ioR/guide.input.ptx:407) cvta.to.global.u64 %rd80, %rd29;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x3b8",
+            "instruction": "PC=0x3b8 (sass_ptxline/module-L01ioR/guide.input.ptx:410) add.s64 %rd81, %rd80, %rd78;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x3c0",
+            "instruction": "PC=0x3c0 (sass_ptxline/module-L01ioR/guide.input.ptx:413) st.global.f32 [%rd81], %f43;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x3c8",
+            "instruction": "PC=0x3c8 (sass_ptxline/module-L01ioR/guide.input.ptx:416) cvta.to.global.u64 %rd82, %rd27;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x3d0",
+            "instruction": "PC=0x3d0 (sass_ptxline/module-L01ioR/guide.input.ptx:419) shl.b64 %rd83, %rd8, 2;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x3d8",
+            "instruction": "PC=0x3d8 (sass_ptxline/module-L01ioR/guide.input.ptx:422) add.s64 %rd84, %rd82, %rd83;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x3e0",
+            "instruction": "PC=0x3e0 (sass_ptxline/module-L01ioR/guide.input.ptx:425) ld.global.f32 %f28, [%rd84];",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x3e8",
+            "instruction": "PC=0x3e8 (sass_ptxline/module-L01ioR/guide.input.ptx:428) sub.f32 %f29, %f43, %f42;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x3f0",
+            "instruction": "PC=0x3f0 (sass_ptxline/module-L01ioR/guide.input.ptx:452) cvta.to.global.u64 %rd85, %rd30;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x3f8",
+            "instruction": "PC=0x3f8 (sass_ptxline/module-L01ioR/guide.input.ptx:455) add.s64 %rd86, %rd85, %rd78;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x400",
+            "instruction": "PC=0x400 (sass_ptxline/module-L01ioR/guide.input.ptx:431) mul.f32 %f30, %f29, %f28;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x408",
+            "instruction": "PC=0x408 (sass_ptxline/module-L01ioR/guide.input.ptx:437) and.b32 %r9, %r8, -2147483648;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x410",
+            "instruction": "PC=0x410 (sass_ptxline/module-L01ioR/guide.input.ptx:440) or.b32 %r10, %r9, 1056964608;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x418",
+            "instruction": "PC=0x418 (sass_ptxline/module-L01ioR/guide.input.ptx:446) add.rz.f32 %f32, %f30, %f31;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x420",
+            "instruction": "PC=0x420 (sass_ptxline/module-L01ioR/guide.input.ptx:449) cvt.rzi.f32.f32 %f33, %f32;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x428",
+            "instruction": "PC=0x428 (sass_ptxline/module-L01ioR/guide.input.ptx:458) st.global.f32 [%rd86], %f33;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x430",
+            "instruction": "PC=0x430 (sass_ptxline/module-L01ioR/guide.input.ptx:463) ret;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          }
+        ]
+      }
+    },
+    "trace_2": {
+      "wa": {
+        "max_abs": 0.0003662109375,
+        "max_scaled": 1.82926829268,
+        "failed": 306
+      },
+      "hpwl": {
+        "max_abs": 0,
+        "max_scaled": 0,
+        "failed": 0
+      },
+      "nodegrad": {
+        "max_abs": 3.20374965668e-06,
+        "max_scaled": 0.016005144515,
+        "failed": 0
+      },
+      "trace": {
+        "reconstructed_address_dependencies": 0,
+        "instructions": 374,
+        "lane_utilization": 0.6193181818181818,
+        "pin_loop_lane_utilization": 0.5224644128113879,
+        "pin_loop_instructions": 281,
+        "pin_loop_pcs": [
+          "0x638",
+          "0x640",
+          "0x648",
+          "0x650",
+          "0x658",
+          "0x660",
+          "0x668",
+          "0x670",
+          "0x678",
+          "0x680",
+          "0x688",
+          "0x690",
+          "0x698",
+          "0x6a0",
+          "0x6a8",
+          "0x6b0",
+          "0x6b8",
+          "0x6c0",
+          "0x6c8",
+          "0x6d0",
+          "0x6d8",
+          "0x6e0",
+          "0x6e8",
+          "0x6f0",
+          "0x6f8",
+          "0x700",
+          "0x708",
+          "0x710",
+          "0x718",
+          "0x720",
+          "0x728",
+          "0x730",
+          "0x738",
+          "0x740",
+          "0x748",
+          "0x750",
+          "0x758",
+          "0x760",
+          "0x768",
+          "0x770",
+          "0x778",
+          "0x780",
+          "0x788",
+          "0x790",
+          "0x798",
+          "0x7d8",
+          "0x7e0",
+          "0x7e8",
+          "0x7f0",
+          "0x7f8",
+          "0x800",
+          "0x808",
+          "0x810",
+          "0x818",
+          "0x820",
+          "0x828",
+          "0x830",
+          "0x838",
+          "0x840",
+          "0x848",
+          "0x850",
+          "0x858",
+          "0x860",
+          "0x868",
+          "0x870",
+          "0x878",
+          "0x880",
+          "0x888",
+          "0x890",
+          "0x898",
+          "0x8a0",
+          "0x8a8",
+          "0x8b0",
+          "0x8b8",
+          "0x8c0",
+          "0x8c8",
+          "0x8d0",
+          "0x8d8",
+          "0x8e0",
+          "0x8e8",
+          "0x8f0",
+          "0x8f8",
+          "0x900",
+          "0x908",
+          "0x910",
+          "0x918",
+          "0x920",
+          "0x928",
+          "0x930",
+          "0x938",
+          "0x940",
+          "0x948",
+          "0x950",
+          "0x958",
+          "0x960",
+          "0x968",
+          "0x970",
+          "0x978",
+          "0x980",
+          "0x988",
+          "0x990",
+          "0x998",
+          "0x9a0",
+          "0x9a8",
+          "0x9b0",
+          "0x9b8",
+          "0x9c0",
+          "0x9c8",
+          "0x9d0",
+          "0x9d8",
+          "0x9e0",
+          "0x9e8",
+          "0x9f0",
+          "0x9f8",
+          "0xa00",
+          "0xa08",
+          "0xa10",
+          "0xa18",
+          "0xa20",
+          "0xa28",
+          "0xa30",
+          "0xa38",
+          "0xa40",
+          "0xa48",
+          "0xa50",
+          "0xa58",
+          "0xa60",
+          "0xa68",
+          "0xa70",
+          "0xa78",
+          "0xa80",
+          "0xa88",
+          "0xa90",
+          "0xa98",
+          "0xaa0",
+          "0xaa8",
+          "0xab0",
+          "0xab8",
+          "0xac0",
+          "0xac8",
+          "0xad0",
+          "0xad8",
+          "0xae0",
+          "0xae8",
+          "0xaf0",
+          "0xaf8",
+          "0xb00",
+          "0xb08",
+          "0xb10",
+          "0xb18",
+          "0xb20",
+          "0xb28",
+          "0xb30",
+          "0xb38",
+          "0xb40",
+          "0xb48",
+          "0xb50",
+          "0xb58",
+          "0xb60",
+          "0xb68",
+          "0xb70",
+          "0xb78",
+          "0xb80",
+          "0xb88",
+          "0xb90",
+          "0xb98",
+          "0xba0",
+          "0xba8",
+          "0xbb0",
+          "0xbb8",
+          "0xbc0",
+          "0xbc8",
+          "0xbd0",
+          "0xbd8",
+          "0xbe0",
+          "0xbe8",
+          "0xbf0",
+          "0xbf8",
+          "0xc00",
+          "0xc08",
+          "0xc10",
+          "0xc18",
+          "0xc20",
+          "0xc28",
+          "0xc30",
+          "0xc38",
+          "0xc40",
+          "0xc48",
+          "0xc50",
+          "0xc58",
+          "0xc60"
+        ],
+        "events": {
+          "WARP_STATE": 6081,
+          "ISSUE": 374,
+          "COMPLETE": 374,
+          "DEP": 569,
+          "MEM_ALLOC": 156,
+          "MEM_REQUEST": 138,
+          "MEM_RESPONSE": 138,
+          "MEM_STATUS": 352
+        },
+        "warp_state_cycles": {
+          "no_instruction": 454,
+          "selected": 374,
+          "mio_throttle": 155,
+          "math_pipe_throttle": 53,
+          "scoreboard_sp_int": 1145,
+          "scoreboard_global_local": 3698,
+          "not_selected": 19,
+          "scoreboard_sfu": 183
+        },
+        "requests": 138,
+        "responses": 138,
+        "unmatched_requests": 0,
+        "external_references": 0,
+        "validation_errors": [],
+        "trace_bytes": 336333,
+        "per_pc": [
+          {
+            "pc": "0x438",
+            "instruction": "PC=0x438 (sass_ptxline/module-jo0Idq/guide.input.ptx:492) ld.param.u64 %rd33, [_Z8split_waPKfPKlS2_PKbS0_S0_PfS5_S5_S5_S5_if_param_0];",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x440",
+            "instruction": "PC=0x440 (sass_ptxline/module-jo0Idq/guide.input.ptx:495) ld.param.u64 %rd34, [_Z8split_waPKfPKlS2_PKbS0_S0_PfS5_S5_S5_S5_if_param_1];",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x448",
+            "instruction": "PC=0x448 (sass_ptxline/module-jo0Idq/guide.input.ptx:498) ld.param.u64 %rd24, [_Z8split_waPKfPKlS2_PKbS0_S0_PfS5_S5_S5_S5_if_param_2];",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x450",
+            "instruction": "PC=0x450 (sass_ptxline/module-jo0Idq/guide.input.ptx:501) ld.param.u64 %rd25, [_Z8split_waPKfPKlS2_PKbS0_S0_PfS5_S5_S5_S5_if_param_3];",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x458",
+            "instruction": "PC=0x458 (sass_ptxline/module-jo0Idq/guide.input.ptx:504) ld.param.u64 %rd26, [_Z8split_waPKfPKlS2_PKbS0_S0_PfS5_S5_S5_S5_if_param_4];",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x460",
+            "instruction": "PC=0x460 (sass_ptxline/module-jo0Idq/guide.input.ptx:507) ld.param.u64 %rd27, [_Z8split_waPKfPKlS2_PKbS0_S0_PfS5_S5_S5_S5_if_param_5];",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x468",
+            "instruction": "PC=0x468 (sass_ptxline/module-jo0Idq/guide.input.ptx:510) ld.param.u64 %rd28, [_Z8split_waPKfPKlS2_PKbS0_S0_PfS5_S5_S5_S5_if_param_6];",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x470",
+            "instruction": "PC=0x470 (sass_ptxline/module-jo0Idq/guide.input.ptx:513) ld.param.u64 %rd29, [_Z8split_waPKfPKlS2_PKbS0_S0_PfS5_S5_S5_S5_if_param_7];",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x478",
+            "instruction": "PC=0x478 (sass_ptxline/module-jo0Idq/guide.input.ptx:516) ld.param.u64 %rd30, [_Z8split_waPKfPKlS2_PKbS0_S0_PfS5_S5_S5_S5_if_param_8];",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x480",
+            "instruction": "PC=0x480 (sass_ptxline/module-jo0Idq/guide.input.ptx:519) ld.param.u64 %rd31, [_Z8split_waPKfPKlS2_PKbS0_S0_PfS5_S5_S5_S5_if_param_9];",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x488",
+            "instruction": "PC=0x488 (sass_ptxline/module-jo0Idq/guide.input.ptx:522) ld.param.u64 %rd32, [_Z8split_waPKfPKlS2_PKbS0_S0_PfS5_S5_S5_S5_if_param_10];",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x490",
+            "instruction": "PC=0x490 (sass_ptxline/module-jo0Idq/guide.input.ptx:525) ld.param.u32 %r3, [_Z8split_waPKfPKlS2_PKbS0_S0_PfS5_S5_S5_S5_if_param_11];",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x498",
+            "instruction": "PC=0x498 (sass_ptxline/module-jo0Idq/guide.input.ptx:528) ld.param.f32 %f31, [_Z8split_waPKfPKlS2_PKbS0_S0_PfS5_S5_S5_S5_if_param_12];",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x4a0",
+            "instruction": "PC=0x4a0 (sass_ptxline/module-jo0Idq/guide.input.ptx:537) mov.u32 %r4, %ntid.x;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x4a8",
+            "instruction": "PC=0x4a8 (sass_ptxline/module-jo0Idq/guide.input.ptx:540) mov.u32 %r5, %ctaid.x;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x4b0",
+            "instruction": "PC=0x4b0 (sass_ptxline/module-jo0Idq/guide.input.ptx:543) mov.u32 %r6, %tid.x;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x4b8",
+            "instruction": "PC=0x4b8 (sass_ptxline/module-jo0Idq/guide.input.ptx:531) cvta.to.global.u64 %rd1, %rd33;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x4c0",
+            "instruction": "PC=0x4c0 (sass_ptxline/module-jo0Idq/guide.input.ptx:534) cvta.to.global.u64 %rd2, %rd34;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x4c8",
+            "instruction": "PC=0x4c8 (sass_ptxline/module-jo0Idq/guide.input.ptx:546) mad.lo.s32 %r1, %r5, %r4, %r6;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x4d0",
+            "instruction": "PC=0x4d0 (sass_ptxline/module-jo0Idq/guide.input.ptx:549) shr.s32 %r2, %r1, 1;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x4d8",
+            "instruction": "PC=0x4d8 (sass_ptxline/module-jo0Idq/guide.input.ptx:552) setp.ge.s32 %p1, %r2, %r3;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x4e0",
+            "instruction": "PC=0x4e0 (sass_ptxline/module-jo0Idq/guide.input.ptx:555) @%p1 bra $L__BB1_14;",
+            "issued": 1,
+            "lane_utilization": 0.0
+          },
+          {
+            "pc": "0x4e8",
+            "instruction": "PC=0x4e8 (sass_ptxline/module-jo0Idq/guide.input.ptx:559) cvta.to.global.u64 %rd35, %rd25;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x4f0",
+            "instruction": "PC=0x4f0 (sass_ptxline/module-jo0Idq/guide.input.ptx:562) cvt.s64.s32 %rd3, %r2;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x4f8",
+            "instruction": "PC=0x4f8 (sass_ptxline/module-jo0Idq/guide.input.ptx:565) add.s64 %rd36, %rd35, %rd3;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x500",
+            "instruction": "PC=0x500 (sass_ptxline/module-jo0Idq/guide.input.ptx:568) ld.global.u8 %rs1, [%rd36];",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x508",
+            "instruction": "PC=0x508 (sass_ptxline/module-jo0Idq/guide.input.ptx:571) setp.eq.s16 %p2, %rs1, 0;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x510",
+            "instruction": "PC=0x510 (sass_ptxline/module-jo0Idq/guide.input.ptx:574) @%p2 bra $L__BB1_14;",
+            "issued": 1,
+            "lane_utilization": 0.0
+          },
+          {
+            "pc": "0x518",
+            "instruction": "PC=0x518 (sass_ptxline/module-jo0Idq/guide.input.ptx:581) cvta.to.global.u64 %rd38, %rd24;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x520",
+            "instruction": "PC=0x520 (sass_ptxline/module-jo0Idq/guide.input.ptx:584) shl.b64 %rd39, %rd3, 3;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x528",
+            "instruction": "PC=0x528 (sass_ptxline/module-jo0Idq/guide.input.ptx:578) setp.eq.s32 %p3, %r2, 0;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x530",
+            "instruction": "PC=0x530 (sass_ptxline/module-jo0Idq/guide.input.ptx:590) mov.u64 %rd87, 0;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x538",
+            "instruction": "PC=0x538 (sass_ptxline/module-jo0Idq/guide.input.ptx:587) add.s64 %rd4, %rd38, %rd39;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x540",
+            "instruction": "PC=0x540 (sass_ptxline/module-jo0Idq/guide.input.ptx:593) @%p3 bra $L__BB1_4;",
+            "issued": 1,
+            "lane_utilization": 0.0
+          },
+          {
+            "pc": "0x548",
+            "instruction": "PC=0x548 (sass_ptxline/module-jo0Idq/guide.input.ptx:597) ld.global.u64 %rd87, [%rd4+-8];",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x550",
+            "instruction": "PC=0x550 (sass_ptxline/module-jo0Idq/guide.input.ptx:602) ld.global.u64 %rd7, [%rd4];",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x558",
+            "instruction": "PC=0x558 (sass_ptxline/module-jo0Idq/guide.input.ptx:605) setp.eq.s64 %p4, %rd7, %rd87;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x560",
+            "instruction": "PC=0x560 (sass_ptxline/module-jo0Idq/guide.input.ptx:608) @%p4 bra $L__BB1_14;",
+            "issued": 1,
+            "lane_utilization": 0.0
+          },
+          {
+            "pc": "0x568",
+            "instruction": "PC=0x568 (sass_ptxline/module-jo0Idq/guide.input.ptx:612) setp.gt.s64 %p5, %rd7, %rd87;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x570",
+            "instruction": "PC=0x570 (sass_ptxline/module-jo0Idq/guide.input.ptx:615) @%p5 bra $L__BB1_7;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x580",
+            "instruction": "PC=0x580 (sass_ptxline/module-jo0Idq/guide.input.ptx:623) and.b32 %r7, %r1, 1;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x588",
+            "instruction": "PC=0x588 (sass_ptxline/module-jo0Idq/guide.input.ptx:629) cvta.to.global.u64 %rd40, %rd27;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x590",
+            "instruction": "PC=0x590 (sass_ptxline/module-jo0Idq/guide.input.ptx:632) mul.wide.s32 %rd41, %r1, 4;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x598",
+            "instruction": "PC=0x598 (sass_ptxline/module-jo0Idq/guide.input.ptx:626) cvt.u64.u32 %rd8, %r7;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x5a0",
+            "instruction": "PC=0x5a0 (sass_ptxline/module-jo0Idq/guide.input.ptx:635) add.s64 %rd42, %rd40, %rd41;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x5a8",
+            "instruction": "PC=0x5a8 (sass_ptxline/module-jo0Idq/guide.input.ptx:638) ld.global.f32 %f1, [%rd42];",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x5b0",
+            "instruction": "PC=0x5b0 (sass_ptxline/module-jo0Idq/guide.input.ptx:641) cvta.to.global.u64 %rd43, %rd26;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x5b8",
+            "instruction": "PC=0x5b8 (sass_ptxline/module-jo0Idq/guide.input.ptx:644) add.s64 %rd44, %rd43, %rd41;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x5c0",
+            "instruction": "PC=0x5c0 (sass_ptxline/module-jo0Idq/guide.input.ptx:647) ld.global.f32 %f2, [%rd44];",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x5c8",
+            "instruction": "PC=0x5c8 (sass_ptxline/module-jo0Idq/guide.input.ptx:650) sub.s64 %rd45, %rd7, %rd87;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x5d0",
+            "instruction": "PC=0x5d0 (sass_ptxline/module-jo0Idq/guide.input.ptx:659) mov.f32 %f218, 0f00000000;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x5d8",
+            "instruction": "PC=0x5d8 (sass_ptxline/module-jo0Idq/guide.input.ptx:662) mov.u64 %rd91, %rd87;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x5e0",
+            "instruction": "PC=0x5e0 (sass_ptxline/module-jo0Idq/guide.input.ptx:653) and.b64 %rd9, %rd45, 3;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x5e8",
+            "instruction": "PC=0x5e8 (sass_ptxline/module-jo0Idq/guide.input.ptx:665) mov.f32 %f217, %f218;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x5f0",
+            "instruction": "PC=0x5f0 (sass_ptxline/module-jo0Idq/guide.input.ptx:668) mov.f32 %f216, %f218;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x5f8",
+            "instruction": "PC=0x5f8 (sass_ptxline/module-jo0Idq/guide.input.ptx:671) mov.f32 %f215, %f218;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x600",
+            "instruction": "PC=0x600 (sass_ptxline/module-jo0Idq/guide.input.ptx:656) setp.eq.s64 %p6, %rd9, 0;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x608",
+            "instruction": "PC=0x608 (sass_ptxline/module-jo0Idq/guide.input.ptx:674) @%p6 bra $L__BB1_10;",
+            "issued": 1,
+            "lane_utilization": 0.3125
+          },
+          {
+            "pc": "0x610",
+            "instruction": "PC=0x610 (sass_ptxline/module-jo0Idq/guide.input.ptx:678) shl.b64 %rd46, %rd87, 3;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0x618",
+            "instruction": "PC=0x618 (sass_ptxline/module-jo0Idq/guide.input.ptx:684) neg.s64 %rd88, %rd9;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0x620",
+            "instruction": "PC=0x620 (sass_ptxline/module-jo0Idq/guide.input.ptx:687) mov.f32 %f218, 0f00000000;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0x628",
+            "instruction": "PC=0x628 (sass_ptxline/module-jo0Idq/guide.input.ptx:690) mov.u64 %rd91, %rd87;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0x630",
+            "instruction": "PC=0x630 (sass_ptxline/module-jo0Idq/guide.input.ptx:681) add.s64 %rd89, %rd2, %rd46;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0x638",
+            "instruction": "PC=0x638 (sass_ptxline/module-jo0Idq/guide.input.ptx:696) ld.global.u64 %rd47, [%rd89];",
+            "issued": 3,
+            "lane_utilization": 0.3541666666666667
+          },
+          {
+            "pc": "0x640",
+            "instruction": "PC=0x640 (sass_ptxline/module-jo0Idq/guide.input.ptx:699) shl.b64 %rd48, %rd47, 1;",
+            "issued": 3,
+            "lane_utilization": 0.3541666666666667
+          },
+          {
+            "pc": "0x648",
+            "instruction": "PC=0x648 (sass_ptxline/module-jo0Idq/guide.input.ptx:702) or.b64 %rd49, %rd48, %rd8;",
+            "issued": 3,
+            "lane_utilization": 0.3541666666666667
+          },
+          {
+            "pc": "0x650",
+            "instruction": "PC=0x650 (sass_ptxline/module-jo0Idq/guide.input.ptx:705) shl.b64 %rd50, %rd49, 2;",
+            "issued": 3,
+            "lane_utilization": 0.3541666666666667
+          },
+          {
+            "pc": "0x658",
+            "instruction": "PC=0x658 (sass_ptxline/module-jo0Idq/guide.input.ptx:708) add.s64 %rd51, %rd1, %rd50;",
+            "issued": 3,
+            "lane_utilization": 0.3541666666666667
+          },
+          {
+            "pc": "0x660",
+            "instruction": "PC=0x660 (sass_ptxline/module-jo0Idq/guide.input.ptx:711) ld.global.f32 %f45, [%rd51];",
+            "issued": 3,
+            "lane_utilization": 0.3541666666666667
+          },
+          {
+            "pc": "0x668",
+            "instruction": "PC=0x668 (sass_ptxline/module-jo0Idq/guide.input.ptx:774) sub.f32 %f64, %f2, %f45;",
+            "issued": 3,
+            "lane_utilization": 0.3541666666666667
+          },
+          {
+            "pc": "0x670",
+            "instruction": "PC=0x670 (sass_ptxline/module-jo0Idq/guide.input.ptx:720) mov.f32 %f48, 0f3F000000;",
+            "issued": 3,
+            "lane_utilization": 0.3541666666666667
+          },
+          {
+            "pc": "0x678",
+            "instruction": "PC=0x678 (sass_ptxline/module-jo0Idq/guide.input.ptx:723) mov.f32 %f49, 0f3BBB989D;",
+            "issued": 3,
+            "lane_utilization": 0.3541666666666667
+          },
+          {
+            "pc": "0x680",
+            "instruction": "PC=0x680 (sass_ptxline/module-jo0Idq/guide.input.ptx:777) mul.f32 %f65, %f64, %f31;",
+            "issued": 3,
+            "lane_utilization": 0.3541666666666667
+          },
+          {
+            "pc": "0x688",
+            "instruction": "PC=0x688 (sass_ptxline/module-jo0Idq/guide.input.ptx:780) fma.rn.f32 %f66, %f65, %f49, %f48;",
+            "issued": 3,
+            "lane_utilization": 0.3541666666666667
+          },
+          {
+            "pc": "0x690",
+            "instruction": "PC=0x690 (sass_ptxline/module-jo0Idq/guide.input.ptx:732) mov.f32 %f52, 0f4B400001;",
+            "issued": 3,
+            "lane_utilization": 0.3541666666666667
+          },
+          {
+            "pc": "0x698",
+            "instruction": "PC=0x698 (sass_ptxline/module-jo0Idq/guide.input.ptx:735) mov.f32 %f53, 0f437C0000;",
+            "issued": 3,
+            "lane_utilization": 0.3541666666666667
+          },
+          {
+            "pc": "0x6a0",
+            "instruction": "PC=0x6a0 (sass_ptxline/module-jo0Idq/guide.input.ptx:783) cvt.sat.f32.f32 %f67, %f66;",
+            "issued": 3,
+            "lane_utilization": 0.3541666666666667
+          },
+          {
+            "pc": "0x6a8",
+            "instruction": "PC=0x6a8 (sass_ptxline/module-jo0Idq/guide.input.ptx:786) fma.rm.f32 %f68, %f67, %f53, %f52;",
+            "issued": 3,
+            "lane_utilization": 0.3541666666666667
+          },
+          {
+            "pc": "0x6b0",
+            "instruction": "PC=0x6b0 (sass_ptxline/module-jo0Idq/guide.input.ptx:789) add.f32 %f69, %f68, 0fCB40007F;",
+            "issued": 3,
+            "lane_utilization": 0.3541666666666667
+          },
+          {
+            "pc": "0x6b8",
+            "instruction": "PC=0x6b8 (sass_ptxline/module-jo0Idq/guide.input.ptx:747) mov.f32 %f57, 0f3FB8AA3B;",
+            "issued": 3,
+            "lane_utilization": 0.3541666666666667
+          },
+          {
+            "pc": "0x6c0",
+            "instruction": "PC=0x6c0 (sass_ptxline/module-jo0Idq/guide.input.ptx:792) neg.f32 %f70, %f69;",
+            "issued": 3,
+            "lane_utilization": 0.3541666666666667
+          },
+          {
+            "pc": "0x6c8",
+            "instruction": "PC=0x6c8 (sass_ptxline/module-jo0Idq/guide.input.ptx:753) mov.f32 %f59, 0f32A57060;",
+            "issued": 3,
+            "lane_utilization": 0.3541666666666667
+          },
+          {
+            "pc": "0x6d0",
+            "instruction": "PC=0x6d0 (sass_ptxline/module-jo0Idq/guide.input.ptx:795) fma.rn.f32 %f71, %f65, %f57, %f70;",
+            "issued": 3,
+            "lane_utilization": 0.3541666666666667
+          },
+          {
+            "pc": "0x6d8",
+            "instruction": "PC=0x6d8 (sass_ptxline/module-jo0Idq/guide.input.ptx:798) fma.rn.f32 %f72, %f65, %f59, %f71;",
+            "issued": 3,
+            "lane_utilization": 0.3541666666666667
+          },
+          {
+            "pc": "0x6e0",
+            "instruction": "PC=0x6e0 (sass_ptxline/module-jo0Idq/guide.input.ptx:810) ex2.approx.ftz.f32 %f74, %f72;",
+            "issued": 3,
+            "lane_utilization": 0.3541666666666667
+          },
+          {
+            "pc": "0x6e8",
+            "instruction": "PC=0x6e8 (sass_ptxline/module-jo0Idq/guide.input.ptx:714) sub.f32 %f46, %f45, %f1;",
+            "issued": 3,
+            "lane_utilization": 0.3541666666666667
+          },
+          {
+            "pc": "0x6f0",
+            "instruction": "PC=0x6f0 (sass_ptxline/module-jo0Idq/guide.input.ptx:717) mul.f32 %f47, %f46, %f31;",
+            "issued": 3,
+            "lane_utilization": 0.3541666666666667
+          },
+          {
+            "pc": "0x6f8",
+            "instruction": "PC=0x6f8 (sass_ptxline/module-jo0Idq/guide.input.ptx:726) fma.rn.f32 %f50, %f47, %f49, %f48;",
+            "issued": 3,
+            "lane_utilization": 0.3541666666666667
+          },
+          {
+            "pc": "0x700",
+            "instruction": "PC=0x700 (sass_ptxline/module-jo0Idq/guide.input.ptx:729) cvt.sat.f32.f32 %f51, %f50;",
+            "issued": 3,
+            "lane_utilization": 0.3541666666666667
+          },
+          {
+            "pc": "0x708",
+            "instruction": "PC=0x708 (sass_ptxline/module-jo0Idq/guide.input.ptx:738) fma.rm.f32 %f54, %f51, %f53, %f52;",
+            "issued": 3,
+            "lane_utilization": 0.3541666666666667
+          },
+          {
+            "pc": "0x710",
+            "instruction": "PC=0x710 (sass_ptxline/module-jo0Idq/guide.input.ptx:741) add.f32 %f55, %f54, 0fCB40007F;",
+            "issued": 3,
+            "lane_utilization": 0.3541666666666667
+          },
+          {
+            "pc": "0x718",
+            "instruction": "PC=0x718 (sass_ptxline/module-jo0Idq/guide.input.ptx:744) neg.f32 %f56, %f55;",
+            "issued": 3,
+            "lane_utilization": 0.3541666666666667
+          },
+          {
+            "pc": "0x720",
+            "instruction": "PC=0x720 (sass_ptxline/module-jo0Idq/guide.input.ptx:750) fma.rn.f32 %f58, %f47, %f57, %f56;",
+            "issued": 3,
+            "lane_utilization": 0.3541666666666667
+          },
+          {
+            "pc": "0x728",
+            "instruction": "PC=0x728 (sass_ptxline/module-jo0Idq/guide.input.ptx:756) fma.rn.f32 %f60, %f47, %f59, %f58;",
+            "issued": 3,
+            "lane_utilization": 0.3541666666666667
+          },
+          {
+            "pc": "0x730",
+            "instruction": "PC=0x730 (sass_ptxline/module-jo0Idq/guide.input.ptx:768) ex2.approx.ftz.f32 %f62, %f60;",
+            "issued": 3,
+            "lane_utilization": 0.3541666666666667
+          },
+          {
+            "pc": "0x738",
+            "instruction": "PC=0x738 (sass_ptxline/module-jo0Idq/guide.input.ptx:762) shl.b32 %r9, %r8, 23;",
+            "issued": 3,
+            "lane_utilization": 0.3541666666666667
+          },
+          {
+            "pc": "0x740",
+            "instruction": "PC=0x740 (sass_ptxline/module-jo0Idq/guide.input.ptx:804) shl.b32 %r11, %r10, 23;",
+            "issued": 3,
+            "lane_utilization": 0.3541666666666667
+          },
+          {
+            "pc": "0x748",
+            "instruction": "PC=0x748 (sass_ptxline/module-jo0Idq/guide.input.ptx:834) add.s64 %rd88, %rd88, 1;",
+            "issued": 3,
+            "lane_utilization": 0.3541666666666667
+          },
+          {
+            "pc": "0x750",
+            "instruction": "PC=0x750 (sass_ptxline/module-jo0Idq/guide.input.ptx:828) add.s64 %rd91, %rd91, 1;",
+            "issued": 3,
+            "lane_utilization": 0.3541666666666667
+          },
+          {
+            "pc": "0x758",
+            "instruction": "PC=0x758 (sass_ptxline/module-jo0Idq/guide.input.ptx:831) add.s64 %rd89, %rd89, 8;",
+            "issued": 3,
+            "lane_utilization": 0.3541666666666667
+          },
+          {
+            "pc": "0x760",
+            "instruction": "PC=0x760 (sass_ptxline/module-jo0Idq/guide.input.ptx:837) setp.ne.s64 %p7, %rd88, 0;",
+            "issued": 3,
+            "lane_utilization": 0.3541666666666667
+          },
+          {
+            "pc": "0x768",
+            "instruction": "PC=0x768 (sass_ptxline/module-jo0Idq/guide.input.ptx:771) mul.f32 %f63, %f62, %f61;",
+            "issued": 3,
+            "lane_utilization": 0.3541666666666667
+          },
+          {
+            "pc": "0x770",
+            "instruction": "PC=0x770 (sass_ptxline/module-jo0Idq/guide.input.ptx:813) mul.f32 %f75, %f74, %f73;",
+            "issued": 3,
+            "lane_utilization": 0.3541666666666667
+          },
+          {
+            "pc": "0x778",
+            "instruction": "PC=0x778 (sass_ptxline/module-jo0Idq/guide.input.ptx:816) fma.rn.f32 %f215, %f45, %f63, %f215;",
+            "issued": 3,
+            "lane_utilization": 0.3541666666666667
+          },
+          {
+            "pc": "0x780",
+            "instruction": "PC=0x780 (sass_ptxline/module-jo0Idq/guide.input.ptx:819) fma.rn.f32 %f216, %f45, %f75, %f216;",
+            "issued": 3,
+            "lane_utilization": 0.3541666666666667
+          },
+          {
+            "pc": "0x788",
+            "instruction": "PC=0x788 (sass_ptxline/module-jo0Idq/guide.input.ptx:822) add.f32 %f217, %f217, %f63;",
+            "issued": 3,
+            "lane_utilization": 0.3541666666666667
+          },
+          {
+            "pc": "0x790",
+            "instruction": "PC=0x790 (sass_ptxline/module-jo0Idq/guide.input.ptx:825) add.f32 %f218, %f218, %f75;",
+            "issued": 3,
+            "lane_utilization": 0.3541666666666667
+          },
+          {
+            "pc": "0x798",
+            "instruction": "PC=0x798 (sass_ptxline/module-jo0Idq/guide.input.ptx:840) @%p7 bra $L__BB1_9;",
+            "issued": 3,
+            "lane_utilization": 0.125
+          },
+          {
+            "pc": "0x7a0",
+            "instruction": "PC=0x7a0 (sass_ptxline/module-jo0Idq/guide.input.ptx:845) not.b64 %rd52, %rd87;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x7a8",
+            "instruction": "PC=0x7a8 (sass_ptxline/module-jo0Idq/guide.input.ptx:848) add.s64 %rd53, %rd7, %rd52;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x7b0",
+            "instruction": "PC=0x7b0 (sass_ptxline/module-jo0Idq/guide.input.ptx:851) setp.lt.u64 %p8, %rd53, 3;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x7b8",
+            "instruction": "PC=0x7b8 (sass_ptxline/module-jo0Idq/guide.input.ptx:854) @%p8 bra $L__BB1_13;",
+            "issued": 1,
+            "lane_utilization": 0.3125
+          },
+          {
+            "pc": "0x7c0",
+            "instruction": "PC=0x7c0 (sass_ptxline/module-jo0Idq/guide.input.ptx:858) shl.b64 %rd54, %rd91, 3;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0x7c8",
+            "instruction": "PC=0x7c8 (sass_ptxline/module-jo0Idq/guide.input.ptx:861) add.s64 %rd55, %rd2, %rd54;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0x7d0",
+            "instruction": "PC=0x7d0 (sass_ptxline/module-jo0Idq/guide.input.ptx:864) add.s64 %rd92, %rd55, 16;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0x7d8",
+            "instruction": "PC=0x7d8 (sass_ptxline/module-jo0Idq/guide.input.ptx:869) ld.global.u64 %rd56, [%rd92+-16];",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0x7e0",
+            "instruction": "PC=0x7e0 (sass_ptxline/module-jo0Idq/guide.input.ptx:872) shl.b64 %rd57, %rd56, 1;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0x7e8",
+            "instruction": "PC=0x7e8 (sass_ptxline/module-jo0Idq/guide.input.ptx:875) or.b64 %rd58, %rd57, %rd8;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0x7f0",
+            "instruction": "PC=0x7f0 (sass_ptxline/module-jo0Idq/guide.input.ptx:878) shl.b64 %rd59, %rd58, 2;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0x7f8",
+            "instruction": "PC=0x7f8 (sass_ptxline/module-jo0Idq/guide.input.ptx:881) add.s64 %rd60, %rd1, %rd59;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0x800",
+            "instruction": "PC=0x800 (sass_ptxline/module-jo0Idq/guide.input.ptx:884) ld.global.f32 %f76, [%rd60];",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0x808",
+            "instruction": "PC=0x808 (sass_ptxline/module-jo0Idq/guide.input.ptx:887) sub.f32 %f77, %f76, %f1;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0x810",
+            "instruction": "PC=0x810 (sass_ptxline/module-jo0Idq/guide.input.ptx:893) mov.f32 %f79, 0f3F000000;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0x818",
+            "instruction": "PC=0x818 (sass_ptxline/module-jo0Idq/guide.input.ptx:890) mul.f32 %f78, %f77, %f31;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0x820",
+            "instruction": "PC=0x820 (sass_ptxline/module-jo0Idq/guide.input.ptx:896) mov.f32 %f80, 0f3BBB989D;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0x828",
+            "instruction": "PC=0x828 (sass_ptxline/module-jo0Idq/guide.input.ptx:899) fma.rn.f32 %f81, %f78, %f80, %f79;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0x830",
+            "instruction": "PC=0x830 (sass_ptxline/module-jo0Idq/guide.input.ptx:905) mov.f32 %f83, 0f4B400001;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0x838",
+            "instruction": "PC=0x838 (sass_ptxline/module-jo0Idq/guide.input.ptx:902) cvt.sat.f32.f32 %f82, %f81;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0x840",
+            "instruction": "PC=0x840 (sass_ptxline/module-jo0Idq/guide.input.ptx:908) mov.f32 %f84, 0f437C0000;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0x848",
+            "instruction": "PC=0x848 (sass_ptxline/module-jo0Idq/guide.input.ptx:911) fma.rm.f32 %f85, %f82, %f84, %f83;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0x850",
+            "instruction": "PC=0x850 (sass_ptxline/module-jo0Idq/guide.input.ptx:914) add.f32 %f86, %f85, 0fCB40007F;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0x858",
+            "instruction": "PC=0x858 (sass_ptxline/module-jo0Idq/guide.input.ptx:920) mov.f32 %f88, 0f3FB8AA3B;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0x860",
+            "instruction": "PC=0x860 (sass_ptxline/module-jo0Idq/guide.input.ptx:917) neg.f32 %f87, %f86;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0x868",
+            "instruction": "PC=0x868 (sass_ptxline/module-jo0Idq/guide.input.ptx:926) mov.f32 %f90, 0f32A57060;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0x870",
+            "instruction": "PC=0x870 (sass_ptxline/module-jo0Idq/guide.input.ptx:923) fma.rn.f32 %f89, %f78, %f88, %f87;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0x878",
+            "instruction": "PC=0x878 (sass_ptxline/module-jo0Idq/guide.input.ptx:929) fma.rn.f32 %f91, %f78, %f90, %f89;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0x880",
+            "instruction": "PC=0x880 (sass_ptxline/module-jo0Idq/guide.input.ptx:941) ex2.approx.ftz.f32 %f93, %f91;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0x888",
+            "instruction": "PC=0x888 (sass_ptxline/module-jo0Idq/guide.input.ptx:947) sub.f32 %f95, %f2, %f76;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0x890",
+            "instruction": "PC=0x890 (sass_ptxline/module-jo0Idq/guide.input.ptx:950) mul.f32 %f96, %f95, %f31;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0x898",
+            "instruction": "PC=0x898 (sass_ptxline/module-jo0Idq/guide.input.ptx:953) fma.rn.f32 %f97, %f96, %f80, %f79;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0x8a0",
+            "instruction": "PC=0x8a0 (sass_ptxline/module-jo0Idq/guide.input.ptx:956) cvt.sat.f32.f32 %f98, %f97;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0x8a8",
+            "instruction": "PC=0x8a8 (sass_ptxline/module-jo0Idq/guide.input.ptx:959) fma.rm.f32 %f99, %f98, %f84, %f83;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0x8b0",
+            "instruction": "PC=0x8b0 (sass_ptxline/module-jo0Idq/guide.input.ptx:962) add.f32 %f100, %f99, 0fCB40007F;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0x8b8",
+            "instruction": "PC=0x8b8 (sass_ptxline/module-jo0Idq/guide.input.ptx:965) neg.f32 %f101, %f100;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0x8c0",
+            "instruction": "PC=0x8c0 (sass_ptxline/module-jo0Idq/guide.input.ptx:968) fma.rn.f32 %f102, %f96, %f88, %f101;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0x8c8",
+            "instruction": "PC=0x8c8 (sass_ptxline/module-jo0Idq/guide.input.ptx:971) fma.rn.f32 %f103, %f96, %f90, %f102;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0x8d0",
+            "instruction": "PC=0x8d0 (sass_ptxline/module-jo0Idq/guide.input.ptx:983) ex2.approx.ftz.f32 %f105, %f103;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0x8d8",
+            "instruction": "PC=0x8d8 (sass_ptxline/module-jo0Idq/guide.input.ptx:935) shl.b32 %r13, %r12, 23;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0x8e0",
+            "instruction": "PC=0x8e0 (sass_ptxline/module-jo0Idq/guide.input.ptx:977) shl.b32 %r15, %r14, 23;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0x8e8",
+            "instruction": "PC=0x8e8 (sass_ptxline/module-jo0Idq/guide.input.ptx:944) mul.f32 %f94, %f93, %f92;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0x8f0",
+            "instruction": "PC=0x8f0 (sass_ptxline/module-jo0Idq/guide.input.ptx:986) mul.f32 %f106, %f105, %f104;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0x8f8",
+            "instruction": "PC=0x8f8 (sass_ptxline/module-jo0Idq/guide.input.ptx:989) fma.rn.f32 %f107, %f76, %f94, %f215;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0x900",
+            "instruction": "PC=0x900 (sass_ptxline/module-jo0Idq/guide.input.ptx:992) fma.rn.f32 %f108, %f76, %f106, %f216;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0x908",
+            "instruction": "PC=0x908 (sass_ptxline/module-jo0Idq/guide.input.ptx:995) add.f32 %f109, %f217, %f94;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0x910",
+            "instruction": "PC=0x910 (sass_ptxline/module-jo0Idq/guide.input.ptx:998) add.f32 %f110, %f218, %f106;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0x918",
+            "instruction": "PC=0x918 (sass_ptxline/module-jo0Idq/guide.input.ptx:1001) ld.global.u64 %rd61, [%rd92+-8];",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0x920",
+            "instruction": "PC=0x920 (sass_ptxline/module-jo0Idq/guide.input.ptx:1004) shl.b64 %rd62, %rd61, 1;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0x928",
+            "instruction": "PC=0x928 (sass_ptxline/module-jo0Idq/guide.input.ptx:1007) or.b64 %rd63, %rd62, %rd8;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0x930",
+            "instruction": "PC=0x930 (sass_ptxline/module-jo0Idq/guide.input.ptx:1010) shl.b64 %rd64, %rd63, 2;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0x938",
+            "instruction": "PC=0x938 (sass_ptxline/module-jo0Idq/guide.input.ptx:1013) add.s64 %rd65, %rd1, %rd64;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0x940",
+            "instruction": "PC=0x940 (sass_ptxline/module-jo0Idq/guide.input.ptx:1016) ld.global.f32 %f111, [%rd65];",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0x948",
+            "instruction": "PC=0x948 (sass_ptxline/module-jo0Idq/guide.input.ptx:1061) sub.f32 %f124, %f2, %f111;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0x950",
+            "instruction": "PC=0x950 (sass_ptxline/module-jo0Idq/guide.input.ptx:1064) mul.f32 %f125, %f124, %f31;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0x958",
+            "instruction": "PC=0x958 (sass_ptxline/module-jo0Idq/guide.input.ptx:1067) fma.rn.f32 %f126, %f125, %f80, %f79;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0x960",
+            "instruction": "PC=0x960 (sass_ptxline/module-jo0Idq/guide.input.ptx:1070) cvt.sat.f32.f32 %f127, %f126;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0x968",
+            "instruction": "PC=0x968 (sass_ptxline/module-jo0Idq/guide.input.ptx:1073) fma.rm.f32 %f128, %f127, %f84, %f83;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0x970",
+            "instruction": "PC=0x970 (sass_ptxline/module-jo0Idq/guide.input.ptx:1076) add.f32 %f129, %f128, 0fCB40007F;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0x978",
+            "instruction": "PC=0x978 (sass_ptxline/module-jo0Idq/guide.input.ptx:1079) neg.f32 %f130, %f129;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0x980",
+            "instruction": "PC=0x980 (sass_ptxline/module-jo0Idq/guide.input.ptx:1082) fma.rn.f32 %f131, %f125, %f88, %f130;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0x988",
+            "instruction": "PC=0x988 (sass_ptxline/module-jo0Idq/guide.input.ptx:1085) fma.rn.f32 %f132, %f125, %f90, %f131;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0x990",
+            "instruction": "PC=0x990 (sass_ptxline/module-jo0Idq/guide.input.ptx:1097) ex2.approx.ftz.f32 %f134, %f132;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0x998",
+            "instruction": "PC=0x998 (sass_ptxline/module-jo0Idq/guide.input.ptx:1019) sub.f32 %f112, %f111, %f1;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0x9a0",
+            "instruction": "PC=0x9a0 (sass_ptxline/module-jo0Idq/guide.input.ptx:1022) mul.f32 %f113, %f112, %f31;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0x9a8",
+            "instruction": "PC=0x9a8 (sass_ptxline/module-jo0Idq/guide.input.ptx:1025) fma.rn.f32 %f114, %f113, %f80, %f79;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0x9b0",
+            "instruction": "PC=0x9b0 (sass_ptxline/module-jo0Idq/guide.input.ptx:1028) cvt.sat.f32.f32 %f115, %f114;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0x9b8",
+            "instruction": "PC=0x9b8 (sass_ptxline/module-jo0Idq/guide.input.ptx:1031) fma.rm.f32 %f116, %f115, %f84, %f83;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0x9c0",
+            "instruction": "PC=0x9c0 (sass_ptxline/module-jo0Idq/guide.input.ptx:1034) add.f32 %f117, %f116, 0fCB40007F;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0x9c8",
+            "instruction": "PC=0x9c8 (sass_ptxline/module-jo0Idq/guide.input.ptx:1037) neg.f32 %f118, %f117;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0x9d0",
+            "instruction": "PC=0x9d0 (sass_ptxline/module-jo0Idq/guide.input.ptx:1040) fma.rn.f32 %f119, %f113, %f88, %f118;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0x9d8",
+            "instruction": "PC=0x9d8 (sass_ptxline/module-jo0Idq/guide.input.ptx:1043) fma.rn.f32 %f120, %f113, %f90, %f119;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0x9e0",
+            "instruction": "PC=0x9e0 (sass_ptxline/module-jo0Idq/guide.input.ptx:1055) ex2.approx.ftz.f32 %f122, %f120;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0x9e8",
+            "instruction": "PC=0x9e8 (sass_ptxline/module-jo0Idq/guide.input.ptx:1049) shl.b32 %r17, %r16, 23;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0x9f0",
+            "instruction": "PC=0x9f0 (sass_ptxline/module-jo0Idq/guide.input.ptx:1091) shl.b32 %r19, %r18, 23;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0x9f8",
+            "instruction": "PC=0x9f8 (sass_ptxline/module-jo0Idq/guide.input.ptx:1058) mul.f32 %f123, %f122, %f121;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0xa00",
+            "instruction": "PC=0xa00 (sass_ptxline/module-jo0Idq/guide.input.ptx:1100) mul.f32 %f135, %f134, %f133;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0xa08",
+            "instruction": "PC=0xa08 (sass_ptxline/module-jo0Idq/guide.input.ptx:1103) fma.rn.f32 %f136, %f111, %f123, %f107;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0xa10",
+            "instruction": "PC=0xa10 (sass_ptxline/module-jo0Idq/guide.input.ptx:1106) fma.rn.f32 %f137, %f111, %f135, %f108;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0xa18",
+            "instruction": "PC=0xa18 (sass_ptxline/module-jo0Idq/guide.input.ptx:1109) add.f32 %f138, %f109, %f123;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0xa20",
+            "instruction": "PC=0xa20 (sass_ptxline/module-jo0Idq/guide.input.ptx:1112) add.f32 %f139, %f110, %f135;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0xa28",
+            "instruction": "PC=0xa28 (sass_ptxline/module-jo0Idq/guide.input.ptx:1115) ld.global.u64 %rd66, [%rd92];",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0xa30",
+            "instruction": "PC=0xa30 (sass_ptxline/module-jo0Idq/guide.input.ptx:1118) shl.b64 %rd67, %rd66, 1;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0xa38",
+            "instruction": "PC=0xa38 (sass_ptxline/module-jo0Idq/guide.input.ptx:1121) or.b64 %rd68, %rd67, %rd8;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0xa40",
+            "instruction": "PC=0xa40 (sass_ptxline/module-jo0Idq/guide.input.ptx:1124) shl.b64 %rd69, %rd68, 2;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0xa48",
+            "instruction": "PC=0xa48 (sass_ptxline/module-jo0Idq/guide.input.ptx:1127) add.s64 %rd70, %rd1, %rd69;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0xa50",
+            "instruction": "PC=0xa50 (sass_ptxline/module-jo0Idq/guide.input.ptx:1130) ld.global.f32 %f140, [%rd70];",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0xa58",
+            "instruction": "PC=0xa58 (sass_ptxline/module-jo0Idq/guide.input.ptx:1133) sub.f32 %f141, %f140, %f1;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0xa60",
+            "instruction": "PC=0xa60 (sass_ptxline/module-jo0Idq/guide.input.ptx:1136) mul.f32 %f142, %f141, %f31;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0xa68",
+            "instruction": "PC=0xa68 (sass_ptxline/module-jo0Idq/guide.input.ptx:1139) fma.rn.f32 %f143, %f142, %f80, %f79;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0xa70",
+            "instruction": "PC=0xa70 (sass_ptxline/module-jo0Idq/guide.input.ptx:1142) cvt.sat.f32.f32 %f144, %f143;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0xa78",
+            "instruction": "PC=0xa78 (sass_ptxline/module-jo0Idq/guide.input.ptx:1145) fma.rm.f32 %f145, %f144, %f84, %f83;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0xa80",
+            "instruction": "PC=0xa80 (sass_ptxline/module-jo0Idq/guide.input.ptx:1148) add.f32 %f146, %f145, 0fCB40007F;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0xa88",
+            "instruction": "PC=0xa88 (sass_ptxline/module-jo0Idq/guide.input.ptx:1151) neg.f32 %f147, %f146;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0xa90",
+            "instruction": "PC=0xa90 (sass_ptxline/module-jo0Idq/guide.input.ptx:1154) fma.rn.f32 %f148, %f142, %f88, %f147;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0xa98",
+            "instruction": "PC=0xa98 (sass_ptxline/module-jo0Idq/guide.input.ptx:1157) fma.rn.f32 %f149, %f142, %f90, %f148;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0xaa0",
+            "instruction": "PC=0xaa0 (sass_ptxline/module-jo0Idq/guide.input.ptx:1169) ex2.approx.ftz.f32 %f151, %f149;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0xaa8",
+            "instruction": "PC=0xaa8 (sass_ptxline/module-jo0Idq/guide.input.ptx:1175) sub.f32 %f153, %f2, %f140;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0xab0",
+            "instruction": "PC=0xab0 (sass_ptxline/module-jo0Idq/guide.input.ptx:1178) mul.f32 %f154, %f153, %f31;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0xab8",
+            "instruction": "PC=0xab8 (sass_ptxline/module-jo0Idq/guide.input.ptx:1181) fma.rn.f32 %f155, %f154, %f80, %f79;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0xac0",
+            "instruction": "PC=0xac0 (sass_ptxline/module-jo0Idq/guide.input.ptx:1184) cvt.sat.f32.f32 %f156, %f155;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0xac8",
+            "instruction": "PC=0xac8 (sass_ptxline/module-jo0Idq/guide.input.ptx:1187) fma.rm.f32 %f157, %f156, %f84, %f83;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0xad0",
+            "instruction": "PC=0xad0 (sass_ptxline/module-jo0Idq/guide.input.ptx:1190) add.f32 %f158, %f157, 0fCB40007F;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0xad8",
+            "instruction": "PC=0xad8 (sass_ptxline/module-jo0Idq/guide.input.ptx:1193) neg.f32 %f159, %f158;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0xae0",
+            "instruction": "PC=0xae0 (sass_ptxline/module-jo0Idq/guide.input.ptx:1196) fma.rn.f32 %f160, %f154, %f88, %f159;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0xae8",
+            "instruction": "PC=0xae8 (sass_ptxline/module-jo0Idq/guide.input.ptx:1199) fma.rn.f32 %f161, %f154, %f90, %f160;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0xaf0",
+            "instruction": "PC=0xaf0 (sass_ptxline/module-jo0Idq/guide.input.ptx:1211) ex2.approx.ftz.f32 %f163, %f161;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0xaf8",
+            "instruction": "PC=0xaf8 (sass_ptxline/module-jo0Idq/guide.input.ptx:1163) shl.b32 %r21, %r20, 23;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0xb00",
+            "instruction": "PC=0xb00 (sass_ptxline/module-jo0Idq/guide.input.ptx:1205) shl.b32 %r23, %r22, 23;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0xb08",
+            "instruction": "PC=0xb08 (sass_ptxline/module-jo0Idq/guide.input.ptx:1172) mul.f32 %f152, %f151, %f150;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0xb10",
+            "instruction": "PC=0xb10 (sass_ptxline/module-jo0Idq/guide.input.ptx:1214) mul.f32 %f164, %f163, %f162;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0xb18",
+            "instruction": "PC=0xb18 (sass_ptxline/module-jo0Idq/guide.input.ptx:1217) fma.rn.f32 %f165, %f140, %f152, %f136;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0xb20",
+            "instruction": "PC=0xb20 (sass_ptxline/module-jo0Idq/guide.input.ptx:1220) fma.rn.f32 %f166, %f140, %f164, %f137;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0xb28",
+            "instruction": "PC=0xb28 (sass_ptxline/module-jo0Idq/guide.input.ptx:1223) add.f32 %f167, %f138, %f152;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0xb30",
+            "instruction": "PC=0xb30 (sass_ptxline/module-jo0Idq/guide.input.ptx:1226) add.f32 %f168, %f139, %f164;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0xb38",
+            "instruction": "PC=0xb38 (sass_ptxline/module-jo0Idq/guide.input.ptx:1229) ld.global.u64 %rd71, [%rd92+8];",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0xb40",
+            "instruction": "PC=0xb40 (sass_ptxline/module-jo0Idq/guide.input.ptx:1232) shl.b64 %rd72, %rd71, 1;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0xb48",
+            "instruction": "PC=0xb48 (sass_ptxline/module-jo0Idq/guide.input.ptx:1235) or.b64 %rd73, %rd72, %rd8;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0xb50",
+            "instruction": "PC=0xb50 (sass_ptxline/module-jo0Idq/guide.input.ptx:1238) shl.b64 %rd74, %rd73, 2;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0xb58",
+            "instruction": "PC=0xb58 (sass_ptxline/module-jo0Idq/guide.input.ptx:1241) add.s64 %rd75, %rd1, %rd74;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0xb60",
+            "instruction": "PC=0xb60 (sass_ptxline/module-jo0Idq/guide.input.ptx:1244) ld.global.f32 %f169, [%rd75];",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0xb68",
+            "instruction": "PC=0xb68 (sass_ptxline/module-jo0Idq/guide.input.ptx:1247) sub.f32 %f170, %f169, %f1;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0xb70",
+            "instruction": "PC=0xb70 (sass_ptxline/module-jo0Idq/guide.input.ptx:1250) mul.f32 %f171, %f170, %f31;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0xb78",
+            "instruction": "PC=0xb78 (sass_ptxline/module-jo0Idq/guide.input.ptx:1253) fma.rn.f32 %f172, %f171, %f80, %f79;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0xb80",
+            "instruction": "PC=0xb80 (sass_ptxline/module-jo0Idq/guide.input.ptx:1256) cvt.sat.f32.f32 %f173, %f172;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0xb88",
+            "instruction": "PC=0xb88 (sass_ptxline/module-jo0Idq/guide.input.ptx:1259) fma.rm.f32 %f174, %f173, %f84, %f83;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0xb90",
+            "instruction": "PC=0xb90 (sass_ptxline/module-jo0Idq/guide.input.ptx:1262) add.f32 %f175, %f174, 0fCB40007F;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0xb98",
+            "instruction": "PC=0xb98 (sass_ptxline/module-jo0Idq/guide.input.ptx:1265) neg.f32 %f176, %f175;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0xba0",
+            "instruction": "PC=0xba0 (sass_ptxline/module-jo0Idq/guide.input.ptx:1268) fma.rn.f32 %f177, %f171, %f88, %f176;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0xba8",
+            "instruction": "PC=0xba8 (sass_ptxline/module-jo0Idq/guide.input.ptx:1271) fma.rn.f32 %f178, %f171, %f90, %f177;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0xbb0",
+            "instruction": "PC=0xbb0 (sass_ptxline/module-jo0Idq/guide.input.ptx:1283) ex2.approx.ftz.f32 %f180, %f178;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0xbb8",
+            "instruction": "PC=0xbb8 (sass_ptxline/module-jo0Idq/guide.input.ptx:1289) sub.f32 %f182, %f2, %f169;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0xbc0",
+            "instruction": "PC=0xbc0 (sass_ptxline/module-jo0Idq/guide.input.ptx:1292) mul.f32 %f183, %f182, %f31;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0xbc8",
+            "instruction": "PC=0xbc8 (sass_ptxline/module-jo0Idq/guide.input.ptx:1295) fma.rn.f32 %f184, %f183, %f80, %f79;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0xbd0",
+            "instruction": "PC=0xbd0 (sass_ptxline/module-jo0Idq/guide.input.ptx:1298) cvt.sat.f32.f32 %f185, %f184;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0xbd8",
+            "instruction": "PC=0xbd8 (sass_ptxline/module-jo0Idq/guide.input.ptx:1301) fma.rm.f32 %f186, %f185, %f84, %f83;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0xbe0",
+            "instruction": "PC=0xbe0 (sass_ptxline/module-jo0Idq/guide.input.ptx:1304) add.f32 %f187, %f186, 0fCB40007F;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0xbe8",
+            "instruction": "PC=0xbe8 (sass_ptxline/module-jo0Idq/guide.input.ptx:1307) neg.f32 %f188, %f187;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0xbf0",
+            "instruction": "PC=0xbf0 (sass_ptxline/module-jo0Idq/guide.input.ptx:1310) fma.rn.f32 %f189, %f183, %f88, %f188;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0xbf8",
+            "instruction": "PC=0xbf8 (sass_ptxline/module-jo0Idq/guide.input.ptx:1313) fma.rn.f32 %f190, %f183, %f90, %f189;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0xc00",
+            "instruction": "PC=0xc00 (sass_ptxline/module-jo0Idq/guide.input.ptx:1325) ex2.approx.ftz.f32 %f192, %f190;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0xc08",
+            "instruction": "PC=0xc08 (sass_ptxline/module-jo0Idq/guide.input.ptx:1277) shl.b32 %r25, %r24, 23;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0xc10",
+            "instruction": "PC=0xc10 (sass_ptxline/module-jo0Idq/guide.input.ptx:1319) shl.b32 %r27, %r26, 23;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0xc18",
+            "instruction": "PC=0xc18 (sass_ptxline/module-jo0Idq/guide.input.ptx:1346) add.s64 %rd91, %rd91, 4;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0xc20",
+            "instruction": "PC=0xc20 (sass_ptxline/module-jo0Idq/guide.input.ptx:1343) add.s64 %rd92, %rd92, 32;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0xc28",
+            "instruction": "PC=0xc28 (sass_ptxline/module-jo0Idq/guide.input.ptx:1349) setp.lt.s64 %p9, %rd91, %rd7;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0xc30",
+            "instruction": "PC=0xc30 (sass_ptxline/module-jo0Idq/guide.input.ptx:1286) mul.f32 %f181, %f180, %f179;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0xc38",
+            "instruction": "PC=0xc38 (sass_ptxline/module-jo0Idq/guide.input.ptx:1328) mul.f32 %f193, %f192, %f191;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0xc40",
+            "instruction": "PC=0xc40 (sass_ptxline/module-jo0Idq/guide.input.ptx:1331) fma.rn.f32 %f215, %f169, %f181, %f165;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0xc48",
+            "instruction": "PC=0xc48 (sass_ptxline/module-jo0Idq/guide.input.ptx:1334) fma.rn.f32 %f216, %f169, %f193, %f166;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0xc50",
+            "instruction": "PC=0xc50 (sass_ptxline/module-jo0Idq/guide.input.ptx:1337) add.f32 %f217, %f167, %f181;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0xc58",
+            "instruction": "PC=0xc58 (sass_ptxline/module-jo0Idq/guide.input.ptx:1340) add.f32 %f218, %f168, %f193;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0xc60",
+            "instruction": "PC=0xc60 (sass_ptxline/module-jo0Idq/guide.input.ptx:1352) @%p9 bra $L__BB1_12;",
+            "issued": 1,
+            "lane_utilization": 0.0
+          },
+          {
+            "pc": "0xc68",
+            "instruction": "PC=0xc68 (sass_ptxline/module-jo0Idq/guide.input.ptx:1355) bra.uni $L__BB1_13;",
+            "issued": 1,
+            "lane_utilization": 0.6875
+          },
+          {
+            "pc": "0xc90",
+            "instruction": "PC=0xc90 (sass_ptxline/module-jo0Idq/guide.input.ptx:1374) rcp.rn.f32 %f194, %f217;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0xc98",
+            "instruction": "PC=0xc98 (sass_ptxline/module-jo0Idq/guide.input.ptx:1386) cvta.to.global.u64 %rd76, %rd28;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0xca0",
+            "instruction": "PC=0xca0 (sass_ptxline/module-jo0Idq/guide.input.ptx:1389) mul.wide.s32 %rd77, %r1, 4;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0xca8",
+            "instruction": "PC=0xca8 (sass_ptxline/module-jo0Idq/guide.input.ptx:1392) add.s64 %rd78, %rd76, %rd77;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0xcb0",
+            "instruction": "PC=0xcb0 (sass_ptxline/module-jo0Idq/guide.input.ptx:1380) rcp.rn.f32 %f196, %f218;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0xcb8",
+            "instruction": "PC=0xcb8 (sass_ptxline/module-jo0Idq/guide.input.ptx:1377) mul.f32 %f195, %f215, %f194;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0xcc0",
+            "instruction": "PC=0xcc0 (sass_ptxline/module-jo0Idq/guide.input.ptx:1383) mul.f32 %f197, %f216, %f196;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0xcc8",
+            "instruction": "PC=0xcc8 (sass_ptxline/module-jo0Idq/guide.input.ptx:1395) st.global.f32 [%rd78], %f194;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0xcd0",
+            "instruction": "PC=0xcd0 (sass_ptxline/module-jo0Idq/guide.input.ptx:1398) cvta.to.global.u64 %rd79, %rd29;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0xcd8",
+            "instruction": "PC=0xcd8 (sass_ptxline/module-jo0Idq/guide.input.ptx:1401) add.s64 %rd80, %rd79, %rd77;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0xce0",
+            "instruction": "PC=0xce0 (sass_ptxline/module-jo0Idq/guide.input.ptx:1404) st.global.f32 [%rd80], %f196;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0xce8",
+            "instruction": "PC=0xce8 (sass_ptxline/module-jo0Idq/guide.input.ptx:1407) cvta.to.global.u64 %rd81, %rd30;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0xcf0",
+            "instruction": "PC=0xcf0 (sass_ptxline/module-jo0Idq/guide.input.ptx:1410) add.s64 %rd82, %rd81, %rd77;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0xcf8",
+            "instruction": "PC=0xcf8 (sass_ptxline/module-jo0Idq/guide.input.ptx:1413) st.global.f32 [%rd82], %f195;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0xd00",
+            "instruction": "PC=0xd00 (sass_ptxline/module-jo0Idq/guide.input.ptx:1416) cvta.to.global.u64 %rd83, %rd31;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0xd08",
+            "instruction": "PC=0xd08 (sass_ptxline/module-jo0Idq/guide.input.ptx:1419) add.s64 %rd84, %rd83, %rd77;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0xd10",
+            "instruction": "PC=0xd10 (sass_ptxline/module-jo0Idq/guide.input.ptx:1422) st.global.f32 [%rd84], %f197;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0xd18",
+            "instruction": "PC=0xd18 (sass_ptxline/module-jo0Idq/guide.input.ptx:1428) cvta.to.global.u64 %rd85, %rd32;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0xd20",
+            "instruction": "PC=0xd20 (sass_ptxline/module-jo0Idq/guide.input.ptx:1425) sub.f32 %f198, %f195, %f197;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0xd28",
+            "instruction": "PC=0xd28 (sass_ptxline/module-jo0Idq/guide.input.ptx:1431) add.s64 %rd86, %rd85, %rd77;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0xd30",
+            "instruction": "PC=0xd30 (sass_ptxline/module-jo0Idq/guide.input.ptx:1434) st.global.f32 [%rd86], %f198;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0xd38",
+            "instruction": "PC=0xd38 (sass_ptxline/module-jo0Idq/guide.input.ptx:1439) ret;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          }
+        ]
+      }
+    },
+    "trace_3": {
+      "wa": {
+        "max_abs": 0.0003662109375,
+        "max_scaled": 1.82926829268,
+        "failed": 306
+      },
+      "hpwl": {
+        "max_abs": 0,
+        "max_scaled": 0,
+        "failed": 0
+      },
+      "nodegrad": {
+        "max_abs": 3.20374965668e-06,
+        "max_scaled": 0.016005144515,
+        "failed": 0
+      },
+      "trace": {
+        "reconstructed_address_dependencies": 0,
+        "instructions": 412,
+        "lane_utilization": 0.5512742718446602,
+        "pin_loop_lane_utilization": 0.4603328173374613,
+        "pin_loop_instructions": 323,
+        "pin_loop_pcs": [
+          "0xfb8",
+          "0xfc0",
+          "0xfc8",
+          "0xfd0",
+          "0xfd8",
+          "0xfe0",
+          "0xfe8",
+          "0xff0",
+          "0xff8",
+          "0x1000",
+          "0x1008",
+          "0x1010",
+          "0x1018",
+          "0x1020",
+          "0x1028",
+          "0x1030",
+          "0x1038",
+          "0x1040",
+          "0x1048",
+          "0x1050",
+          "0x1058",
+          "0x1060",
+          "0x1068",
+          "0x1070",
+          "0x1078",
+          "0x1080",
+          "0x1088",
+          "0x1090",
+          "0x1098",
+          "0x10a0",
+          "0x10a8",
+          "0x10b0",
+          "0x10b8",
+          "0x10c0",
+          "0x10c8",
+          "0x10d0",
+          "0x10d8",
+          "0x10e0",
+          "0x10e8",
+          "0x10f0",
+          "0x10f8",
+          "0x1100",
+          "0x1108",
+          "0x1110",
+          "0x1118",
+          "0x1120",
+          "0x1128",
+          "0x1130",
+          "0x1138",
+          "0x1140",
+          "0x1148",
+          "0x1198",
+          "0x11a0",
+          "0x11a8",
+          "0x11b0",
+          "0x11b8",
+          "0x11c0",
+          "0x11c8",
+          "0x11d0",
+          "0x11d8",
+          "0x11e0",
+          "0x11e8",
+          "0x11f0",
+          "0x11f8",
+          "0x1200",
+          "0x1208",
+          "0x1210",
+          "0x1218",
+          "0x1220",
+          "0x1228",
+          "0x1230",
+          "0x1238",
+          "0x1240",
+          "0x1248",
+          "0x1250",
+          "0x1258",
+          "0x1260",
+          "0x1268",
+          "0x1270",
+          "0x1278",
+          "0x1280",
+          "0x1288",
+          "0x1290",
+          "0x1298",
+          "0x12a0",
+          "0x12a8",
+          "0x12b0",
+          "0x12b8",
+          "0x12c0",
+          "0x12c8",
+          "0x12d0",
+          "0x12d8",
+          "0x12e0",
+          "0x12e8",
+          "0x12f0",
+          "0x12f8",
+          "0x1300",
+          "0x1308",
+          "0x1310",
+          "0x1318",
+          "0x1320",
+          "0x1328",
+          "0x1330",
+          "0x1338",
+          "0x1340",
+          "0x1348",
+          "0x1350",
+          "0x1358",
+          "0x1360",
+          "0x1368",
+          "0x1370",
+          "0x1378",
+          "0x1380",
+          "0x1388",
+          "0x1390",
+          "0x1398",
+          "0x13a0",
+          "0x13a8",
+          "0x13b0",
+          "0x13b8",
+          "0x13c0",
+          "0x13c8",
+          "0x13d0",
+          "0x13d8",
+          "0x13e0",
+          "0x13e8",
+          "0x13f0",
+          "0x13f8",
+          "0x1400",
+          "0x1408",
+          "0x1410",
+          "0x1418",
+          "0x1420",
+          "0x1428",
+          "0x1430",
+          "0x1438",
+          "0x1440",
+          "0x1448",
+          "0x1450",
+          "0x1458",
+          "0x1460",
+          "0x1468",
+          "0x1470",
+          "0x1478",
+          "0x1480",
+          "0x1488",
+          "0x1490",
+          "0x1498",
+          "0x14a0",
+          "0x14a8",
+          "0x14b0",
+          "0x14b8",
+          "0x14c0",
+          "0x14c8",
+          "0x14d0",
+          "0x14d8",
+          "0x14e0",
+          "0x14e8",
+          "0x14f0",
+          "0x14f8",
+          "0x1500",
+          "0x1508",
+          "0x1510",
+          "0x1518",
+          "0x1520",
+          "0x1528",
+          "0x1530",
+          "0x1538",
+          "0x1540",
+          "0x1548",
+          "0x1550",
+          "0x1558",
+          "0x1560",
+          "0x1568",
+          "0x1570",
+          "0x1578",
+          "0x1580",
+          "0x1588",
+          "0x1590",
+          "0x1598",
+          "0x15a0",
+          "0x15a8",
+          "0x15b0",
+          "0x15b8",
+          "0x15c0",
+          "0x15c8",
+          "0x15d0",
+          "0x15d8",
+          "0x15e0",
+          "0x15e8",
+          "0x15f0",
+          "0x15f8",
+          "0x1600",
+          "0x1608",
+          "0x1610",
+          "0x1618",
+          "0x1620",
+          "0x1628",
+          "0x1630",
+          "0x1638",
+          "0x1640",
+          "0x1648",
+          "0x1650",
+          "0x1658",
+          "0x1660",
+          "0x1668",
+          "0x1670",
+          "0x1678",
+          "0x1680",
+          "0x1688",
+          "0x1690",
+          "0x1698",
+          "0x16a0",
+          "0x16a8",
+          "0x16b0",
+          "0x16b8",
+          "0x16c0",
+          "0x16c8",
+          "0x16d0",
+          "0x16d8",
+          "0x16e0"
+        ],
+        "events": {
+          "WARP_STATE": 8069,
+          "ISSUE": 412,
+          "COMPLETE": 412,
+          "DEP": 618,
+          "MEM_ALLOC": 160,
+          "MEM_REQUEST": 150,
+          "MEM_RESPONSE": 150,
+          "MEM_STATUS": 416
+        },
+        "warp_state_cycles": {
+          "no_instruction": 302,
+          "selected": 412,
+          "mio_throttle": 162,
+          "math_pipe_throttle": 84,
+          "scoreboard_sp_int": 1189,
+          "scoreboard_global_local": 5455,
+          "not_selected": 51,
+          "scoreboard_sfu": 414
+        },
+        "requests": 150,
+        "responses": 150,
+        "unmatched_requests": 0,
+        "external_references": 0,
+        "validation_errors": [],
+        "trace_bytes": 425420,
+        "per_pc": [
+          {
+            "pc": "0xd40",
+            "instruction": "PC=0xd40 (sass_ptxline/module-qixR2N/guide.input.ptx:1468) ld.param.u64 %rd28, [_Z14split_gradientPKfPKlS2_PKbS0_S0_S0_S0_S0_S0_Pfif_param_0];",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0xd48",
+            "instruction": "PC=0xd48 (sass_ptxline/module-qixR2N/guide.input.ptx:1471) ld.param.u64 %rd29, [_Z14split_gradientPKfPKlS2_PKbS0_S0_S0_S0_S0_S0_Pfif_param_1];",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0xd50",
+            "instruction": "PC=0xd50 (sass_ptxline/module-qixR2N/guide.input.ptx:1474) ld.param.u64 %rd30, [_Z14split_gradientPKfPKlS2_PKbS0_S0_S0_S0_S0_S0_Pfif_param_2];",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0xd58",
+            "instruction": "PC=0xd58 (sass_ptxline/module-qixR2N/guide.input.ptx:1477) ld.param.u64 %rd31, [_Z14split_gradientPKfPKlS2_PKbS0_S0_S0_S0_S0_S0_Pfif_param_3];",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0xd60",
+            "instruction": "PC=0xd60 (sass_ptxline/module-qixR2N/guide.input.ptx:1480) ld.param.u64 %rd32, [_Z14split_gradientPKfPKlS2_PKbS0_S0_S0_S0_S0_S0_Pfif_param_4];",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0xd68",
+            "instruction": "PC=0xd68 (sass_ptxline/module-qixR2N/guide.input.ptx:1483) ld.param.u64 %rd33, [_Z14split_gradientPKfPKlS2_PKbS0_S0_S0_S0_S0_S0_Pfif_param_5];",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0xd70",
+            "instruction": "PC=0xd70 (sass_ptxline/module-qixR2N/guide.input.ptx:1486) ld.param.u64 %rd34, [_Z14split_gradientPKfPKlS2_PKbS0_S0_S0_S0_S0_S0_Pfif_param_6];",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0xd78",
+            "instruction": "PC=0xd78 (sass_ptxline/module-qixR2N/guide.input.ptx:1489) ld.param.u64 %rd35, [_Z14split_gradientPKfPKlS2_PKbS0_S0_S0_S0_S0_S0_Pfif_param_7];",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0xd80",
+            "instruction": "PC=0xd80 (sass_ptxline/module-qixR2N/guide.input.ptx:1492) ld.param.u64 %rd36, [_Z14split_gradientPKfPKlS2_PKbS0_S0_S0_S0_S0_S0_Pfif_param_8];",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0xd88",
+            "instruction": "PC=0xd88 (sass_ptxline/module-qixR2N/guide.input.ptx:1495) ld.param.u64 %rd37, [_Z14split_gradientPKfPKlS2_PKbS0_S0_S0_S0_S0_S0_Pfif_param_9];",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0xd90",
+            "instruction": "PC=0xd90 (sass_ptxline/module-qixR2N/guide.input.ptx:1498) ld.param.u64 %rd38, [_Z14split_gradientPKfPKlS2_PKbS0_S0_S0_S0_S0_S0_Pfif_param_10];",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0xd98",
+            "instruction": "PC=0xd98 (sass_ptxline/module-qixR2N/guide.input.ptx:1501) ld.param.u32 %r3, [_Z14split_gradientPKfPKlS2_PKbS0_S0_S0_S0_S0_S0_Pfif_param_11];",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0xda0",
+            "instruction": "PC=0xda0 (sass_ptxline/module-qixR2N/guide.input.ptx:1504) ld.param.f32 %f5, [_Z14split_gradientPKfPKlS2_PKbS0_S0_S0_S0_S0_S0_Pfif_param_12];",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0xda8",
+            "instruction": "PC=0xda8 (sass_ptxline/module-qixR2N/guide.input.ptx:1510) mov.u32 %r4, %ntid.x;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0xdb0",
+            "instruction": "PC=0xdb0 (sass_ptxline/module-qixR2N/guide.input.ptx:1513) mov.u32 %r5, %ctaid.x;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0xdb8",
+            "instruction": "PC=0xdb8 (sass_ptxline/module-qixR2N/guide.input.ptx:1516) mov.u32 %r6, %tid.x;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0xdc0",
+            "instruction": "PC=0xdc0 (sass_ptxline/module-qixR2N/guide.input.ptx:1507) cvta.to.global.u64 %rd1, %rd38;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0xdc8",
+            "instruction": "PC=0xdc8 (sass_ptxline/module-qixR2N/guide.input.ptx:1519) mad.lo.s32 %r1, %r5, %r4, %r6;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0xdd0",
+            "instruction": "PC=0xdd0 (sass_ptxline/module-qixR2N/guide.input.ptx:1522) shr.s32 %r2, %r1, 1;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0xdd8",
+            "instruction": "PC=0xdd8 (sass_ptxline/module-qixR2N/guide.input.ptx:1525) setp.ge.s32 %p1, %r2, %r3;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0xde0",
+            "instruction": "PC=0xde0 (sass_ptxline/module-qixR2N/guide.input.ptx:1528) @%p1 bra $L__BB2_12;",
+            "issued": 1,
+            "lane_utilization": 0.0
+          },
+          {
+            "pc": "0xde8",
+            "instruction": "PC=0xde8 (sass_ptxline/module-qixR2N/guide.input.ptx:1532) cvta.to.global.u64 %rd39, %rd31;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0xdf0",
+            "instruction": "PC=0xdf0 (sass_ptxline/module-qixR2N/guide.input.ptx:1535) cvt.s64.s32 %rd2, %r2;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0xdf8",
+            "instruction": "PC=0xdf8 (sass_ptxline/module-qixR2N/guide.input.ptx:1538) add.s64 %rd40, %rd39, %rd2;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0xe00",
+            "instruction": "PC=0xe00 (sass_ptxline/module-qixR2N/guide.input.ptx:1541) ld.global.u8 %rs1, [%rd40];",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0xe08",
+            "instruction": "PC=0xe08 (sass_ptxline/module-qixR2N/guide.input.ptx:1544) setp.eq.s16 %p2, %rs1, 0;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0xe10",
+            "instruction": "PC=0xe10 (sass_ptxline/module-qixR2N/guide.input.ptx:1547) @%p2 bra $L__BB2_12;",
+            "issued": 1,
+            "lane_utilization": 0.0
+          },
+          {
+            "pc": "0xe18",
+            "instruction": "PC=0xe18 (sass_ptxline/module-qixR2N/guide.input.ptx:1554) cvta.to.global.u64 %rd42, %rd30;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0xe20",
+            "instruction": "PC=0xe20 (sass_ptxline/module-qixR2N/guide.input.ptx:1557) shl.b64 %rd43, %rd2, 3;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0xe28",
+            "instruction": "PC=0xe28 (sass_ptxline/module-qixR2N/guide.input.ptx:1551) setp.eq.s32 %p3, %r2, 0;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0xe30",
+            "instruction": "PC=0xe30 (sass_ptxline/module-qixR2N/guide.input.ptx:1563) mov.u64 %rd94, 0;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0xe38",
+            "instruction": "PC=0xe38 (sass_ptxline/module-qixR2N/guide.input.ptx:1560) add.s64 %rd3, %rd42, %rd43;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0xe40",
+            "instruction": "PC=0xe40 (sass_ptxline/module-qixR2N/guide.input.ptx:1566) @%p3 bra $L__BB2_4;",
+            "issued": 1,
+            "lane_utilization": 0.0
+          },
+          {
+            "pc": "0xe48",
+            "instruction": "PC=0xe48 (sass_ptxline/module-qixR2N/guide.input.ptx:1570) ld.global.u64 %rd94, [%rd3+-8];",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0xe50",
+            "instruction": "PC=0xe50 (sass_ptxline/module-qixR2N/guide.input.ptx:1575) ld.global.u64 %rd6, [%rd3];",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0xe58",
+            "instruction": "PC=0xe58 (sass_ptxline/module-qixR2N/guide.input.ptx:1578) setp.eq.s64 %p4, %rd6, %rd94;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0xe60",
+            "instruction": "PC=0xe60 (sass_ptxline/module-qixR2N/guide.input.ptx:1581) @%p4 bra $L__BB2_12;",
+            "issued": 1,
+            "lane_utilization": 0.0
+          },
+          {
+            "pc": "0xe68",
+            "instruction": "PC=0xe68 (sass_ptxline/module-qixR2N/guide.input.ptx:1588) cvta.to.global.u64 %rd44, %rd34;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0xe70",
+            "instruction": "PC=0xe70 (sass_ptxline/module-qixR2N/guide.input.ptx:1591) mul.wide.s32 %rd45, %r1, 4;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0xe78",
+            "instruction": "PC=0xe78 (sass_ptxline/module-qixR2N/guide.input.ptx:1597) cvta.to.global.u64 %rd47, %rd35;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0xe80",
+            "instruction": "PC=0xe80 (sass_ptxline/module-qixR2N/guide.input.ptx:1585) cvt.s64.s32 %rd7, %r1;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0xe88",
+            "instruction": "PC=0xe88 (sass_ptxline/module-qixR2N/guide.input.ptx:1594) add.s64 %rd46, %rd44, %rd45;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0xe90",
+            "instruction": "PC=0xe90 (sass_ptxline/module-qixR2N/guide.input.ptx:1600) add.s64 %rd48, %rd47, %rd45;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0xe98",
+            "instruction": "PC=0xe98 (sass_ptxline/module-qixR2N/guide.input.ptx:1603) ld.global.f32 %f6, [%rd46];",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0xea0",
+            "instruction": "PC=0xea0 (sass_ptxline/module-qixR2N/guide.input.ptx:1606) mul.f32 %f1, %f6, %f5;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0xea8",
+            "instruction": "PC=0xea8 (sass_ptxline/module-qixR2N/guide.input.ptx:1609) ld.global.f32 %f7, [%rd48];",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0xeb0",
+            "instruction": "PC=0xeb0 (sass_ptxline/module-qixR2N/guide.input.ptx:1615) cvta.to.global.u64 %rd49, %rd36;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0xeb8",
+            "instruction": "PC=0xeb8 (sass_ptxline/module-qixR2N/guide.input.ptx:1618) add.s64 %rd50, %rd49, %rd45;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0xec0",
+            "instruction": "PC=0xec0 (sass_ptxline/module-qixR2N/guide.input.ptx:1612) mul.f32 %f2, %f7, %f5;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0xec8",
+            "instruction": "PC=0xec8 (sass_ptxline/module-qixR2N/guide.input.ptx:1621) ld.global.f32 %f8, [%rd50];",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0xed0",
+            "instruction": "PC=0xed0 (sass_ptxline/module-qixR2N/guide.input.ptx:1627) mov.f32 %f10, 0f3F800000;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0xed8",
+            "instruction": "PC=0xed8 (sass_ptxline/module-qixR2N/guide.input.ptx:1636) cvta.to.global.u64 %rd51, %rd37;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0xee0",
+            "instruction": "PC=0xee0 (sass_ptxline/module-qixR2N/guide.input.ptx:1639) add.s64 %rd52, %rd51, %rd45;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0xee8",
+            "instruction": "PC=0xee8 (sass_ptxline/module-qixR2N/guide.input.ptx:1624) mul.f32 %f9, %f8, %f5;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0xef0",
+            "instruction": "PC=0xef0 (sass_ptxline/module-qixR2N/guide.input.ptx:1630) sub.f32 %f11, %f10, %f9;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0xef8",
+            "instruction": "PC=0xef8 (sass_ptxline/module-qixR2N/guide.input.ptx:1633) mul.f32 %f3, %f6, %f11;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0xf00",
+            "instruction": "PC=0xf00 (sass_ptxline/module-qixR2N/guide.input.ptx:1642) ld.global.f32 %f12, [%rd52];",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0xf08",
+            "instruction": "PC=0xf08 (sass_ptxline/module-qixR2N/guide.input.ptx:1651) setp.le.s64 %p5, %rd6, %rd94;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0xf10",
+            "instruction": "PC=0xf10 (sass_ptxline/module-qixR2N/guide.input.ptx:1645) fma.rn.f32 %f13, %f12, %f5, 0f3F800000;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0xf18",
+            "instruction": "PC=0xf18 (sass_ptxline/module-qixR2N/guide.input.ptx:1648) mul.f32 %f4, %f7, %f13;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0xf20",
+            "instruction": "PC=0xf20 (sass_ptxline/module-qixR2N/guide.input.ptx:1654) @%p5 bra $L__BB2_12;",
+            "issued": 1,
+            "lane_utilization": 0.0
+          },
+          {
+            "pc": "0xf28",
+            "instruction": "PC=0xf28 (sass_ptxline/module-qixR2N/guide.input.ptx:1679) sub.s64 %rd56, %rd6, %rd94;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0xf30",
+            "instruction": "PC=0xf30 (sass_ptxline/module-qixR2N/guide.input.ptx:1658) and.b32 %r7, %r1, 1;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0xf38",
+            "instruction": "PC=0xf38 (sass_ptxline/module-qixR2N/guide.input.ptx:1664) cvta.to.global.u64 %rd53, %rd33;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0xf40",
+            "instruction": "PC=0xf40 (sass_ptxline/module-qixR2N/guide.input.ptx:1667) shl.b64 %rd54, %rd7, 2;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0xf48",
+            "instruction": "PC=0xf48 (sass_ptxline/module-qixR2N/guide.input.ptx:1673) cvta.to.global.u64 %rd55, %rd32;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0xf50",
+            "instruction": "PC=0xf50 (sass_ptxline/module-qixR2N/guide.input.ptx:1682) and.b64 %rd11, %rd56, 3;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0xf58",
+            "instruction": "PC=0xf58 (sass_ptxline/module-qixR2N/guide.input.ptx:1661) cvt.u64.u32 %rd8, %r7;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0xf60",
+            "instruction": "PC=0xf60 (sass_ptxline/module-qixR2N/guide.input.ptx:1670) add.s64 %rd9, %rd53, %rd54;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0xf68",
+            "instruction": "PC=0xf68 (sass_ptxline/module-qixR2N/guide.input.ptx:1676) add.s64 %rd10, %rd55, %rd54;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0xf70",
+            "instruction": "PC=0xf70 (sass_ptxline/module-qixR2N/guide.input.ptx:1685) setp.eq.s64 %p6, %rd11, 0;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0xf78",
+            "instruction": "PC=0xf78 (sass_ptxline/module-qixR2N/guide.input.ptx:1688) mov.u64 %rd98, %rd94;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0xf80",
+            "instruction": "PC=0xf80 (sass_ptxline/module-qixR2N/guide.input.ptx:1691) @%p6 bra $L__BB2_9;",
+            "issued": 1,
+            "lane_utilization": 0.0625
+          },
+          {
+            "pc": "0xf88",
+            "instruction": "PC=0xf88 (sass_ptxline/module-qixR2N/guide.input.ptx:1695) cvta.to.global.u64 %rd57, %rd29;",
+            "issued": 1,
+            "lane_utilization": 0.9375
+          },
+          {
+            "pc": "0xf90",
+            "instruction": "PC=0xf90 (sass_ptxline/module-qixR2N/guide.input.ptx:1698) shl.b64 %rd58, %rd94, 3;",
+            "issued": 1,
+            "lane_utilization": 0.9375
+          },
+          {
+            "pc": "0xf98",
+            "instruction": "PC=0xf98 (sass_ptxline/module-qixR2N/guide.input.ptx:1704) neg.s64 %rd95, %rd11;",
+            "issued": 1,
+            "lane_utilization": 0.9375
+          },
+          {
+            "pc": "0xfa0",
+            "instruction": "PC=0xfa0 (sass_ptxline/module-qixR2N/guide.input.ptx:1707) cvta.to.global.u64 %rd14, %rd28;",
+            "issued": 1,
+            "lane_utilization": 0.9375
+          },
+          {
+            "pc": "0xfa8",
+            "instruction": "PC=0xfa8 (sass_ptxline/module-qixR2N/guide.input.ptx:1710) mov.u64 %rd98, %rd94;",
+            "issued": 1,
+            "lane_utilization": 0.9375
+          },
+          {
+            "pc": "0xfb0",
+            "instruction": "PC=0xfb0 (sass_ptxline/module-qixR2N/guide.input.ptx:1701) add.s64 %rd96, %rd57, %rd58;",
+            "issued": 1,
+            "lane_utilization": 0.9375
+          },
+          {
+            "pc": "0xfb8",
+            "instruction": "PC=0xfb8 (sass_ptxline/module-qixR2N/guide.input.ptx:1716) ld.global.u64 %rd59, [%rd96];",
+            "issued": 3,
+            "lane_utilization": 0.7708333333333334
+          },
+          {
+            "pc": "0xfc0",
+            "instruction": "PC=0xfc0 (sass_ptxline/module-qixR2N/guide.input.ptx:1719) shl.b64 %rd60, %rd59, 1;",
+            "issued": 3,
+            "lane_utilization": 0.7708333333333334
+          },
+          {
+            "pc": "0xfc8",
+            "instruction": "PC=0xfc8 (sass_ptxline/module-qixR2N/guide.input.ptx:1722) or.b64 %rd61, %rd60, %rd8;",
+            "issued": 3,
+            "lane_utilization": 0.7708333333333334
+          },
+          {
+            "pc": "0xfd0",
+            "instruction": "PC=0xfd0 (sass_ptxline/module-qixR2N/guide.input.ptx:1725) shl.b64 %rd62, %rd61, 2;",
+            "issued": 3,
+            "lane_utilization": 0.7708333333333334
+          },
+          {
+            "pc": "0xfd8",
+            "instruction": "PC=0xfd8 (sass_ptxline/module-qixR2N/guide.input.ptx:1728) add.s64 %rd63, %rd14, %rd62;",
+            "issued": 3,
+            "lane_utilization": 0.7708333333333334
+          },
+          {
+            "pc": "0xfe0",
+            "instruction": "PC=0xfe0 (sass_ptxline/module-qixR2N/guide.input.ptx:1731) ld.global.f32 %f14, [%rd9];",
+            "issued": 3,
+            "lane_utilization": 0.7708333333333334
+          },
+          {
+            "pc": "0xfe8",
+            "instruction": "PC=0xfe8 (sass_ptxline/module-qixR2N/guide.input.ptx:1734) ld.global.f32 %f15, [%rd63];",
+            "issued": 3,
+            "lane_utilization": 0.7708333333333334
+          },
+          {
+            "pc": "0xff0",
+            "instruction": "PC=0xff0 (sass_ptxline/module-qixR2N/guide.input.ptx:1737) sub.f32 %f16, %f15, %f14;",
+            "issued": 3,
+            "lane_utilization": 0.7708333333333334
+          },
+          {
+            "pc": "0xff8",
+            "instruction": "PC=0xff8 (sass_ptxline/module-qixR2N/guide.input.ptx:1743) mov.f32 %f18, 0f3F000000;",
+            "issued": 3,
+            "lane_utilization": 0.7708333333333334
+          },
+          {
+            "pc": "0x1000",
+            "instruction": "PC=0x1000 (sass_ptxline/module-qixR2N/guide.input.ptx:1740) mul.f32 %f17, %f16, %f5;",
+            "issued": 3,
+            "lane_utilization": 0.7708333333333334
+          },
+          {
+            "pc": "0x1008",
+            "instruction": "PC=0x1008 (sass_ptxline/module-qixR2N/guide.input.ptx:1746) mov.f32 %f19, 0f3BBB989D;",
+            "issued": 3,
+            "lane_utilization": 0.7708333333333334
+          },
+          {
+            "pc": "0x1010",
+            "instruction": "PC=0x1010 (sass_ptxline/module-qixR2N/guide.input.ptx:1749) fma.rn.f32 %f20, %f17, %f19, %f18;",
+            "issued": 3,
+            "lane_utilization": 0.7708333333333334
+          },
+          {
+            "pc": "0x1018",
+            "instruction": "PC=0x1018 (sass_ptxline/module-qixR2N/guide.input.ptx:1755) mov.f32 %f22, 0f4B400001;",
+            "issued": 3,
+            "lane_utilization": 0.7708333333333334
+          },
+          {
+            "pc": "0x1020",
+            "instruction": "PC=0x1020 (sass_ptxline/module-qixR2N/guide.input.ptx:1752) cvt.sat.f32.f32 %f21, %f20;",
+            "issued": 3,
+            "lane_utilization": 0.7708333333333334
+          },
+          {
+            "pc": "0x1028",
+            "instruction": "PC=0x1028 (sass_ptxline/module-qixR2N/guide.input.ptx:1758) mov.f32 %f23, 0f437C0000;",
+            "issued": 3,
+            "lane_utilization": 0.7708333333333334
+          },
+          {
+            "pc": "0x1030",
+            "instruction": "PC=0x1030 (sass_ptxline/module-qixR2N/guide.input.ptx:1761) fma.rm.f32 %f24, %f21, %f23, %f22;",
+            "issued": 3,
+            "lane_utilization": 0.7708333333333334
+          },
+          {
+            "pc": "0x1038",
+            "instruction": "PC=0x1038 (sass_ptxline/module-qixR2N/guide.input.ptx:1764) add.f32 %f25, %f24, 0fCB40007F;",
+            "issued": 3,
+            "lane_utilization": 0.7708333333333334
+          },
+          {
+            "pc": "0x1040",
+            "instruction": "PC=0x1040 (sass_ptxline/module-qixR2N/guide.input.ptx:1770) mov.f32 %f27, 0f3FB8AA3B;",
+            "issued": 3,
+            "lane_utilization": 0.7708333333333334
+          },
+          {
+            "pc": "0x1048",
+            "instruction": "PC=0x1048 (sass_ptxline/module-qixR2N/guide.input.ptx:1767) neg.f32 %f26, %f25;",
+            "issued": 3,
+            "lane_utilization": 0.7708333333333334
+          },
+          {
+            "pc": "0x1050",
+            "instruction": "PC=0x1050 (sass_ptxline/module-qixR2N/guide.input.ptx:1776) mov.f32 %f29, 0f32A57060;",
+            "issued": 3,
+            "lane_utilization": 0.7708333333333334
+          },
+          {
+            "pc": "0x1058",
+            "instruction": "PC=0x1058 (sass_ptxline/module-qixR2N/guide.input.ptx:1773) fma.rn.f32 %f28, %f17, %f27, %f26;",
+            "issued": 3,
+            "lane_utilization": 0.7708333333333334
+          },
+          {
+            "pc": "0x1060",
+            "instruction": "PC=0x1060 (sass_ptxline/module-qixR2N/guide.input.ptx:1779) fma.rn.f32 %f30, %f17, %f29, %f28;",
+            "issued": 3,
+            "lane_utilization": 0.7708333333333334
+          },
+          {
+            "pc": "0x1068",
+            "instruction": "PC=0x1068 (sass_ptxline/module-qixR2N/guide.input.ptx:1791) ex2.approx.ftz.f32 %f32, %f30;",
+            "issued": 3,
+            "lane_utilization": 0.7708333333333334
+          },
+          {
+            "pc": "0x1070",
+            "instruction": "PC=0x1070 (sass_ptxline/module-qixR2N/guide.input.ptx:1785) shl.b32 %r9, %r8, 23;",
+            "issued": 3,
+            "lane_utilization": 0.7708333333333334
+          },
+          {
+            "pc": "0x1078",
+            "instruction": "PC=0x1078 (sass_ptxline/module-qixR2N/guide.input.ptx:1794) mul.f32 %f33, %f32, %f31;",
+            "issued": 3,
+            "lane_utilization": 0.7708333333333334
+          },
+          {
+            "pc": "0x1080",
+            "instruction": "PC=0x1080 (sass_ptxline/module-qixR2N/guide.input.ptx:1797) ld.global.f32 %f34, [%rd10];",
+            "issued": 3,
+            "lane_utilization": 0.7708333333333334
+          },
+          {
+            "pc": "0x1088",
+            "instruction": "PC=0x1088 (sass_ptxline/module-qixR2N/guide.input.ptx:1800) sub.f32 %f35, %f34, %f15;",
+            "issued": 3,
+            "lane_utilization": 0.7708333333333334
+          },
+          {
+            "pc": "0x1090",
+            "instruction": "PC=0x1090 (sass_ptxline/module-qixR2N/guide.input.ptx:1803) mul.f32 %f36, %f35, %f5;",
+            "issued": 3,
+            "lane_utilization": 0.7708333333333334
+          },
+          {
+            "pc": "0x1098",
+            "instruction": "PC=0x1098 (sass_ptxline/module-qixR2N/guide.input.ptx:1806) fma.rn.f32 %f37, %f36, %f19, %f18;",
+            "issued": 3,
+            "lane_utilization": 0.7708333333333334
+          },
+          {
+            "pc": "0x10a0",
+            "instruction": "PC=0x10a0 (sass_ptxline/module-qixR2N/guide.input.ptx:1809) cvt.sat.f32.f32 %f38, %f37;",
+            "issued": 3,
+            "lane_utilization": 0.7708333333333334
+          },
+          {
+            "pc": "0x10a8",
+            "instruction": "PC=0x10a8 (sass_ptxline/module-qixR2N/guide.input.ptx:1812) fma.rm.f32 %f39, %f38, %f23, %f22;",
+            "issued": 3,
+            "lane_utilization": 0.7708333333333334
+          },
+          {
+            "pc": "0x10b0",
+            "instruction": "PC=0x10b0 (sass_ptxline/module-qixR2N/guide.input.ptx:1815) add.f32 %f40, %f39, 0fCB40007F;",
+            "issued": 3,
+            "lane_utilization": 0.7708333333333334
+          },
+          {
+            "pc": "0x10b8",
+            "instruction": "PC=0x10b8 (sass_ptxline/module-qixR2N/guide.input.ptx:1818) neg.f32 %f41, %f40;",
+            "issued": 3,
+            "lane_utilization": 0.7708333333333334
+          },
+          {
+            "pc": "0x10c0",
+            "instruction": "PC=0x10c0 (sass_ptxline/module-qixR2N/guide.input.ptx:1821) fma.rn.f32 %f42, %f36, %f27, %f41;",
+            "issued": 3,
+            "lane_utilization": 0.7708333333333334
+          },
+          {
+            "pc": "0x10c8",
+            "instruction": "PC=0x10c8 (sass_ptxline/module-qixR2N/guide.input.ptx:1824) fma.rn.f32 %f43, %f36, %f29, %f42;",
+            "issued": 3,
+            "lane_utilization": 0.7708333333333334
+          },
+          {
+            "pc": "0x10d0",
+            "instruction": "PC=0x10d0 (sass_ptxline/module-qixR2N/guide.input.ptx:1836) ex2.approx.ftz.f32 %f45, %f43;",
+            "issued": 3,
+            "lane_utilization": 0.7708333333333334
+          },
+          {
+            "pc": "0x10d8",
+            "instruction": "PC=0x10d8 (sass_ptxline/module-qixR2N/guide.input.ptx:1830) shl.b32 %r11, %r10, 23;",
+            "issued": 3,
+            "lane_utilization": 0.7708333333333334
+          },
+          {
+            "pc": "0x10e0",
+            "instruction": "PC=0x10e0 (sass_ptxline/module-qixR2N/guide.input.ptx:1860) add.s64 %rd64, %rd1, %rd62;",
+            "issued": 3,
+            "lane_utilization": 0.7708333333333334
+          },
+          {
+            "pc": "0x10e8",
+            "instruction": "PC=0x10e8 (sass_ptxline/module-qixR2N/guide.input.ptx:1848) mul.f32 %f49, %f2, %f15;",
+            "issued": 3,
+            "lane_utilization": 0.7708333333333334
+          },
+          {
+            "pc": "0x10f0",
+            "instruction": "PC=0x10f0 (sass_ptxline/module-qixR2N/guide.input.ptx:1839) mul.f32 %f46, %f45, %f44;",
+            "issued": 3,
+            "lane_utilization": 0.7708333333333334
+          },
+          {
+            "pc": "0x10f8",
+            "instruction": "PC=0x10f8 (sass_ptxline/module-qixR2N/guide.input.ptx:1842) fma.rn.f32 %f47, %f1, %f15, %f3;",
+            "issued": 3,
+            "lane_utilization": 0.7708333333333334
+          },
+          {
+            "pc": "0x1100",
+            "instruction": "PC=0x1100 (sass_ptxline/module-qixR2N/guide.input.ptx:1851) sub.f32 %f50, %f4, %f49;",
+            "issued": 3,
+            "lane_utilization": 0.7708333333333334
+          },
+          {
+            "pc": "0x1108",
+            "instruction": "PC=0x1108 (sass_ptxline/module-qixR2N/guide.input.ptx:1845) mul.f32 %f48, %f47, %f33;",
+            "issued": 3,
+            "lane_utilization": 0.7708333333333334
+          },
+          {
+            "pc": "0x1110",
+            "instruction": "PC=0x1110 (sass_ptxline/module-qixR2N/guide.input.ptx:1854) mul.f32 %f51, %f50, %f46;",
+            "issued": 3,
+            "lane_utilization": 0.7708333333333334
+          },
+          {
+            "pc": "0x1118",
+            "instruction": "PC=0x1118 (sass_ptxline/module-qixR2N/guide.input.ptx:1857) sub.f32 %f52, %f48, %f51;",
+            "issued": 3,
+            "lane_utilization": 0.7708333333333334
+          },
+          {
+            "pc": "0x1120",
+            "instruction": "PC=0x1120 (sass_ptxline/module-qixR2N/guide.input.ptx:1863) st.global.f32 [%rd64], %f52;",
+            "issued": 3,
+            "lane_utilization": 0.7708333333333334
+          },
+          {
+            "pc": "0x1128",
+            "instruction": "PC=0x1128 (sass_ptxline/module-qixR2N/guide.input.ptx:1872) add.s64 %rd95, %rd95, 1;",
+            "issued": 3,
+            "lane_utilization": 0.7708333333333334
+          },
+          {
+            "pc": "0x1130",
+            "instruction": "PC=0x1130 (sass_ptxline/module-qixR2N/guide.input.ptx:1866) add.s64 %rd98, %rd98, 1;",
+            "issued": 3,
+            "lane_utilization": 0.7708333333333334
+          },
+          {
+            "pc": "0x1138",
+            "instruction": "PC=0x1138 (sass_ptxline/module-qixR2N/guide.input.ptx:1869) add.s64 %rd96, %rd96, 8;",
+            "issued": 3,
+            "lane_utilization": 0.7708333333333334
+          },
+          {
+            "pc": "0x1140",
+            "instruction": "PC=0x1140 (sass_ptxline/module-qixR2N/guide.input.ptx:1875) setp.ne.s64 %p7, %rd95, 0;",
+            "issued": 3,
+            "lane_utilization": 0.7708333333333334
+          },
+          {
+            "pc": "0x1148",
+            "instruction": "PC=0x1148 (sass_ptxline/module-qixR2N/guide.input.ptx:1878) @%p7 bra $L__BB2_8;",
+            "issued": 3,
+            "lane_utilization": 0.4583333333333333
+          },
+          {
+            "pc": "0x1150",
+            "instruction": "PC=0x1150 (sass_ptxline/module-qixR2N/guide.input.ptx:1883) not.b64 %rd65, %rd94;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x1158",
+            "instruction": "PC=0x1158 (sass_ptxline/module-qixR2N/guide.input.ptx:1886) add.s64 %rd66, %rd6, %rd65;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x1160",
+            "instruction": "PC=0x1160 (sass_ptxline/module-qixR2N/guide.input.ptx:1889) setp.lt.u64 %p8, %rd66, 3;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          },
+          {
+            "pc": "0x1168",
+            "instruction": "PC=0x1168 (sass_ptxline/module-qixR2N/guide.input.ptx:1892) @%p8 bra $L__BB2_12;",
+            "issued": 1,
+            "lane_utilization": 0.8125
+          },
+          {
+            "pc": "0x1170",
+            "instruction": "PC=0x1170 (sass_ptxline/module-qixR2N/guide.input.ptx:1896) cvta.to.global.u64 %rd67, %rd29;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1178",
+            "instruction": "PC=0x1178 (sass_ptxline/module-qixR2N/guide.input.ptx:1899) shl.b64 %rd68, %rd98, 3;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1180",
+            "instruction": "PC=0x1180 (sass_ptxline/module-qixR2N/guide.input.ptx:1908) cvta.to.global.u64 %rd23, %rd28;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1188",
+            "instruction": "PC=0x1188 (sass_ptxline/module-qixR2N/guide.input.ptx:1902) add.s64 %rd69, %rd67, %rd68;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1190",
+            "instruction": "PC=0x1190 (sass_ptxline/module-qixR2N/guide.input.ptx:1905) add.s64 %rd99, %rd69, 16;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1198",
+            "instruction": "PC=0x1198 (sass_ptxline/module-qixR2N/guide.input.ptx:1913) ld.global.u64 %rd70, [%rd99+-16];",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x11a0",
+            "instruction": "PC=0x11a0 (sass_ptxline/module-qixR2N/guide.input.ptx:1916) shl.b64 %rd71, %rd70, 1;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x11a8",
+            "instruction": "PC=0x11a8 (sass_ptxline/module-qixR2N/guide.input.ptx:1919) or.b64 %rd72, %rd71, %rd8;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x11b0",
+            "instruction": "PC=0x11b0 (sass_ptxline/module-qixR2N/guide.input.ptx:1922) shl.b64 %rd73, %rd72, 2;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x11b8",
+            "instruction": "PC=0x11b8 (sass_ptxline/module-qixR2N/guide.input.ptx:1925) add.s64 %rd74, %rd23, %rd73;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x11c0",
+            "instruction": "PC=0x11c0 (sass_ptxline/module-qixR2N/guide.input.ptx:1928) ld.global.f32 %f53, [%rd9];",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x11c8",
+            "instruction": "PC=0x11c8 (sass_ptxline/module-qixR2N/guide.input.ptx:1931) ld.global.f32 %f54, [%rd74];",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x11d0",
+            "instruction": "PC=0x11d0 (sass_ptxline/module-qixR2N/guide.input.ptx:1934) sub.f32 %f55, %f54, %f53;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x11d8",
+            "instruction": "PC=0x11d8 (sass_ptxline/module-qixR2N/guide.input.ptx:1940) mov.f32 %f57, 0f3F000000;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x11e0",
+            "instruction": "PC=0x11e0 (sass_ptxline/module-qixR2N/guide.input.ptx:1937) mul.f32 %f56, %f55, %f5;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x11e8",
+            "instruction": "PC=0x11e8 (sass_ptxline/module-qixR2N/guide.input.ptx:1943) mov.f32 %f58, 0f3BBB989D;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x11f0",
+            "instruction": "PC=0x11f0 (sass_ptxline/module-qixR2N/guide.input.ptx:1946) fma.rn.f32 %f59, %f56, %f58, %f57;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x11f8",
+            "instruction": "PC=0x11f8 (sass_ptxline/module-qixR2N/guide.input.ptx:1952) mov.f32 %f61, 0f4B400001;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1200",
+            "instruction": "PC=0x1200 (sass_ptxline/module-qixR2N/guide.input.ptx:1949) cvt.sat.f32.f32 %f60, %f59;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1208",
+            "instruction": "PC=0x1208 (sass_ptxline/module-qixR2N/guide.input.ptx:1955) mov.f32 %f62, 0f437C0000;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1210",
+            "instruction": "PC=0x1210 (sass_ptxline/module-qixR2N/guide.input.ptx:1958) fma.rm.f32 %f63, %f60, %f62, %f61;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1218",
+            "instruction": "PC=0x1218 (sass_ptxline/module-qixR2N/guide.input.ptx:1961) add.f32 %f64, %f63, 0fCB40007F;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1220",
+            "instruction": "PC=0x1220 (sass_ptxline/module-qixR2N/guide.input.ptx:1967) mov.f32 %f66, 0f3FB8AA3B;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1228",
+            "instruction": "PC=0x1228 (sass_ptxline/module-qixR2N/guide.input.ptx:1964) neg.f32 %f65, %f64;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1230",
+            "instruction": "PC=0x1230 (sass_ptxline/module-qixR2N/guide.input.ptx:1973) mov.f32 %f68, 0f32A57060;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1238",
+            "instruction": "PC=0x1238 (sass_ptxline/module-qixR2N/guide.input.ptx:1970) fma.rn.f32 %f67, %f56, %f66, %f65;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1240",
+            "instruction": "PC=0x1240 (sass_ptxline/module-qixR2N/guide.input.ptx:1976) fma.rn.f32 %f69, %f56, %f68, %f67;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1248",
+            "instruction": "PC=0x1248 (sass_ptxline/module-qixR2N/guide.input.ptx:1988) ex2.approx.ftz.f32 %f71, %f69;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1250",
+            "instruction": "PC=0x1250 (sass_ptxline/module-qixR2N/guide.input.ptx:1982) shl.b32 %r13, %r12, 23;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1258",
+            "instruction": "PC=0x1258 (sass_ptxline/module-qixR2N/guide.input.ptx:1991) mul.f32 %f72, %f71, %f70;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1260",
+            "instruction": "PC=0x1260 (sass_ptxline/module-qixR2N/guide.input.ptx:1994) ld.global.f32 %f73, [%rd10];",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1268",
+            "instruction": "PC=0x1268 (sass_ptxline/module-qixR2N/guide.input.ptx:1997) sub.f32 %f74, %f73, %f54;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1270",
+            "instruction": "PC=0x1270 (sass_ptxline/module-qixR2N/guide.input.ptx:2000) mul.f32 %f75, %f74, %f5;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1278",
+            "instruction": "PC=0x1278 (sass_ptxline/module-qixR2N/guide.input.ptx:2003) fma.rn.f32 %f76, %f75, %f58, %f57;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1280",
+            "instruction": "PC=0x1280 (sass_ptxline/module-qixR2N/guide.input.ptx:2006) cvt.sat.f32.f32 %f77, %f76;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1288",
+            "instruction": "PC=0x1288 (sass_ptxline/module-qixR2N/guide.input.ptx:2009) fma.rm.f32 %f78, %f77, %f62, %f61;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1290",
+            "instruction": "PC=0x1290 (sass_ptxline/module-qixR2N/guide.input.ptx:2012) add.f32 %f79, %f78, 0fCB40007F;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1298",
+            "instruction": "PC=0x1298 (sass_ptxline/module-qixR2N/guide.input.ptx:2015) neg.f32 %f80, %f79;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x12a0",
+            "instruction": "PC=0x12a0 (sass_ptxline/module-qixR2N/guide.input.ptx:2018) fma.rn.f32 %f81, %f75, %f66, %f80;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x12a8",
+            "instruction": "PC=0x12a8 (sass_ptxline/module-qixR2N/guide.input.ptx:2021) fma.rn.f32 %f82, %f75, %f68, %f81;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x12b0",
+            "instruction": "PC=0x12b0 (sass_ptxline/module-qixR2N/guide.input.ptx:2033) ex2.approx.ftz.f32 %f84, %f82;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x12b8",
+            "instruction": "PC=0x12b8 (sass_ptxline/module-qixR2N/guide.input.ptx:2027) shl.b32 %r15, %r14, 23;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x12c0",
+            "instruction": "PC=0x12c0 (sass_ptxline/module-qixR2N/guide.input.ptx:2057) add.s64 %rd75, %rd1, %rd73;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x12c8",
+            "instruction": "PC=0x12c8 (sass_ptxline/module-qixR2N/guide.input.ptx:2045) mul.f32 %f88, %f2, %f54;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x12d0",
+            "instruction": "PC=0x12d0 (sass_ptxline/module-qixR2N/guide.input.ptx:2036) mul.f32 %f85, %f84, %f83;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x12d8",
+            "instruction": "PC=0x12d8 (sass_ptxline/module-qixR2N/guide.input.ptx:2039) fma.rn.f32 %f86, %f1, %f54, %f3;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x12e0",
+            "instruction": "PC=0x12e0 (sass_ptxline/module-qixR2N/guide.input.ptx:2048) sub.f32 %f89, %f4, %f88;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x12e8",
+            "instruction": "PC=0x12e8 (sass_ptxline/module-qixR2N/guide.input.ptx:2042) mul.f32 %f87, %f86, %f72;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x12f0",
+            "instruction": "PC=0x12f0 (sass_ptxline/module-qixR2N/guide.input.ptx:2051) mul.f32 %f90, %f89, %f85;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x12f8",
+            "instruction": "PC=0x12f8 (sass_ptxline/module-qixR2N/guide.input.ptx:2054) sub.f32 %f91, %f87, %f90;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1300",
+            "instruction": "PC=0x1300 (sass_ptxline/module-qixR2N/guide.input.ptx:2060) st.global.f32 [%rd75], %f91;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1308",
+            "instruction": "PC=0x1308 (sass_ptxline/module-qixR2N/guide.input.ptx:2063) ld.global.u64 %rd76, [%rd99+-8];",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1310",
+            "instruction": "PC=0x1310 (sass_ptxline/module-qixR2N/guide.input.ptx:2066) shl.b64 %rd77, %rd76, 1;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1318",
+            "instruction": "PC=0x1318 (sass_ptxline/module-qixR2N/guide.input.ptx:2069) or.b64 %rd78, %rd77, %rd8;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1320",
+            "instruction": "PC=0x1320 (sass_ptxline/module-qixR2N/guide.input.ptx:2072) shl.b64 %rd79, %rd78, 2;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1328",
+            "instruction": "PC=0x1328 (sass_ptxline/module-qixR2N/guide.input.ptx:2075) add.s64 %rd80, %rd23, %rd79;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1330",
+            "instruction": "PC=0x1330 (sass_ptxline/module-qixR2N/guide.input.ptx:2078) ld.global.f32 %f92, [%rd9];",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1338",
+            "instruction": "PC=0x1338 (sass_ptxline/module-qixR2N/guide.input.ptx:2081) ld.global.f32 %f93, [%rd80];",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1340",
+            "instruction": "PC=0x1340 (sass_ptxline/module-qixR2N/guide.input.ptx:2084) sub.f32 %f94, %f93, %f92;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1348",
+            "instruction": "PC=0x1348 (sass_ptxline/module-qixR2N/guide.input.ptx:2087) mul.f32 %f95, %f94, %f5;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1350",
+            "instruction": "PC=0x1350 (sass_ptxline/module-qixR2N/guide.input.ptx:2090) fma.rn.f32 %f96, %f95, %f58, %f57;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1358",
+            "instruction": "PC=0x1358 (sass_ptxline/module-qixR2N/guide.input.ptx:2093) cvt.sat.f32.f32 %f97, %f96;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1360",
+            "instruction": "PC=0x1360 (sass_ptxline/module-qixR2N/guide.input.ptx:2096) fma.rm.f32 %f98, %f97, %f62, %f61;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1368",
+            "instruction": "PC=0x1368 (sass_ptxline/module-qixR2N/guide.input.ptx:2099) add.f32 %f99, %f98, 0fCB40007F;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1370",
+            "instruction": "PC=0x1370 (sass_ptxline/module-qixR2N/guide.input.ptx:2102) neg.f32 %f100, %f99;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1378",
+            "instruction": "PC=0x1378 (sass_ptxline/module-qixR2N/guide.input.ptx:2105) fma.rn.f32 %f101, %f95, %f66, %f100;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1380",
+            "instruction": "PC=0x1380 (sass_ptxline/module-qixR2N/guide.input.ptx:2108) fma.rn.f32 %f102, %f95, %f68, %f101;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1388",
+            "instruction": "PC=0x1388 (sass_ptxline/module-qixR2N/guide.input.ptx:2120) ex2.approx.ftz.f32 %f104, %f102;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1390",
+            "instruction": "PC=0x1390 (sass_ptxline/module-qixR2N/guide.input.ptx:2114) shl.b32 %r17, %r16, 23;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1398",
+            "instruction": "PC=0x1398 (sass_ptxline/module-qixR2N/guide.input.ptx:2123) mul.f32 %f105, %f104, %f103;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x13a0",
+            "instruction": "PC=0x13a0 (sass_ptxline/module-qixR2N/guide.input.ptx:2126) ld.global.f32 %f106, [%rd10];",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x13a8",
+            "instruction": "PC=0x13a8 (sass_ptxline/module-qixR2N/guide.input.ptx:2129) sub.f32 %f107, %f106, %f93;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x13b0",
+            "instruction": "PC=0x13b0 (sass_ptxline/module-qixR2N/guide.input.ptx:2132) mul.f32 %f108, %f107, %f5;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x13b8",
+            "instruction": "PC=0x13b8 (sass_ptxline/module-qixR2N/guide.input.ptx:2135) fma.rn.f32 %f109, %f108, %f58, %f57;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x13c0",
+            "instruction": "PC=0x13c0 (sass_ptxline/module-qixR2N/guide.input.ptx:2138) cvt.sat.f32.f32 %f110, %f109;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x13c8",
+            "instruction": "PC=0x13c8 (sass_ptxline/module-qixR2N/guide.input.ptx:2141) fma.rm.f32 %f111, %f110, %f62, %f61;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x13d0",
+            "instruction": "PC=0x13d0 (sass_ptxline/module-qixR2N/guide.input.ptx:2144) add.f32 %f112, %f111, 0fCB40007F;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x13d8",
+            "instruction": "PC=0x13d8 (sass_ptxline/module-qixR2N/guide.input.ptx:2147) neg.f32 %f113, %f112;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x13e0",
+            "instruction": "PC=0x13e0 (sass_ptxline/module-qixR2N/guide.input.ptx:2150) fma.rn.f32 %f114, %f108, %f66, %f113;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x13e8",
+            "instruction": "PC=0x13e8 (sass_ptxline/module-qixR2N/guide.input.ptx:2153) fma.rn.f32 %f115, %f108, %f68, %f114;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x13f0",
+            "instruction": "PC=0x13f0 (sass_ptxline/module-qixR2N/guide.input.ptx:2165) ex2.approx.ftz.f32 %f117, %f115;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x13f8",
+            "instruction": "PC=0x13f8 (sass_ptxline/module-qixR2N/guide.input.ptx:2159) shl.b32 %r19, %r18, 23;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1400",
+            "instruction": "PC=0x1400 (sass_ptxline/module-qixR2N/guide.input.ptx:2189) add.s64 %rd81, %rd1, %rd79;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1408",
+            "instruction": "PC=0x1408 (sass_ptxline/module-qixR2N/guide.input.ptx:2177) mul.f32 %f121, %f2, %f93;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1410",
+            "instruction": "PC=0x1410 (sass_ptxline/module-qixR2N/guide.input.ptx:2168) mul.f32 %f118, %f117, %f116;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1418",
+            "instruction": "PC=0x1418 (sass_ptxline/module-qixR2N/guide.input.ptx:2171) fma.rn.f32 %f119, %f1, %f93, %f3;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1420",
+            "instruction": "PC=0x1420 (sass_ptxline/module-qixR2N/guide.input.ptx:2180) sub.f32 %f122, %f4, %f121;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1428",
+            "instruction": "PC=0x1428 (sass_ptxline/module-qixR2N/guide.input.ptx:2174) mul.f32 %f120, %f119, %f105;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1430",
+            "instruction": "PC=0x1430 (sass_ptxline/module-qixR2N/guide.input.ptx:2183) mul.f32 %f123, %f122, %f118;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1438",
+            "instruction": "PC=0x1438 (sass_ptxline/module-qixR2N/guide.input.ptx:2186) sub.f32 %f124, %f120, %f123;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1440",
+            "instruction": "PC=0x1440 (sass_ptxline/module-qixR2N/guide.input.ptx:2192) st.global.f32 [%rd81], %f124;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1448",
+            "instruction": "PC=0x1448 (sass_ptxline/module-qixR2N/guide.input.ptx:2195) ld.global.u64 %rd82, [%rd99];",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1450",
+            "instruction": "PC=0x1450 (sass_ptxline/module-qixR2N/guide.input.ptx:2198) shl.b64 %rd83, %rd82, 1;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1458",
+            "instruction": "PC=0x1458 (sass_ptxline/module-qixR2N/guide.input.ptx:2201) or.b64 %rd84, %rd83, %rd8;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1460",
+            "instruction": "PC=0x1460 (sass_ptxline/module-qixR2N/guide.input.ptx:2204) shl.b64 %rd85, %rd84, 2;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1468",
+            "instruction": "PC=0x1468 (sass_ptxline/module-qixR2N/guide.input.ptx:2207) add.s64 %rd86, %rd23, %rd85;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1470",
+            "instruction": "PC=0x1470 (sass_ptxline/module-qixR2N/guide.input.ptx:2210) ld.global.f32 %f125, [%rd9];",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1478",
+            "instruction": "PC=0x1478 (sass_ptxline/module-qixR2N/guide.input.ptx:2213) ld.global.f32 %f126, [%rd86];",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1480",
+            "instruction": "PC=0x1480 (sass_ptxline/module-qixR2N/guide.input.ptx:2216) sub.f32 %f127, %f126, %f125;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1488",
+            "instruction": "PC=0x1488 (sass_ptxline/module-qixR2N/guide.input.ptx:2219) mul.f32 %f128, %f127, %f5;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1490",
+            "instruction": "PC=0x1490 (sass_ptxline/module-qixR2N/guide.input.ptx:2222) fma.rn.f32 %f129, %f128, %f58, %f57;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1498",
+            "instruction": "PC=0x1498 (sass_ptxline/module-qixR2N/guide.input.ptx:2225) cvt.sat.f32.f32 %f130, %f129;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x14a0",
+            "instruction": "PC=0x14a0 (sass_ptxline/module-qixR2N/guide.input.ptx:2228) fma.rm.f32 %f131, %f130, %f62, %f61;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x14a8",
+            "instruction": "PC=0x14a8 (sass_ptxline/module-qixR2N/guide.input.ptx:2231) add.f32 %f132, %f131, 0fCB40007F;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x14b0",
+            "instruction": "PC=0x14b0 (sass_ptxline/module-qixR2N/guide.input.ptx:2234) neg.f32 %f133, %f132;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x14b8",
+            "instruction": "PC=0x14b8 (sass_ptxline/module-qixR2N/guide.input.ptx:2237) fma.rn.f32 %f134, %f128, %f66, %f133;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x14c0",
+            "instruction": "PC=0x14c0 (sass_ptxline/module-qixR2N/guide.input.ptx:2240) fma.rn.f32 %f135, %f128, %f68, %f134;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x14c8",
+            "instruction": "PC=0x14c8 (sass_ptxline/module-qixR2N/guide.input.ptx:2252) ex2.approx.ftz.f32 %f137, %f135;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x14d0",
+            "instruction": "PC=0x14d0 (sass_ptxline/module-qixR2N/guide.input.ptx:2246) shl.b32 %r21, %r20, 23;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x14d8",
+            "instruction": "PC=0x14d8 (sass_ptxline/module-qixR2N/guide.input.ptx:2255) mul.f32 %f138, %f137, %f136;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x14e0",
+            "instruction": "PC=0x14e0 (sass_ptxline/module-qixR2N/guide.input.ptx:2258) ld.global.f32 %f139, [%rd10];",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x14e8",
+            "instruction": "PC=0x14e8 (sass_ptxline/module-qixR2N/guide.input.ptx:2261) sub.f32 %f140, %f139, %f126;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x14f0",
+            "instruction": "PC=0x14f0 (sass_ptxline/module-qixR2N/guide.input.ptx:2264) mul.f32 %f141, %f140, %f5;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x14f8",
+            "instruction": "PC=0x14f8 (sass_ptxline/module-qixR2N/guide.input.ptx:2267) fma.rn.f32 %f142, %f141, %f58, %f57;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1500",
+            "instruction": "PC=0x1500 (sass_ptxline/module-qixR2N/guide.input.ptx:2270) cvt.sat.f32.f32 %f143, %f142;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1508",
+            "instruction": "PC=0x1508 (sass_ptxline/module-qixR2N/guide.input.ptx:2273) fma.rm.f32 %f144, %f143, %f62, %f61;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1510",
+            "instruction": "PC=0x1510 (sass_ptxline/module-qixR2N/guide.input.ptx:2276) add.f32 %f145, %f144, 0fCB40007F;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1518",
+            "instruction": "PC=0x1518 (sass_ptxline/module-qixR2N/guide.input.ptx:2279) neg.f32 %f146, %f145;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1520",
+            "instruction": "PC=0x1520 (sass_ptxline/module-qixR2N/guide.input.ptx:2282) fma.rn.f32 %f147, %f141, %f66, %f146;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1528",
+            "instruction": "PC=0x1528 (sass_ptxline/module-qixR2N/guide.input.ptx:2285) fma.rn.f32 %f148, %f141, %f68, %f147;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1530",
+            "instruction": "PC=0x1530 (sass_ptxline/module-qixR2N/guide.input.ptx:2297) ex2.approx.ftz.f32 %f150, %f148;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1538",
+            "instruction": "PC=0x1538 (sass_ptxline/module-qixR2N/guide.input.ptx:2291) shl.b32 %r23, %r22, 23;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1540",
+            "instruction": "PC=0x1540 (sass_ptxline/module-qixR2N/guide.input.ptx:2321) add.s64 %rd87, %rd1, %rd85;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1548",
+            "instruction": "PC=0x1548 (sass_ptxline/module-qixR2N/guide.input.ptx:2309) mul.f32 %f154, %f2, %f126;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1550",
+            "instruction": "PC=0x1550 (sass_ptxline/module-qixR2N/guide.input.ptx:2300) mul.f32 %f151, %f150, %f149;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1558",
+            "instruction": "PC=0x1558 (sass_ptxline/module-qixR2N/guide.input.ptx:2303) fma.rn.f32 %f152, %f1, %f126, %f3;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1560",
+            "instruction": "PC=0x1560 (sass_ptxline/module-qixR2N/guide.input.ptx:2312) sub.f32 %f155, %f4, %f154;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1568",
+            "instruction": "PC=0x1568 (sass_ptxline/module-qixR2N/guide.input.ptx:2306) mul.f32 %f153, %f152, %f138;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1570",
+            "instruction": "PC=0x1570 (sass_ptxline/module-qixR2N/guide.input.ptx:2315) mul.f32 %f156, %f155, %f151;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1578",
+            "instruction": "PC=0x1578 (sass_ptxline/module-qixR2N/guide.input.ptx:2318) sub.f32 %f157, %f153, %f156;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1580",
+            "instruction": "PC=0x1580 (sass_ptxline/module-qixR2N/guide.input.ptx:2324) st.global.f32 [%rd87], %f157;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1588",
+            "instruction": "PC=0x1588 (sass_ptxline/module-qixR2N/guide.input.ptx:2327) ld.global.u64 %rd88, [%rd99+8];",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1590",
+            "instruction": "PC=0x1590 (sass_ptxline/module-qixR2N/guide.input.ptx:2330) shl.b64 %rd89, %rd88, 1;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1598",
+            "instruction": "PC=0x1598 (sass_ptxline/module-qixR2N/guide.input.ptx:2333) or.b64 %rd90, %rd89, %rd8;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x15a0",
+            "instruction": "PC=0x15a0 (sass_ptxline/module-qixR2N/guide.input.ptx:2336) shl.b64 %rd91, %rd90, 2;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x15a8",
+            "instruction": "PC=0x15a8 (sass_ptxline/module-qixR2N/guide.input.ptx:2339) add.s64 %rd92, %rd23, %rd91;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x15b0",
+            "instruction": "PC=0x15b0 (sass_ptxline/module-qixR2N/guide.input.ptx:2342) ld.global.f32 %f158, [%rd9];",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x15b8",
+            "instruction": "PC=0x15b8 (sass_ptxline/module-qixR2N/guide.input.ptx:2345) ld.global.f32 %f159, [%rd92];",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x15c0",
+            "instruction": "PC=0x15c0 (sass_ptxline/module-qixR2N/guide.input.ptx:2348) sub.f32 %f160, %f159, %f158;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x15c8",
+            "instruction": "PC=0x15c8 (sass_ptxline/module-qixR2N/guide.input.ptx:2351) mul.f32 %f161, %f160, %f5;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x15d0",
+            "instruction": "PC=0x15d0 (sass_ptxline/module-qixR2N/guide.input.ptx:2354) fma.rn.f32 %f162, %f161, %f58, %f57;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x15d8",
+            "instruction": "PC=0x15d8 (sass_ptxline/module-qixR2N/guide.input.ptx:2357) cvt.sat.f32.f32 %f163, %f162;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x15e0",
+            "instruction": "PC=0x15e0 (sass_ptxline/module-qixR2N/guide.input.ptx:2360) fma.rm.f32 %f164, %f163, %f62, %f61;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x15e8",
+            "instruction": "PC=0x15e8 (sass_ptxline/module-qixR2N/guide.input.ptx:2363) add.f32 %f165, %f164, 0fCB40007F;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x15f0",
+            "instruction": "PC=0x15f0 (sass_ptxline/module-qixR2N/guide.input.ptx:2366) neg.f32 %f166, %f165;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x15f8",
+            "instruction": "PC=0x15f8 (sass_ptxline/module-qixR2N/guide.input.ptx:2369) fma.rn.f32 %f167, %f161, %f66, %f166;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1600",
+            "instruction": "PC=0x1600 (sass_ptxline/module-qixR2N/guide.input.ptx:2372) fma.rn.f32 %f168, %f161, %f68, %f167;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1608",
+            "instruction": "PC=0x1608 (sass_ptxline/module-qixR2N/guide.input.ptx:2384) ex2.approx.ftz.f32 %f170, %f168;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1610",
+            "instruction": "PC=0x1610 (sass_ptxline/module-qixR2N/guide.input.ptx:2378) shl.b32 %r25, %r24, 23;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1618",
+            "instruction": "PC=0x1618 (sass_ptxline/module-qixR2N/guide.input.ptx:2387) mul.f32 %f171, %f170, %f169;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1620",
+            "instruction": "PC=0x1620 (sass_ptxline/module-qixR2N/guide.input.ptx:2390) ld.global.f32 %f172, [%rd10];",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1628",
+            "instruction": "PC=0x1628 (sass_ptxline/module-qixR2N/guide.input.ptx:2393) sub.f32 %f173, %f172, %f159;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1630",
+            "instruction": "PC=0x1630 (sass_ptxline/module-qixR2N/guide.input.ptx:2396) mul.f32 %f174, %f173, %f5;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1638",
+            "instruction": "PC=0x1638 (sass_ptxline/module-qixR2N/guide.input.ptx:2399) fma.rn.f32 %f175, %f174, %f58, %f57;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1640",
+            "instruction": "PC=0x1640 (sass_ptxline/module-qixR2N/guide.input.ptx:2402) cvt.sat.f32.f32 %f176, %f175;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1648",
+            "instruction": "PC=0x1648 (sass_ptxline/module-qixR2N/guide.input.ptx:2405) fma.rm.f32 %f177, %f176, %f62, %f61;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1650",
+            "instruction": "PC=0x1650 (sass_ptxline/module-qixR2N/guide.input.ptx:2408) add.f32 %f178, %f177, 0fCB40007F;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1658",
+            "instruction": "PC=0x1658 (sass_ptxline/module-qixR2N/guide.input.ptx:2411) neg.f32 %f179, %f178;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1660",
+            "instruction": "PC=0x1660 (sass_ptxline/module-qixR2N/guide.input.ptx:2414) fma.rn.f32 %f180, %f174, %f66, %f179;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1668",
+            "instruction": "PC=0x1668 (sass_ptxline/module-qixR2N/guide.input.ptx:2417) fma.rn.f32 %f181, %f174, %f68, %f180;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1670",
+            "instruction": "PC=0x1670 (sass_ptxline/module-qixR2N/guide.input.ptx:2429) ex2.approx.ftz.f32 %f183, %f181;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1678",
+            "instruction": "PC=0x1678 (sass_ptxline/module-qixR2N/guide.input.ptx:2423) shl.b32 %r27, %r26, 23;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1680",
+            "instruction": "PC=0x1680 (sass_ptxline/module-qixR2N/guide.input.ptx:2453) add.s64 %rd93, %rd1, %rd91;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1688",
+            "instruction": "PC=0x1688 (sass_ptxline/module-qixR2N/guide.input.ptx:2441) mul.f32 %f187, %f2, %f159;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1690",
+            "instruction": "PC=0x1690 (sass_ptxline/module-qixR2N/guide.input.ptx:2432) mul.f32 %f184, %f183, %f182;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x1698",
+            "instruction": "PC=0x1698 (sass_ptxline/module-qixR2N/guide.input.ptx:2435) fma.rn.f32 %f185, %f1, %f159, %f3;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x16a0",
+            "instruction": "PC=0x16a0 (sass_ptxline/module-qixR2N/guide.input.ptx:2444) sub.f32 %f188, %f4, %f187;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x16a8",
+            "instruction": "PC=0x16a8 (sass_ptxline/module-qixR2N/guide.input.ptx:2438) mul.f32 %f186, %f185, %f171;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x16b0",
+            "instruction": "PC=0x16b0 (sass_ptxline/module-qixR2N/guide.input.ptx:2447) mul.f32 %f189, %f188, %f184;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x16b8",
+            "instruction": "PC=0x16b8 (sass_ptxline/module-qixR2N/guide.input.ptx:2450) sub.f32 %f190, %f186, %f189;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x16c0",
+            "instruction": "PC=0x16c0 (sass_ptxline/module-qixR2N/guide.input.ptx:2456) st.global.f32 [%rd93], %f190;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x16c8",
+            "instruction": "PC=0x16c8 (sass_ptxline/module-qixR2N/guide.input.ptx:2462) add.s64 %rd98, %rd98, 4;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x16d0",
+            "instruction": "PC=0x16d0 (sass_ptxline/module-qixR2N/guide.input.ptx:2459) add.s64 %rd99, %rd99, 32;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x16d8",
+            "instruction": "PC=0x16d8 (sass_ptxline/module-qixR2N/guide.input.ptx:2465) setp.lt.s64 %p9, %rd98, %rd6;",
+            "issued": 1,
+            "lane_utilization": 0.1875
+          },
+          {
+            "pc": "0x16e0",
+            "instruction": "PC=0x16e0 (sass_ptxline/module-qixR2N/guide.input.ptx:2468) @%p9 bra $L__BB2_11;",
+            "issued": 1,
+            "lane_utilization": 0.0
+          },
+          {
+            "pc": "0x16e8",
+            "instruction": "PC=0x16e8 (sass_ptxline/module-qixR2N/guide.input.ptx:2473) ret;",
+            "issued": 1,
+            "lane_utilization": 1.0
+          }
+        ]
+      }
+    }
+  },
+  "stall_counter_scope": "cumulative simulator counters differenced per kernel; all SMs",
+  "timing": "reported gpu_sim_cycle / 1500 MHz; not native A100 measurement"
+}

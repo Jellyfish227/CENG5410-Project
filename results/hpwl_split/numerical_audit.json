@@ -1,0 +1,132 @@
+{
+  "original_tolerance": "2e-4 + 2e-4*abs(reference); HPWL exact",
+  "wa_coordinate_scale_ulp": 0.0001220703125,
+  "wa_additional_budget": "4 ULP at maximum coordinate magnitude + 2e-4*abs(reference); diagnostic budget selected after strict check failed, not bitwise equivalence",
+  "runs": {
+    "native": {
+      "wa": {
+        "elements": 66614,
+        "max_abs": 0.0,
+        "rmse": 0.0,
+        "strict_failed": 0,
+        "diagnostic_budget_failed": 0,
+        "max_abs_vs_fp64": 0.0005739573296068556
+      },
+      "hpwl": {
+        "elements": 66614,
+        "max_abs": 0.0,
+        "rmse": 0.0,
+        "strict_failed": 0,
+        "diagnostic_budget_failed": 0
+      },
+      "nodegrad": {
+        "elements": 70582,
+        "max_abs": 0.0,
+        "rmse": 0.0,
+        "strict_failed": 0,
+        "diagnostic_budget_failed": 0,
+        "max_abs_vs_fp64": 3.5181270920114915e-06
+      }
+    },
+    "baseline": {
+      "wa": {
+        "elements": 66614,
+        "max_abs": 0.0003662109375,
+        "rmse": 4.7132081812479814e-05,
+        "strict_failed": 306,
+        "diagnostic_budget_failed": 0,
+        "max_abs_vs_fp64": 0.0005739573296068556
+      },
+      "hpwl": {
+        "elements": 66614,
+        "max_abs": 0.0,
+        "rmse": 0.0,
+        "strict_failed": 0,
+        "diagnostic_budget_failed": 0
+      },
+      "nodegrad": {
+        "elements": 70582,
+        "max_abs": 3.203749656677246e-06,
+        "rmse": 3.049705327616474e-07,
+        "strict_failed": 0,
+        "diagnostic_budget_failed": 0,
+        "max_abs_vs_fp64": 3.5259409580587486e-06
+      }
+    },
+    "trace_1": {
+      "wa": {
+        "elements": 66614,
+        "max_abs": 0.0003662109375,
+        "rmse": 4.7132081812479814e-05,
+        "strict_failed": 306,
+        "diagnostic_budget_failed": 0,
+        "max_abs_vs_fp64": 0.0005739573296068556
+      },
+      "hpwl": {
+        "elements": 66614,
+        "max_abs": 0.0,
+        "rmse": 0.0,
+        "strict_failed": 0,
+        "diagnostic_budget_failed": 0
+      },
+      "nodegrad": {
+        "elements": 70582,
+        "max_abs": 3.203749656677246e-06,
+        "rmse": 3.049705327616474e-07,
+        "strict_failed": 0,
+        "diagnostic_budget_failed": 0,
+        "max_abs_vs_fp64": 3.5259409580587486e-06
+      }
+    },
+    "trace_2": {
+      "wa": {
+        "elements": 66614,
+        "max_abs": 0.0003662109375,
+        "rmse": 4.7132081812479814e-05,
+        "strict_failed": 306,
+        "diagnostic_budget_failed": 0,
+        "max_abs_vs_fp64": 0.0005739573296068556
+      },
+      "hpwl": {
+        "elements": 66614,
+        "max_abs": 0.0,
+        "rmse": 0.0,
+        "strict_failed": 0,
+        "diagnostic_budget_failed": 0
+      },
+      "nodegrad": {
+        "elements": 70582,
+        "max_abs": 3.203749656677246e-06,
+        "rmse": 3.049705327616474e-07,
+        "strict_failed": 0,
+        "diagnostic_budget_failed": 0,
+        "max_abs_vs_fp64": 3.5259409580587486e-06
+      }
+    },
+    "trace_3": {
+      "wa": {
+        "elements": 66614,
+        "max_abs": 0.0003662109375,
+        "rmse": 4.7132081812479814e-05,
+        "strict_failed": 306,
+        "diagnostic_budget_failed": 0,
+        "max_abs_vs_fp64": 0.0005739573296068556
+      },
+      "hpwl": {
+        "elements": 66614,
+        "max_abs": 0.0,
+        "rmse": 0.0,
+        "strict_failed": 0,
+        "diagnostic_budget_failed": 0
+      },
+      "nodegrad": {
+        "elements": 70582,
+        "max_abs": 3.203749656677246e-06,
+        "rmse": 3.049705327616474e-07,
+        "strict_failed": 0,
+        "diagnostic_budget_failed": 0,
+        "max_abs_vs_fp64": 3.5259409580587486e-06
+      }
+    }
+  }
+}

@@ -1,0 +1,2 @@
+import pathlib,sys,hashlib,json
+p=pathlib.Path(sys.argv[1]);out=pathlib.Path(sys.argv[2]);s=p.read_text();start=s.index('__global__ void wa_wirelength_masked_scale_hpwl_kernel(');end=s.index('\nvoid calc_node_grad_cuda(',start);body=s[start:end];(out/'original_fused.cuh').write_text('// Extracted verbatim from XPlace; BSD-3-Clause, see licenses/XPlace-LICENSE.\n'+body);(out/'source_manifest.json').write_text(json.dumps({'source':str(p),'source_sha256':hashlib.sha256(p.read_bytes()).hexdigest(),'kernel_sha256':hashlib.sha256(body.encode()).hexdigest()},indent=2))

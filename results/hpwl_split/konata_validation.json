@@ -1,0 +1,20 @@
+[
+  {
+    "file": "results/split_sim/trace_1/timeline.kanata",
+    "ops": 456,
+    "cycles": 9547,
+    "warnings": 0
+  },
+  {
+    "file": "results/split_sim/trace_2/timeline.kanata",
+    "ops": 1059,
+    "cycles": 39678,
+    "warnings": 0
+  },
+  {
+    "file": "results/split_sim/trace_3/timeline.kanata",
+    "ops": 1252,
+    "cycles": 81620,
+    "warnings": 0
+  }
+]

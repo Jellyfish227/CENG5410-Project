@@ -1,4 +1,4 @@
-export type TraceCategory = 'microbench' | 'eda_hpwl' | 'custom';
+export type TraceCategory = 'microbench' | 'eda_hpwl' | 'sm90_xplace' | 'custom';
 
 export type StageTuple = [start: number, end: number, stage: string, detail?: string];
 export type SimtTuple = [start: number, end: number, activeCnt: number];

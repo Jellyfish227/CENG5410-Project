@@ -134,11 +134,137 @@ export function parseKanataLog(kanataText: string, nameHint = 'pipeline.kanata')
     }
   }
 
-  const instOut: PipelineInst[] = [];
   const sortedOps = Array.from(ops.values()).sort((a, b) => a.kid - b.kid);
-  const memTxns: MemTxn[] = [];
+  const warpStateOps: KanataOp[] = [];
+  const memReqOps: KanataOp[] = [];
+  const realOps: KanataOp[] = [];
 
   for (const op of sortedOps) {
+    if (op.label0.startsWith('Warp state:')) {
+      warpStateOps.push(op);
+    } else if (op.label0.startsWith('MEM_REQUEST ')) {
+      memReqOps.push(op);
+    } else {
+      realOps.push(op);
+    }
+  }
+
+  const realKidSet = new Set(realOps.map((o) => o.kid));
+  const instOut: PipelineInst[] = [];
+  const instByKid = new Map<number, PipelineInst>();
+  const memTxns: MemTxn[] = [];
+  const warpNetsMap = new Map<number, { laneDegrees: number[]; laneOrigNetIds: number[] }>();
+
+  const inferPtxFields = (rawLabel: string): {
+    op: string;
+    space: string;
+    execUnit: string;
+    ptx: string;
+    src: string;
+    outRegs: string;
+    inRegs: string;
+  } => {
+    let ptx = rawLabel;
+    let src = '';
+    const pm = rawLabel.match(/^PC=0x[0-9a-f]+\s+\(([^)]+)\)\s*(.*)$/i);
+    if (pm) {
+      const srcFull = pm[1];
+      src = srcFull.split('/').pop() || srcFull;
+      ptx = pm[2];
+    }
+    const cleanPtx = ptx
+      .replace(/\s+\[(?:PTX-replayed|completion outside)[^\]]*\]/g, '')
+      .replace(/\s+active=\d+\/32.*$/, '')
+      .replace(/;+$/, '')
+      .trim();
+    const body = cleanPtx.replace(/^@!?\s*%p\d+\s+/, '');
+    const mnem = (body.split(/\s+/)[0] || '').toLowerCase();
+
+    let opCode = 'ALU';
+    let space = 'NONE';
+    let execUnit = 'X_ALU';
+    if (mnem.startsWith('ld.')) {
+      opCode = 'LD';
+      execUnit = 'X_MEM';
+      if (mnem.includes('.global')) space = 'GLOBAL';
+      else if (mnem.includes('.param')) space = 'PARAM';
+      else if (mnem.includes('.shared')) space = 'SHARED';
+      else if (mnem.includes('.local')) space = 'LOCAL';
+      else if (mnem.includes('.const')) space = 'CONST';
+    } else if (mnem.startsWith('st.')) {
+      opCode = 'ST';
+      execUnit = 'X_MEM';
+      if (mnem.includes('.global')) space = 'GLOBAL';
+      else if (mnem.includes('.shared')) space = 'SHARED';
+      else if (mnem.includes('.local')) space = 'LOCAL';
+    } else if (/^(ex2|rcp|rsqrt|sqrt|sin|cos|lg2)\./.test(mnem)) {
+      opCode = 'SFU';
+      execUnit = 'X_SFU';
+    } else if (mnem.startsWith('bra') || mnem.startsWith('ret') || mnem.startsWith('exit')) {
+      opCode = 'BRANCH';
+      execUnit = 'X_ALU';
+    } else if (mnem.includes('.f64')) {
+      opCode = 'FP';
+      execUnit = 'X_DP';
+    } else if (mnem.includes('.f32') || mnem.includes('.f16')) {
+      opCode = 'FP';
+      execUnit = 'X_FP';
+    } else if (/\.(s32|u32|s64|u64|b32|b64)\b/.test(mnem)) {
+      opCode = 'INT';
+      execUnit = 'X_ALU';
+    }
+
+    let outRegs = '-';
+    let inRegs = '-';
+    const parts = body.split(/\s+(.+)/);
+    if (parts[1]) {
+      const regRe = /%[a-z]+\d+/g;
+      if (mnem.startsWith('st.') || mnem.startsWith('bra')) {
+        const ins = Array.from(new Set(parts[1].match(regRe) || []));
+        if (ins.length) inRegs = ins.join(',');
+      } else {
+        const commaIdx = parts[1].indexOf(',');
+        if (commaIdx > 0) {
+          const outs = Array.from(new Set(parts[1].slice(0, commaIdx).match(regRe) || []));
+          const ins = Array.from(new Set(parts[1].slice(commaIdx + 1).match(regRe) || []));
+          if (outs.length) outRegs = outs.join(',');
+          if (ins.length) inRegs = ins.join(',');
+        }
+      }
+    }
+
+    return { op: opCode, space, execUnit, ptx: cleanPtx || rawLabel, src, outRegs, inRegs };
+  };
+
+  const mapArcStateStage = (reason: string): string => {
+    switch (reason) {
+      case 'scoreboard_global_local':
+        return 'STL_GMEM';
+      case 'scoreboard_shared':
+        return 'STL_SMEM';
+      case 'scoreboard_sp_int':
+        return 'STL_ALU';
+      case 'scoreboard_sfu':
+        return 'STL_SFU';
+      case 'scoreboard_tensor':
+        return 'STL_TC';
+      case 'barrier':
+      case 'membar':
+        return 'STL_BAR';
+      case 'math_pipe_throttle':
+      case 'mio_throttle':
+      case 'pipe_stall_other':
+        return 'STL_PIPE';
+      case 'not_selected':
+        return 'STL_NSEL';
+      case 'no_instruction':
+        return 'STL_IBUF';
+      default:
+        return 'STL_DEP';
+    }
+  };
+
+  for (const op of realOps) {
     const det = op.label1 || op.label0;
     const pcM = det.match(/pc=(0x[0-9a-f]+)/i) || op.label0.match(/(0x[0-9a-f]+)/i);
     const opM = det.match(/\bop=([A-Z0-9_]+)/);
@@ -147,27 +273,62 @@ export function parseKanataLog(kanataText: string, nameHint = 'pipeline.kanata')
     const hwM = det.match(/\bhw_warp=(\d+)/);
     const gwM = det.match(/\bglobal_warp=(\d+)/);
     const actM = det.match(/\bactive=(\d+)\/32/) || op.label0.match(/\s(\d+)\/32/);
-    const maskM = det.match(/\bmask=(0x[0-9a-f]+)/i);
+    const maskM = det.match(/\bmask=(?:0x)?([0-9a-f]+)/i);
     const liveM = det.match(/\blive=(\d+)\/32/);
     const outM = det.match(/\bout=([^\s\n]+)/);
     const inM = det.match(/\bin=([^\s\n]+)/);
     const srcM = det.match(/src=([^\n]+)/);
     const ptxM = det.match(/ptx=([^\n]+)/);
 
+    const inferred = !opM ? inferPtxFields(op.label0) : null;
     const pc = pcM ? pcM[1].toLowerCase() : '0x0';
-    const opCode = opM ? opM[1] : 'OTHER';
-    const space = spM ? spM[1] : 'NONE';
+    const opCode = opM ? opM[1] : inferred!.op;
+    const space = spM ? spM[1] : inferred!.space;
     const sm = smM ? parseInt(smM[1], 10) : 0;
     const hwWarp = hwM ? parseInt(hwM[1], 10) : op.tid;
     const gw = gwM ? parseInt(gwM[1], 10) : op.tid;
     const activeCnt = actM ? parseInt(actM[1], 10) : op.l3[0]?.[2] ?? 32;
     const activeMask = maskM ? parseInt(maskM[1], 16) >>> 0 : 0xffffffff >>> 0;
     const liveCnt = liveM ? parseInt(liveM[1], 10) : 32;
+
+    if (inferred) {
+      for (const st of op.l0) {
+        if (st[2] === 'X') st[2] = inferred.execUnit;
+      }
+    }
+
+    if (!warpNetsMap.has(gw)) {
+      const mNets = op.label0.match(/\bnets=\[([^\]]*)\]/);
+      const mDeg = op.label0.match(/\bdegree=\[([^\]]*)\]/);
+      if (mNets && mDeg) {
+        const nets = mNets[1].split(',').map((s) => parseInt(s.trim(), 10)).filter((n) => !Number.isNaN(n));
+        const degs = mDeg[1].split(',').map((s) => parseInt(s.trim(), 10)).filter((n) => !Number.isNaN(n));
+        const laneDegrees: number[] = [];
+        const laneOrigNetIds: number[] = [];
+        for (let k = 0; k < Math.min(nets.length, degs.length); k++) {
+          laneDegrees.push(degs[k], degs[k]);
+          laneOrigNetIds.push(nets[k], nets[k]);
+        }
+        while (laneDegrees.length < 32) {
+          laneDegrees.push(0);
+          laneOrigNetIds.push(-1);
+        }
+        warpNetsMap.set(gw, {
+          laneDegrees: laneDegrees.slice(0, 32),
+          laneOrigNetIds: laneOrigNetIds.slice(0, 32),
+        });
+      }
+    }
+
     const issueStg = op.l0.find((s) => s[2] === 'IS');
-    const execStg = op.l0.find((s) => s[2].startsWith('X_'));
+    const execStg = op.l0.find((s) => s[2].startsWith('X'));
     const wbStg = op.l0.find((s) => s[2] === 'WB');
     const decStg = op.l0.find((s) => s[2] === 'D');
     const retCyc = op.retCyc ?? Math.max(op.startCyc + 1, curCyc);
+
+    if (op.l3.length === 0) {
+      op.l3.push([op.startCyc, retCyc, activeCnt]);
+    }
 
     if (op.l2.length > 0) {
       const firstMem = op.l2[0];
@@ -193,7 +354,7 @@ export function parseKanataLog(kanataText: string, nameHint = 'pipeline.kanata')
       });
     }
 
-    instOut.push({
+    const instRec: PipelineInst = {
       kid: op.kid,
       seq: op.seq,
       uid: op.seq,
@@ -205,10 +366,10 @@ export function parseKanataLog(kanataText: string, nameHint = 'pipeline.kanata')
       space,
       pipe: execStg ? execStg[2] : '',
       execUnit: execStg ? execStg[2] : '',
-      ptx: ptxM ? ptxM[1] : op.label0,
-      src: srcM ? srcM[1] : '',
-      outRegs: outM ? outM[1] : '-',
-      inRegs: inM ? inM[1] : '-',
+      ptx: ptxM ? ptxM[1] : inferred ? inferred.ptx : op.label0,
+      src: srcM ? srcM[1] : inferred ? inferred.src : '',
+      outRegs: outM ? outM[1] : inferred ? inferred.outRegs : '-',
+      inRegs: inM ? inM[1] : inferred ? inferred.inRegs : '-',
       activeCnt,
       activeMask,
       liveCnt,
@@ -224,9 +385,121 @@ export function parseKanataLog(kanataText: string, nameHint = 'pipeline.kanata')
       l1: op.l1,
       l2: op.l2,
       l3: op.l3,
-      deps: op.deps,
+      deps: op.deps.filter((d) => realKidSet.has(d) && d !== op.kid),
       depRegs: [],
+    };
+    instOut.push(instRec);
+    instByKid.set(instRec.kid, instRec);
+  }
+
+  // Attach arc_hw MEM_REQUEST pseudo-ops onto their parent instruction & memTxns
+  for (const mop of memReqOps) {
+    const parentKid = mop.deps.find((d) => instByKid.has(d));
+    const parent = parentKid !== undefined ? instByKid.get(parentKid) : undefined;
+    const reqCyc = mop.startCyc;
+    const endCyc = mop.l0[0]?.[1] ?? mop.retCyc ?? reqCyc + 1;
+    const respCyc = Math.max(reqCyc + 1, endCyc - 1);
+    const lat = Math.max(1, respCyc - reqCyc);
+    const status = lat <= 60 ? 'L1_HIT' : 'DRAM_MISS';
+    const addrM = mop.label0.match(/\baddress=(0x[0-9a-f]+)/i);
+    const addr = addrM ? addrM[1].toLowerCase() : parent?.pc ?? '0x0';
+
+    memTxns.push({
+      id: memTxns.length,
+      mfUid: mop.seq,
+      reqCyc,
+      probeCyc: Math.min(reqCyc + 20, respCyc),
+      respCyc,
+      latency: lat,
+      gw: parent?.gw ?? mop.tid,
+      kid: parent?.kid ?? mop.kid,
+      seq: parent?.seq ?? mop.seq,
+      pc: parent?.pc ?? '0x0',
+      addr,
+      size: 32,
+      status,
+      laneMask: parent?.activeMask ?? (0xffffffff >>> 0),
+      secMask: '0x1',
     });
+
+    if (parent) {
+      if (parent.l2.length < 4) {
+        parent.l2.push([reqCyc, Math.max(reqCyc + 1, respCyc), status, `${status} ${addr} (${lat} cyc)`]);
+      } else {
+        const last = parent.l2[parent.l2.length - 1];
+        last[1] = Math.max(last[1], respCyc);
+        if (status === 'DRAM_MISS') last[2] = 'DRAM_MISS';
+        last[3] = `${status} (aggregated requests)`;
+      }
+      parent.retCyc = Math.max(parent.retCyc, respCyc + 1);
+    }
+  }
+
+  // Attach arc_hw Warp state pseudo-ops onto instructions by warp tid
+  if (warpStateOps.length > 0 && instOut.length > 0) {
+    const instsByTid = new Map<number, PipelineInst[]>();
+    for (const inst of instOut) {
+      const arr = instsByTid.get(inst.hwWarp) || [];
+      arr.push(inst);
+      instsByTid.set(inst.hwWarp, arr);
+    }
+    for (const arr of instsByTid.values()) {
+      arr.sort((a, b) => (a.issueCyc ?? a.startCyc) - (b.issueCyc ?? b.startCyc));
+    }
+    const stallsByTid = new Map<number, { start: number; end: number; reason: string }[]>();
+    for (const wop of warpStateOps) {
+      const reason = wop.label0.slice('Warp state:'.length).trim();
+      if (!reason || reason === 'selected') continue;
+      const end = wop.l0[0]?.[1] ?? wop.retCyc ?? wop.startCyc + 1;
+      if (end <= wop.startCyc) continue;
+      const arr = stallsByTid.get(wop.tid) || [];
+      arr.push({ start: wop.startCyc, end, reason });
+      stallsByTid.set(wop.tid, arr);
+    }
+    for (const [tid, stalls] of stallsByTid.entries()) {
+      const targetList = instsByTid.get(tid) || instOut;
+      if (targetList.length === 0) continue;
+      stalls.sort((a, b) => a.start - b.start);
+      let sIdx = 0;
+      let prevCyc = stalls[0].start;
+      for (const inst of targetList) {
+        const issueC = inst.issueCyc ?? inst.startCyc;
+        let minStall = inst.startCyc;
+        while (sIdx < stalls.length && stalls[sIdx].start < issueC) {
+          const st = stalls[sIdx];
+          if (st.end <= prevCyc) {
+            sIdx += 1;
+            continue;
+          }
+          const cs = Math.max(st.start, prevCyc);
+          const ce = Math.min(st.end, issueC);
+          if (ce > cs) {
+            const code = mapArcStateStage(st.reason);
+            inst.l1.push([cs, ce, code, `Warp state: ${st.reason} (${ce - cs} cyc)`]);
+            minStall = Math.min(minStall, cs);
+          }
+          if (st.end <= issueC) sIdx += 1;
+          else break;
+        }
+        if (minStall < issueC) {
+          inst.startCyc = Math.min(inst.startCyc, minStall);
+          if (!inst.l0.some((x) => x[2] === 'SCH')) {
+            inst.l0.unshift([minStall, issueC, 'SCH']);
+          }
+        }
+        prevCyc = issueC;
+      }
+      // Attach any trailing stalls after last issue onto last instruction
+      const lastInst = targetList[targetList.length - 1];
+      while (sIdx < stalls.length) {
+        const st = stalls[sIdx];
+        const cs = Math.max(st.start, prevCyc);
+        if (st.end > cs) {
+          lastInst.l1.push([cs, st.end, mapArcStateStage(st.reason), `Warp state: ${st.reason}`]);
+        }
+        sIdx += 1;
+      }
+    }
   }
 
   // Synthesize warps & PCs
@@ -268,9 +541,15 @@ export function parseKanataLog(kanataText: string, nameHint = 'pipeline.kanata')
     pm.activeLanesSum += inst.activeCnt;
     pm.inactiveLanesSum += Math.max(0, 32 - inst.activeCnt);
     if (inst.l2.length > 0) {
-      if (inst.l2.some((x) => x[2] === 'DRAM_MISS')) pm.gmemL1Misses += 1;
-      else pm.gmemL1Hits += 1;
-      pm.gmemLoadSectors += 1;
+      let missC = 0;
+      let hitC = 0;
+      for (const x of inst.l2) {
+        if (x[2] === 'DRAM_MISS') missC += 1;
+        else if (x[2] === 'L1_HIT') hitC += 1;
+      }
+      pm.gmemL1Misses += missC;
+      pm.gmemL1Hits += hitC;
+      pm.gmemLoadSectors += inst.l2.length;
     }
     if (inst.completeCyc !== null && inst.issueCyc !== null) {
       pm.execLatencySum += Math.max(1, inst.completeCyc - inst.issueCyc);
@@ -310,6 +589,15 @@ export function parseKanataLog(kanataText: string, nameHint = 'pipeline.kanata')
         else sO += d;
       }
     }
+    const netMeta = warpNetsMap.get(gw);
+    const validDegs = (netMeta?.laneDegrees || []).filter((x) => x > 0);
+    const minDeg = validDegs.length ? Math.min(...validDegs) : null;
+    const maxDeg = validDegs.length ? Math.max(...validDegs) : null;
+    const meanDeg = validDegs.length
+      ? Math.round((validDegs.reduce((a, b) => a + b, 0) / validDegs.length) * 100) / 100
+      : null;
+    const degSpread = minDeg !== null && maxDeg !== null ? maxDeg - minDeg : null;
+
     warpsOut.push({
       gw,
       sm: list[0].sm,
@@ -343,10 +631,12 @@ export function parseKanataLog(kanataText: string, nameHint = 'pipeline.kanata')
       gmemL1Hits: list.filter((x) => x.l2.some((z) => z[2] === 'L1_HIT')).length,
       gmemL1Misses: list.filter((x) => x.l2.some((z) => z[2] === 'DRAM_MISS')).length,
       gmemL1HitReserved: 0,
-      minDeg: null,
-      maxDeg: null,
-      meanDeg: null,
-      degSpread: null,
+      minDeg,
+      maxDeg,
+      meanDeg,
+      degSpread,
+      laneDegrees: netMeta?.laneDegrees ?? null,
+      laneOrigNetIds: netMeta?.laneOrigNetIds ?? null,
     });
   }
 
@@ -356,7 +646,7 @@ export function parseKanataLog(kanataText: string, nameHint = 'pipeline.kanata')
     if (inst.deps.length === 0 || inst.l1.length === 0) continue;
     const stallCyc = inst.l1.reduce((a, s) => a + (s[1] - s[0]), 0);
     if (stallCyc <= 0) continue;
-    const prod = instOut[inst.deps[inst.deps.length - 1]];
+    const prod = instByKid.get(inst.deps[inst.deps.length - 1]);
     if (!prod) continue;
     const ptype = prod.op === 'LD' ? 'MEM_GLOBAL' : 'SP_INT';
     const ek = `${prod.pc}->${inst.pc}:${ptype}`;

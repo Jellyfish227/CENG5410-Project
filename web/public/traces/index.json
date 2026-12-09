@@ -162,6 +162,132 @@
       "simtEfficiency": 0.787293,
       "activeWarps": 16,
       "sectorsPerGmemLoad": 9.225
+    },
+    {
+      "id": "sm90_skewed",
+      "title": "SM90 \u00b7 Skewed 256 Nets (Original Order, SM7/W1)",
+      "category": "sm90_xplace",
+      "subtitle": "SM90_H100 \u00b7 19,337 cyc \u00b7 33.0% SIMT (25.2% pin-loop) \u00b7 425 GMEM reqs",
+      "tags": [
+        "SM90_H100",
+        "XPlace HPWL",
+        "Skewed",
+        "SM7/W1"
+      ],
+      "url": "./traces/sm90_skewed.viz.json",
+      "kernelCycles": 19337,
+      "issuedWarpInsts": 537,
+      "simtEfficiency": 0.329958,
+      "activeWarps": 1,
+      "sectorsPerGmemLoad": 4.009
+    },
+    {
+      "id": "sm90_skewed_grouped",
+      "title": "SM90 \u00b7 Skewed 256 Nets (Degree-Grouped, SM7/W1)",
+      "category": "sm90_xplace",
+      "subtitle": "SM90_H100 \u00b7 19,738 cyc (+2.1%) \u00b7 98.5% SIMT \u00b7 1,673 GMEM reqs (3.9x)",
+      "tags": [
+        "SM90_H100",
+        "Degree-Grouped",
+        "98.5% SIMT",
+        "Mem Contention"
+      ],
+      "url": "./traces/sm90_skewed_grouped.viz.json",
+      "kernelCycles": 19738,
+      "issuedWarpInsts": 537,
+      "simtEfficiency": 0.985102,
+      "activeWarps": 1,
+      "sectorsPerGmemLoad": 15.783
+    },
+    {
+      "id": "sm90_fft_sample256",
+      "title": "SM90 \u00b7 ISPD2015 mgc_fft_1 (256-Net Sample, Orig, SM7/W1)",
+      "category": "sm90_xplace",
+      "subtitle": "SM90_H100 \u00b7 9,362 cyc \u00b7 58.0% SIMT \u00b7 87 GMEM reqs \u00b7 Real OpenDB Netlist",
+      "tags": [
+        "SM90_H100",
+        "ISPD2015",
+        "mgc_fft_1",
+        "Real Circuit"
+      ],
+      "url": "./traces/sm90_fft_sample256.viz.json",
+      "kernelCycles": 9362,
+      "issuedWarpInsts": 141,
+      "simtEfficiency": 0.58023,
+      "activeWarps": 1,
+      "sectorsPerGmemLoad": 4.833
+    },
+    {
+      "id": "sm90_fft_sample256_grouped",
+      "title": "SM90 \u00b7 ISPD2015 mgc_fft_1 (256-Net Sample, Grouped, SM7/W1)",
+      "category": "sm90_xplace",
+      "subtitle": "SM90_H100 \u00b7 12,008 cyc (+28.3%) \u00b7 70.0% SIMT \u00b7 251 GMEM reqs (2.9x)",
+      "tags": [
+        "SM90_H100",
+        "ISPD2015",
+        "mgc_fft_1",
+        "Degree-Grouped"
+      ],
+      "url": "./traces/sm90_fft_sample256_grouped.viz.json",
+      "kernelCycles": 12008,
+      "issuedWarpInsts": 177,
+      "simtEfficiency": 0.700212,
+      "activeWarps": 1,
+      "sectorsPerGmemLoad": 9.654
+    },
+    {
+      "id": "split_bounds",
+      "title": "XPlace Split \u00b7 Stage 1: Bounds + HPWL (mgc_fft_1 Full)",
+      "category": "sm90_xplace",
+      "subtitle": "SM90_H100 \u00b7 28,096 cyc (23.4% of split) \u00b7 67.7% SIMT (SM0/W0) \u00b7 74.1% GMEM wait",
+      "tags": [
+        "SM90_H100",
+        "XPlace Split",
+        "Stage 1: Bounds",
+        "33K Nets"
+      ],
+      "url": "./traces/split_bounds.viz.json",
+      "kernelCycles": 28096,
+      "issuedWarpInsts": 148,
+      "simtEfficiency": 0.676943,
+      "activeWarps": 1,
+      "sectorsPerGmemLoad": 5.222
+    },
+    {
+      "id": "split_wa",
+      "title": "XPlace Split \u00b7 Stage 2: WA Wirelength (mgc_fft_1 Full)",
+      "category": "sm90_xplace",
+      "subtitle": "SM90_H100 \u00b7 39,954 cyc (33.3% of split) \u00b7 61.9% SIMT \u00b7 183 SFU + 3,698 GMEM stalls",
+      "tags": [
+        "SM90_H100",
+        "XPlace Split",
+        "Stage 2: WA",
+        "SFU + GMEM"
+      ],
+      "url": "./traces/split_wa.viz.json",
+      "kernelCycles": 39954,
+      "issuedWarpInsts": 374,
+      "simtEfficiency": 0.619318,
+      "activeWarps": 1,
+      "sectorsPerGmemLoad": 7.263
+    },
+    {
+      "id": "split_gradient",
+      "title": "XPlace Split \u00b7 Stage 3: Pin Gradient (mgc_fft_1 Full)",
+      "category": "sm90_xplace",
+      "subtitle": "SM90_H100 \u00b7 51,932 cyc (43.3% of split) \u00b7 55.1% SIMT \u00b7 5,455 GMEM + 414 SFU stalls",
+      "tags": [
+        "SM90_H100",
+        "XPlace Split",
+        "Stage 3: Gradient",
+        "Bottleneck"
+      ],
+      "url": "./traces/split_gradient.viz.json",
+      "kernelCycles": 51932,
+      "issuedWarpInsts": 412,
+      "simtEfficiency": 0.551274,
+      "activeWarps": 1,
+      "sectorsPerGmemLoad": 4.286
     }
   ]
 }

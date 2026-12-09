@@ -1,6 +1,6 @@
 # Third-Party Licenses & Upstream Attributions
 
-Original instrumentation hooks, trace converters, microbenchmarks, documentation, and web visualizer code in this repository are licensed under the [MIT License](LICENSE). This project also builds upon, integrates with, or targets the following open-source projects and formats:
+Original instrumentation hooks, trace converters, microbenchmarks, documentation, and web visualizer code in this repository are licensed under the [BSD 3-Clause License](LICENSE). This project also builds upon, integrates with, or targets the following open-source projects and formats:
 
 ## 1. FlashGPU-Sim & GPGPU-Sim (BSD-3-Clause)
 - **Applies to**: `flashgpu_sim_patch/` (hooks and extensions targeting `FlashGPU-Sim` commit `b3378cb9585c7fda0a5088100f7c5cdb60f4b0bd`) and `sim_config/gpgpusim.config` (`SM7_QV100` simulator configuration).

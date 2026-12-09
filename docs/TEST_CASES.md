@@ -1,6 +1,6 @@
 # FlashGPU-Sim Pipeline Visualization Test Cases (`SM7_QV100`)
 
-This suite documents all **9 verified test cases** bundled for the **FlashGPU-Sim Pipeline Inspector** (`web/public/traces/index.json`) and standalone artifact (`flashgpu_pipeline_visualizer.html`):
+This suite documents all **9 verified test cases** produced by the unified project workflow (Stage 1 FlashGPU-Sim instrumentation → Stage 2 workload simulation & `Kanata`/`pprof` analysis → Stage 3 **FlashGPU-Sim Pipeline Inspector** in `web/public/traces/index.json` and `flashgpu_pipeline_visualizer.html`):
 
 - **4 targeted pipeline microbenchmarks (`TC1`–`TC4`)** designed to isolate fundamental GPU pipeline behaviors (RAW dependency chains vs. 4-way ILP, coalesced cold misses vs. warm L1 hits, 32-sector uncoalesced gathers, asymmetric `__syncthreads()` barriers, and 32-way shared-memory bank conflicts).
 - **5 DREAMPlace `computeHPWL<float>` EDA workloads** (`micro_uniform`, `micro_skewed`, `balanced_512_orig`, `skewed_512_orig`, `skewed_512_grouped`) evaluating SIMT warp divergence, tail latency, and degree-grouped reordering.

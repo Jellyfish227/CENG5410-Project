@@ -1,13 +1,14 @@
-# CENG5410 Project — FlashGPU-Sim Pipeline Visualizer & DREAMPlace `computeHPWL` Case Study
+# CENG5410 Project — FlashGPU-Sim Pipeline Instrumentation, EDA Case Study & Interactive Visualizer
 
-This repository delivers both project options for **FlashGPU-Sim (`SM7_QV100`)**:
+This repository implements a unified, three-stage workflow for **FlashGPU-Sim (`SM7_QV100`)**:
 
-1. **Option 1 — Interactive Pipeline & Profile Visualizer (`web/`)**: A React 19 + TypeScript + Vite + HTML5 Canvas web application for exploring instruction issue, stalls, RAW dependencies, memory events, SIMT divergence, and `pprof`-style hotspots across **9 verified traces** (4 targeted pipeline microbenchmarks + 5 DREAMPlace `computeHPWL` workloads) or user-dropped trace files.
-2. **Option 2 — DREAMPlace [`computeHPWL`](workloads/hpwl_harness.cu) Case Study (`results/`)**: End-to-end instrumentation, trace converters, and quantitative evaluation of how VLSI net-degree distribution and net ordering impact GPU pipeline efficiency.
+1. **Stage 1 — Simulator Instrumentation & Trace Capture (`flashgpu_sim_patch/`)**: Non-intrusive, zero-cycle-perturbation hooks inside FlashGPU-Sim capturing instruction lifecycle stages, scheduler/LDST stalls, RAW dependencies, L1/DRAM memory events, and 32-lane SIMT masks.
+2. **Stage 2 — Trace Conversion & DREAMPlace [`computeHPWL`](workloads/hpwl_harness.cu) Case Study (`tools/`, `workloads/`, `results/`)**: End-to-end `Kanata`/`pprof` conversion and quantitative analysis showing how VLSI net-degree skew causes SIMT tail divergence and how `degree_grouped` reordering improves pipeline efficiency.
+3. **Stage 3 — Interactive Pipeline Visualizer & GitHub Pages Web App (`web/`)**: A React 19 + TypeScript + Vite + HTML5 Canvas web application making all **9 verified traces** (4 targeted pipeline microbenchmarks + 5 `computeHPWL` workloads) and user-dropped trace files directly explorable in the browser.
 
 ---
 
-## Option 1: Interactive Web UI Quick Start
+## Interactive Web UI Quick Start (Stage 3)
 
 - **Live Site (GitHub Pages)**: [https://www.chyu.dev/CENG5410-Project/](https://www.chyu.dev/CENG5410-Project/) (`https://jellyfish227.github.io/CENG5410-Project/` redirects automatically with query parameters preserved). Pushes touching `web/**` or [`.github/workflows/deploy-pages.yml`](.github/workflows/deploy-pages.yml) rebuild and deploy `web/dist/` automatically via GitHub Actions.
 
@@ -54,11 +55,11 @@ See [`docs/TEST_CASES.md`](docs/TEST_CASES.md) for the complete catalog, exact v
 - **`docs/`**
   - [`TEST_CASES.md`](docs/TEST_CASES.md): Full guide to all 9 verified traces (`TC1`–`TC4` microbenchmarks + 5 `computeHPWL` EDA runs), comparison tables, spotlight presets, and reproduction commands.
 - **`results/`**
-  - [`CASE_STUDY_REPORT.md`](results/CASE_STUDY_REPORT.md): Full Option 2 analysis (micro-benchmark ground truth, 512-net balanced vs. skewed vs. degree-grouped comparison, per-warp breakdown, zero-cycle perturbation overhead benchmark, and `go tool pprof` excerpts).
-  - [`comparison_table.csv`](results/comparison_table.csv): Tabulated metrics across all 5 core Option 2 configurations.
+  - [`CASE_STUDY_REPORT.md`](results/CASE_STUDY_REPORT.md): Full Stage 2 `computeHPWL` case-study analysis (micro-benchmark ground truth, 512-net balanced vs. skewed vs. degree-grouped comparison, per-warp breakdown, zero-cycle perturbation overhead benchmark, and `go tool pprof` excerpts).
+  - [`comparison_table.csv`](results/comparison_table.csv): Tabulated metrics across all 5 core `computeHPWL` configurations.
   - [`verification_report.json`](results/verification_report.json): Automated 4-gate verification record (`hpwl_harness` CPU verification, exact 0-cycle/0-instruction perturbation, micro-benchmark lane-mask checks, `konata-cli`, and `go tool pprof -top`).
   - [`microbench_verification.json`](results/microbench_verification.json): Automated verification record for `TC1`–`TC4` (0 CPU mismatches, exact 0-cycle perturbation, and 0 `konata-cli` warnings).
-- **`flashgpu_sim_patch/`**
+- **`flashgpu_sim_patch/`** *(Stage 1)*
   - [`BASE_COMMIT.txt`](flashgpu_sim_patch/BASE_COMMIT.txt): Upstream `FlashGPU-Sim` commit hash.
   - [`flashgpu_sim_hooks.patch`](flashgpu_sim_patch/flashgpu_sim_hooks.patch): Non-intrusive scoreboard, scheduler, execution-unit, and global-memory pipeline hooks (`gpu-sim.cc`, `scoreboard.{h,cc}`, `shader.{h,cc}`).
   - [`src/gpgpu-sim/pipeline_viz_trace.{h,cc}`](flashgpu_sim_patch/src/gpgpu-sim/): Per-SM summary accumulators and TSV event tracer (`FGSIM_PIPE_TRACE_*`).
@@ -73,7 +74,7 @@ See [`docs/TEST_CASES.md`](docs/TEST_CASES.md) for the complete catalog, exact v
   - [`pprof_writer.py`](tools/pprof_writer.py): Pure-Python `perftools.profiles.Profile` encoder.
 - **`scripts/`**
   - [`run_microbench_suite.py`](scripts/run_microbench_suite.py): End-to-end build, simulation (`OFF`/`ON`), 0-perturbation check, `trace_to_viz.py`, and `konata-cli` validation runner for `TC1`–`TC4`.
-  - [`run_experiments.py`](scripts/run_experiments.py): End-to-end simulation, conversion, overhead benchmark, and 4-gate validation runner for Option 2.
+  - [`run_experiments.py`](scripts/run_experiments.py): End-to-end simulation, conversion, overhead benchmark, and 4-gate validation runner for the `computeHPWL` case study (Stage 2).
   - [`generate_report.py`](scripts/generate_report.py): Generates `results/CASE_STUDY_REPORT.md` from `verification_report.json`.
 - **`traces/<run>/`**: Verified simulation outputs (`manifest.json`, `summary.json`, gzipped raw `trace.tsv.gz`, and `viz/{pipeline.kanata,pprof_warp_slots.pb.gz,pprof_stall_attribution.pb.gz,warp_timeline.json,metrics.json}`) for:
   - `tc_dep_chain_ilp_ON`, `tc_mem_coalesced_ON`, `tc_mem_strided_gather_ON`, `tc_smem_bank_barrier_ON`

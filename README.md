@@ -112,3 +112,7 @@ See [`docs/TEST_CASES.md`](docs/TEST_CASES.md) for the complete catalog, exact v
 
 - Original project code, benchmarks, trace converters, documentation, and web visualizer are released under the [**BSD 3-Clause License**](LICENSE).
 - Upstream simulator patches, trace formats, and third-party dependencies retain their respective licenses as documented in [**THIRD_PARTY_NOTICES.md**](THIRD_PARTY_NOTICES.md).
+
+## AI Declaration
+
+> I acknowledge the use of Antigravity (Google DeepMind) to help gather information during research, plan the project, and assist in code development.

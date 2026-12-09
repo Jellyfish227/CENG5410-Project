@@ -97,3 +97,18 @@ See [`docs/TEST_CASES.md`](docs/TEST_CASES.md) for the complete catalog, exact v
    - **Lane 1**: Scheduler stalls (`STL_GMEM`, `STL_ALU`, `STL_SFU`, `STL_SMEM`, `STL_BAR`, `STL_PIPE`, `STL_RF`, `STL_NSEL`) & LDST stalls (`MEM_COAL`, `MEM_BK`).
    - **Lane 2**: Global memory events (`L1_LATQ`, `L1_HIT`, `DRAM_MISS`).
    - **Lane 3**: Active-lane utilization (`LANES_32`, `LANES_1_TAIL`, etc.).
+
+---
+
+## References & Citations
+
+1. **FlashGPU-Sim**: S. Yu, Y. Hong, G. Qiu, J. Liu, F. Gu, C. Geng, Z. Wang, C. Zhang, and B. Yu, *"FlashGPU-sim: Enabling GPU Modeling for Modern Architectures and AI Workloads,"* in *59th IEEE/ACM International Symposium on Microarchitecture (MICRO)*, 2026, pp. 989–1005, doi: `10.1109/MICRO67795.2026.00079` ([arXiv:2609.15311](https://arxiv.org/abs/2609.15311), [GitHub](https://github.com/FlashGPU-Sim/FlashGPU-Sim)).
+2. **GPGPU-Sim & Accel-Sim**: A. Bakhoda, G. L. Yuan, W. W. L. Fung, H. Wong, and T. M. Aamodt, *"Analyzing CUDA Workloads Using a Detailed GPU Simulator,"* in *IEEE ISPASS*, 2009, pp. 163–174; M. Khairy, Z. Shen, T. M. Aamodt, and T. G. Rogers, *"Accel-Sim: An Extensible Simulation Framework for Validated GPU Modeling,"* in *ACM/IEEE ISCA*, 2020, pp. 473–486 ([GitHub](https://github.com/accel-sim/accel-sim-framework)).
+3. **DREAMPlace (`computeHPWL`)**: Y. Lin, S. Dhar, W. Li, H. Ren, B. Khailany, and D. Z. Pan, *"DREAMPlace: Deep Learning Toolkit-Enabled GPU Acceleration for Modern VLSI Placement,"* in *Proceedings of the 56th Annual Design Automation Conference (DAC)*, 2019, doi: `10.1145/3316781.3317803` ([GitHub](https://github.com/limbo018/DREAMPlace)).
+4. **Konata (`Kanata 0004`)**: R. Shioya, *Konata: A Pipeline Visualizer for gem5 and Processor Simulators*, 2016–2026 ([GitHub](https://github.com/shioyadan/Konata), [gem5-konata](https://github.com/shioyadan/Konata/wiki/gem5-konata.pdf)).
+5. **Google `pprof`**: Google, *pprof: A Tool for Visualization and Analysis of Profiling Data* ([GitHub](https://github.com/google/pprof)).
+
+## License
+
+- Original project code, benchmarks, trace converters, documentation, and web visualizer are released under the [**MIT License**](LICENSE).
+- Upstream simulator patches, trace formats, and third-party dependencies retain their respective licenses as documented in [**THIRD_PARTY_NOTICES.md**](THIRD_PARTY_NOTICES.md).

@@ -184,3 +184,13 @@ npm install
 npm run dev
 npm run build && npm run lint && node scripts/verify_parsers.mjs
 ```
+
+---
+
+## 7. References
+
+- S. Yu et al., *"FlashGPU-sim: Enabling GPU Modeling for Modern Architectures and AI Workloads,"* *IEEE/ACM MICRO*, 2026 ([arXiv:2609.15311](https://arxiv.org/abs/2609.15311), [GitHub](https://github.com/FlashGPU-Sim/FlashGPU-Sim)).
+- Y. Lin et al., *"DREAMPlace: Deep Learning Toolkit-Enabled GPU Acceleration for Modern VLSI Placement,"* *ACM/IEEE DAC*, 2019 ([GitHub](https://github.com/limbo018/DREAMPlace)).
+- R. Shioya, *Konata: Pipeline Visualizer for Processor Simulators* ([GitHub](https://github.com/shioyadan/Konata)).
+- Google, *pprof: Profile Visualization and Analysis Tool* ([GitHub](https://github.com/google/pprof)).
+- License and third-party notices: [`LICENSE`](../LICENSE), [`THIRD_PARTY_NOTICES.md`](../THIRD_PARTY_NOTICES.md).
